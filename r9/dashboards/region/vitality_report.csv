@@ -1,5 +1,5 @@
 Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality
-"Antonio Narino University,WIE",SBA64411,Affinity Group,Antonio Narino University,WIE,45,6,Yes,2,,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Antonio Narino University,WIE",SBA64411,Affinity Group,Antonio Narino University,WIE,45,6,Yes,3,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Benemerita Univ Autonoma De Puebla, WIE",SBA64141,Affinity Group,Benemerita Universidad Autonoma De Puebla,WIE,7,6,Yes,1,,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Catholic University of Petropolis,WIE",SBA39071,Affinity Group,Catholic University of Petropolis,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Cefet/RJ-Centro Federal De Educ Tec Csf,WIE",SBA63491,Affinity Group,Cefet/RJ-Centro Federal De Educ Tec Csf,WIE,25,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
@@ -15,23 +15,23 @@ Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Memb
 "Escola de Engenharia de Sao Carlos,WIE",SBA03151,Affinity Group,Escola de Engenharia de Sao Carlos,WIE,14,6,Yes,2,,0,2,Yes,Yes,,Yes,Yes,No,No,Yes,Met,3/3,Met
 "Escuela Colombiana De Ing Julio Garavito, WIE",SBA27011,Affinity Group,Escuela Colombiana De Ingenieria Julio Garavito,WIE,3,6,No,0,,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
 "Escuela Colombiana de Carreras Industriales,WIE",SBA05421,Affinity Group,Escuela Colombiana de Carreras Industriales,WIE,19,6,Yes,3,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Escuela Especializada Ingenieria ITCA-FEPADE,WIE",SBA11409,Affinity Group,Escuela Especializada Ingenieria ITCA-FEPADE,WIE,10,6,Yes,5,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Escuela Especializada Ingenieria ITCA-FEPADE,WIE",SBA11409,Affinity Group,Escuela Especializada Ingenieria ITCA-FEPADE,WIE,11,6,Yes,5,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 Escuela Politecnica Nacional SB SIGHT,SBA12801S,Affinity Group,Escuela Politecnica Nacional,SB SIGHT,127,6,Yes,3,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Escuela Politecnica Nacional, WIE",SBA12801,Affinity Group,Escuela Politecnica Nacional,WIE,102,6,Yes,11,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-Escuela Superior Politecnica Chimborazo SB SIGHT,SBA65531S,Affinity Group,Escuela Superior Politecnica de Chimborazo,SIGHT,131,6,Yes,0,,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
+Escuela Superior Politecnica Chimborazo SB SIGHT,SBA65531S,Affinity Group,Escuela Superior Politecnica de Chimborazo,SIGHT,134,6,Yes,0,,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Escuela Superior Politecnica Del Litoral,SIGHT",SBA19041S,Affinity Group,Escuela Superior Politecnica del Litoral,SIGHT,40,6,Yes,3,,0,2,Yes,Yes,,Yes,Yes,No,No,No,Met,3/3,Met
 "Escuela Superior Politecnica Del Litoral,WIE",SBA19041,Affinity Group,Escuela Superior Politecnica del Litoral,WIE,49,6,Yes,18,,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
-"Escuela Superior Politecnica de Chimborazo, WIE",SBA65531,Affinity Group,Escuela Superior Politecnica de Chimborazo,WIE,127,6,Yes,3,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Escuela Superior Politecnica de Chimborazo, WIE",SBA65531,Affinity Group,Escuela Superior Politecnica de Chimborazo,WIE,130,6,Yes,3,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Escuela Tecnologica Instituto Tecnico Central, WIE",SBA13041,Affinity Group,Escuela Tecnologica Instituto Tecnico Central,WIE,7,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Faculdade de Tecnologia Senai Cimatec,WIE",SBA06891,Affinity Group,Faculdade de Tecnologia Senai Cimatec,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 Federal Fluminense University SB SIGHT,SBA20521S,Affinity Group,Federal Fluminense University,SB SIGHT,58,6,Yes,0,,2,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Federal Fluminense University,WIE",SBA20521,Affinity Group,Federal Fluminense University,WIE,19,6,Yes,0,,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Federal Institute of Paraiba-Campina Grande,WIE",SBA13561,Affinity Group,Federal Institute of Paraiba-Campina Grande,WIE,2,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Federal Institute of Rio Grande do Norte,WIE",SBA60229023,Affinity Group,Federal Institute of Rio Grande do Norte,WIE,22,6,Yes,3,,0,2,Yes,Yes,,Yes,Yes,No,Yes,No,Met,3/3,Met
-"Federal University of Bahia,WIE",SBA93051,Affinity Group,Federal University of Bahia,WIE,27,6,Yes,19,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Federal University of Bahia,WIE",SBA93051,Affinity Group,Federal University of Bahia,WIE,28,6,Yes,19,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Federal University of Campina Grande,SIGHT",SBA05141S,Affinity Group,Universidade Federal de Campina Grande,SIGHT,54,6,Yes,9,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Federal University of Campina Grande,WIE",SBA05141,Affinity Group,Universidade Federal de Campina Grande,WIE,38,6,Yes,10,,7,2,Yes,Yes,,Yes,Yes,No,Yes,No,Met,3/3,Met
-Federal University of Ceara SB SIGHT,SBA62081S,Affinity Group,Federal University of Ceara,SB SIGHT,38,6,Yes,5,,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+Federal University of Ceara SB SIGHT,SBA62081S,Affinity Group,Federal University of Ceara,SB SIGHT,40,6,Yes,5,,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Federal University of Ceara,WIE",SBA62081,Affinity Group,Federal University of Ceara,WIE,22,6,Yes,9,,12,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Federal University of Rio Grande do Sul,WIE",SBA66441,Affinity Group,Federal University of Rio Grande do Sul,WIE,2,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Federal University of Sao Joao del-Rei,WIE",SBA11757,Affinity Group,Federal University of Sao Joao del-Rei,WIE,5,6,No,10,,0,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,1/3,Not Met
@@ -43,7 +43,7 @@ Federal University of Ceara SB SIGHT,SBA62081S,Affinity Group,Federal University
 "Inst Fed de Ed Ciencia e Tecn da Paraiba,WIE",SBA04261,Affinity Group,Inst Fed de Educacao Ciencia e Tecn da Paraiba,WIE,4,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Inst Fed de Educacao Ciencia e Tec-Bahia,WIE",SBA64651,Affinity Group,Instituto Federal de Educacao Ciencia e Tec-Bahia,WIE,2,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Inst Nac De Astrofisica,Optica & Electronica,WIE",SBA27051,Affinity Group,"Instituto Nac De Astrofisica,Optica & Electronica",WIE,7,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Inst Poli Nacional Micro y Nano,WIE",SBA60233006,Affinity Group,Inst Politecnico Nacional Micro y Nanotecnologias,WIE,15,6,Yes,16,,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Inst Poli Nacional Micro y Nano,WIE",SBA60233006,Affinity Group,Inst Politecnico Nacional Micro y Nanotecnologias,WIE,15,6,Yes,17,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Inst Superior Tec Privado TECSUP,WIE",SBA12001,Affinity Group,Inst Superior Tec Privado TECSUP,WIE,103,6,Yes,5,,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Inst Tec Sup De Coatzacoalcos, WIE",SBA03571,Affinity Group,Instituto Tecnologico Superior de Coatzacoalcos,WIE,12,6,Yes,0,,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Institucion Universitaria CESMAG,WIE",SBA03103,Affinity Group,Institucion Universitaria CESMAG,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -77,8 +77,8 @@ Rama Estudiantil IEEE-UNAH/Section Honduras SIGHT,SBA28241S,Affinity Group,Hondu
 "State University of Londrina,WIE",SBA10961,Affinity Group,State University of Londrina,WIE,1,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 Student Branch UNITEC (Honduras) SIGHT,SBA14691S,Affinity Group,Universidad Tecnologica Centroamericana,SIGHT,51,6,Yes,0,,3,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Tecnologico de Software,WIE",SBA60239883,Affinity Group,Tecnologico de Software,WIE,6,6,Yes,0,,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
-"U Prof Interdiscip En Ing Tec Avanzadas-IPN,SIGHT",SBA62811S,Affinity Group,Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,SIGHT,121,6,Yes,8,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"U Prof Interdiscip En Ing Tec Avanzadas-IPN,WIE",SBA62811,Affinity Group,Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,WIE,47,6,Yes,7,,5,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"U Prof Interdiscip En Ing Tec Avanzadas-IPN,SIGHT",SBA62811S,Affinity Group,Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,SIGHT,122,6,Yes,8,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"U Prof Interdiscip En Ing Tec Avanzadas-IPN,WIE",SBA62811,Affinity Group,Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,WIE,48,6,Yes,7,,5,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "UDG-Centro Universitario de Tonala,WIE",SBA10203,Affinity Group,Universidad de Guadalajara-Centro Univ de Tonala,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "UNITEC - San Pedro Sula,WIE",SBA99375,Affinity Group,Universidad Tec. Centroamericana-San Pedro Sula,WIE,3,6,No,0,,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 Unifesspa–Federal Univ of South & SE-Pará SB SIGHT,SBA60236490S,Affinity Group,Unifesspa–Federal Univ of South and Southeast-Pará,SIGHT,1,6,No,0,,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,1/3,Not Met
@@ -100,7 +100,7 @@ Univ Fuerzas Armadas ESPE - Latacunga SB SIGHT,SBA11457S,Affinity Group,Universi
 "Univ Nacional Sede Manizales, WIE",SBA61301,Affinity Group,Universidad Nacional sede Manizales,WIE,1,6,No,10,,0,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Univ Pontificia Bolivariana (UPB), WIE",SBA09021,Affinity Group,Univ Pontificia Bolivariana (UPB),WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Santo Tomas De Aquino, WIE",SBA09851,Affinity Group,Univ Santo Tomas De Aquino,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Univ Tec Centroamericana-UNITEC, WIE",SBA14691,Affinity Group,Universidad Tecnologica Centroamericana,WIE,21,6,Yes,3,,5,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
+"Univ Tec Centroamericana-UNITEC, WIE",SBA14691,Affinity Group,Universidad Tecnologica Centroamericana,WIE,22,6,Yes,3,,5,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
 "Univ de la Fuerzas Armadas ESPE - Latacunga,WIE",SBA11457,Affinity Group,Universidad de la Fuerzas Armadas ESPE - Latacunga,WIE,20,6,Yes,21,,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Univ del Cono Sur de las Americas, WIE",SBA04861,Affinity Group,Universidad del Cono Sur de Las Americas,WIE,10,6,Yes,1,,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
 Univ. Distrital Francisco Jose de Caldas SB SIGHT,SBA04331S,Affinity Group,Universidad Distrital Francisco Jose de Caldas,SIGHT,43,6,Yes,1,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
@@ -166,8 +166,8 @@ Universidad Nacional Mayor de San Marcos SB SIGHT,SBA03221S,Affinity Group,Unive
 Universidad Peruana de Ciencias Aplicadas SB SIGHT,SBA60381S,Affinity Group,Universidad Peruana de Ciencias Aplicadas,SB SIGHT,20,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Peruana de Ciencias Aplicadas, WIE",SBA60381,Affinity Group,Universidad Peruana de Ciencias Aplicadas,WIE,56,6,Yes,18,,1,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "Universidad Piloto de Colombia,WIE",SBA81721,Affinity Group,Universidad Piloto de Colombia,WIE,1,6,No,1,,1,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad Politecnica Salesiana - Cuenca, WIE",SBA65241,Affinity Group,Universidad Politecnica Salesiana-Cuenca,WIE,144,6,Yes,6,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Universidad Politecnica Salesiana-Cuenca, SIGHT",SBA65241S,Affinity Group,Universidad Politecnica Salesiana-Cuenca,SIGHT,237,6,Yes,1,,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Universidad Politecnica Salesiana - Cuenca, WIE",SBA65241,Affinity Group,Universidad Politecnica Salesiana-Cuenca,WIE,145,6,Yes,6,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Politecnica Salesiana-Cuenca, SIGHT",SBA65241S,Affinity Group,Universidad Politecnica Salesiana-Cuenca,SIGHT,238,6,Yes,1,,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Politecnica Salesiana-Guayaquil, WIE",SBA02631,Affinity Group,Universidad Politecnica Salesiana-Guayaquil,WIE,2,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Politecnica Salesiana-Quito, WIE",SBA00751,Affinity Group,Universidad Politecnica Salesiana - Quito,WIE,13,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Pontificia Bolivariana-Monteria,WIE",SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,6,Yes,4,,0,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
@@ -186,8 +186,8 @@ Universidad Peruana de Ciencias Aplicadas SB SIGHT,SBA60381S,Affinity Group,Univ
 Universidad Tecnica Estatal de Quevedo SB SIGHT,SBA60226781S,Affinity Group,Universidad Tecnica Estatal de Quevedo,SB SIGHT,14,6,Yes,3,,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "Universidad Tecnica Estatal de Quevedo,WIE",SBA60216631,Affinity Group,Universidad Tecnica Estatal de Quevedo,WIE,25,6,Yes,5,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Universidad Tecnica Particular De Loja, WIE",SBA63711,Affinity Group,Universidad Tecnica Particular de Loja,WIE,1,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad Tecnica del Norte (UTN),SIGHT",SBA65891S,Affinity Group,Universidad Tecnica del Norte,"(UTN),SIGHT",228,6,Yes,7,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidad Tecnica del Norte, WIE",SBA65891,Affinity Group,Universidad Tecnica del Norte,WIE,190,6,Yes,5,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Tecnica del Norte (UTN),SIGHT",SBA65891S,Affinity Group,Universidad Tecnica del Norte,"(UTN),SIGHT",232,6,Yes,7,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Universidad Tecnica del Norte, WIE",SBA65891,Affinity Group,Universidad Tecnica del Norte,WIE,193,6,Yes,5,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Tecnologica De Bolivar,WIE",SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,6,Yes,3,,5,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
 "Universidad Tecnologica Nacional-Buenos Aires,WIE",SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Tecnologica de Campeche,WIE",SBA18881,Affinity Group,Universidad Tecnologica de Campeche,WIE,23,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
@@ -196,7 +196,7 @@ Universidad Tecnica Estatal de Quevedo SB SIGHT,SBA60226781S,Affinity Group,Univ
 "Universidad Tecnologica de Panama,SIGHT",SBA91021S,Affinity Group,Universidad Tecnologica de Panama,SIGHT,31,6,Yes,8,,0,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
 "Universidad Tecnologica de Pereira, WIE",SBA17431,Affinity Group,Universidad Tecnologica de Pereira,WIE,3,6,No,3,,0,2,Yes,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Universidad Tecnologica del Peru, WIE",SBA63761,Affinity Group,Universidad Tecnologica del Peru,WIE,19,6,Yes,16,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidad Veracruzana - FIME,WIE",SBA01022,Affinity Group,Universidad Veracruzana - FIME,WIE,41,6,Yes,3,,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Universidad Veracruzana - FIME,WIE",SBA01022,Affinity Group,Universidad Veracruzana - FIME,WIE,41,6,Yes,3,,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Universidad Veracruzana Sede Coatzacoalcos,WIE",SBA11411,Affinity Group,Universidad Veracruzana Sede Coatzacoalcos,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad de Chile,SIGHT",SBA11791S,Affinity Group,Universidad De Chile,SIGHT,22,6,Yes,4,,1,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidad de Costa Rica,WIE",SBA11121,Affinity Group,Universidad de Costa Rica,WIE,8,6,Yes,4,,2,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
@@ -214,15 +214,15 @@ Universidad Tecnica Estatal de Quevedo SB SIGHT,SBA60226781S,Affinity Group,Univ
 "Universidad de San Carlos de Guatemala,WIE",SBA17091,Affinity Group,Universidad de San Carlos de Guatemala,WIE,17,6,Yes,3,,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad de San Martin de Porres (WIE),SBA62541,Affinity Group,Universidad de San Martin de Porres,(WIE),0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad de Santiago de Chile,SIGHT",SBA92021S,Affinity Group,Universidad de Santiago de Chile,SIGHT,6,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Universidad de Santiago de Chile,WIE",SBA92021,Affinity Group,Universidad de Santiago de Chile,WIE,8,6,Yes,11,,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad de Santiago de Chile,WIE",SBA92021,Affinity Group,Universidad de Santiago de Chile,WIE,8,6,Yes,12,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad de Sonsonate SB SIGHT,SBA07081S,Affinity Group,Universidad de Sonsonate,SB SIGHT,1,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad de Sonsonate, WIE",SBA07081,Affinity Group,Universidad de Sonsonate,WIE,1,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad de el Salvador, WIE",SBA99671,Affinity Group,Universidad de el Salvador,WIE,31,6,Yes,6,,4,2,Yes,Yes,,Yes,Yes,No,Yes,Yes,Met,3/3,Met
 Universidad de la Costa WIE,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,6,Yes,7,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 Universidad de las Americas-Quito SB SIGHT,SBA10045S,Affinity Group,Universidad de las Americas-Quito,SB SIGHT,43,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad de las Americas-Quito,WIE",SBA10045,Affinity Group,Universidad de las Americas-Quito,WIE,33,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-Universidad de las Fuerzas Armadas - ESPE SB SIGHT,SBA63741S,Affinity Group,Universidad de las Fuerzas Armadas - ESPE,SB SIGHT,84,6,Yes,5,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidad de las Fuerzas Armadas - ESPE, WIE",SBA63741,Affinity Group,Universidad de las Fuerzas Armadas - ESPE,WIE,32,6,Yes,14,,6,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
+Universidad de las Fuerzas Armadas - ESPE SB SIGHT,SBA63741S,Affinity Group,Universidad de las Fuerzas Armadas - ESPE,SB SIGHT,86,6,Yes,5,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Universidad de las Fuerzas Armadas - ESPE, WIE",SBA63741,Affinity Group,Universidad de las Fuerzas Armadas - ESPE,WIE,33,6,Yes,14,,6,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
 "Universidad de los Andes, WIE",SBA12991,Affinity Group,Universidad de los Andes,WIE,38,6,Yes,9,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad del Cauca,WIE",SBA09161,Affinity Group,Universidad del Cauca,WIE,38,6,Yes,4,,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Universidad del Magdalena, WIE",SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,6,Yes,2,,0,2,Yes,Yes,,No,Yes,No,No,No,Partial,2/3,Not Met
@@ -238,20 +238,20 @@ Universidad de las Fuerzas Armadas - ESPE SB SIGHT,SBA63741S,Affinity Group,Univ
 "Universidade Estadual de Maringa,WIE",SBA64306,Affinity Group,Universidade Estadual de Maringa,WIE,14,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidade Estadual do Oeste do Parana,WIE",SBA61791,Affinity Group,Universidade Estadual do Oeste do Parana,WIE,4,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidade Federal De Juiz De Fora,SIGHT",SBA13491S,Affinity Group,Universidade Federal De Juiz De Fora,SIGHT,101,6,Yes,2,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidade Federal De Juiz De Fora,WIE",SBA13491,Affinity Group,Universidade Federal De Juiz De Fora,WIE,86,6,Yes,16,,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidade Federal Rural do Semi-Arido,WIE",SBA99373,Affinity Group,Universidade Federal Rural do Semi-Arido,WIE,18,6,Yes,7,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Universidade Federal De Juiz De Fora,WIE",SBA13491,Affinity Group,Universidade Federal De Juiz De Fora,WIE,86,6,Yes,17,,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Universidade Federal Rural do Semi-Arido,WIE",SBA99373,Affinity Group,Universidade Federal Rural do Semi-Arido,WIE,17,6,Yes,7,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Universidade Federal da Paraiba,WIE",SBA14711,Affinity Group,Universidade Federal da Paraiba,WIE,9,6,Yes,0,,6,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
 "Universidade Federal de Alagoas,WIE",SBA10043,Affinity Group,Universidade Federal de Alagoas,WIE,9,6,Yes,0,,8,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
-"Universidade Federal de Mato Grosso do Sul,WIE",SBA11589,Affinity Group,Universidade Federal de Mato Grosso do Sul,WIE,11,6,Yes,14,,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
+"Universidade Federal de Mato Grosso do Sul,WIE",SBA11589,Affinity Group,Universidade Federal de Mato Grosso do Sul,WIE,12,6,Yes,14,,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "Universidade Federal de Pernambuco,WIE",SBA99374,Affinity Group,Universidade Federal de Pernambuco,WIE,6,6,Yes,5,,2,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
-"Universidade Federal de Santa Maria, WIE",SBA15155,Affinity Group,Universidade Federal de Santa Maria,WIE,28,6,Yes,2,,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Universidade Federal de Santa Maria, WIE",SBA15155,Affinity Group,Universidade Federal de Santa Maria,WIE,28,6,Yes,2,,8,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Universidade Federal do ABC, WIE",SBA03741,Affinity Group,Universidade Federal do ABC,WIE,5,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidade Federal do Acre,WIE",SBA60096817,Affinity Group,Universidade Federal do Acre,WIE,4,6,No,0,,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
 Universidade Federal do Amapa SB SIGHT,SBA35736S,Affinity Group,Universidade Federal do Amapa,SB SIGHT,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidade Federal do Amapa,WIE",SBA35736,Affinity Group,Universidade Federal do Amapa,WIE,7,6,Yes,2,,2,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidade Federal do Para, WIE",SBA02271,Affinity Group,Universidade Federal do Para,WIE,7,6,Yes,0,,1,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidade Federal do Reconcavo da Bahia,WIE",SBA20150,Affinity Group,Universidade Federal do Reconcavo da Bahia,WIE,22,6,Yes,4,,4,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
-"Universidade Federal do Rio Grande do Norte,WIE",SBA66301,Affinity Group,Universidade Federal do Rio Grande do Norte,WIE,89,6,Yes,4,,2,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
+"Universidade Federal do Rio Grande do Norte,WIE",SBA66301,Affinity Group,Universidade Federal do Rio Grande do Norte,WIE,90,6,Yes,4,,2,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
 "Universidade Federal do Rio de Janeiro,WIE",SBA03101,Affinity Group,Universidade Federal do Rio de Janeiro,WIE,5,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidade Federal do Vale do Sao Francisco,WIE",SBA13801,Affinity Group,Universidade Federal do Vale do Sao Francisco,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidade Veiga de Almeida UVA,WIE",SBA11750,Affinity Group,Universidade Veiga de Almeida UVA,WIE,2,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -294,15 +294,15 @@ Costa Rica Institute of Technology,STB39461,Student Branch,Costa Rica Institute 
 De La Salle University,STB40010389,Student Branch,De La Salle University,,6,12,No,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,1/3,Not Met
 Escola Politecnica Universidade de Sao Paulo,STB03651,Student Branch,Escola Politecnica Universidade de Sao Paulo,,10,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Escola de Engenharia de Sao Carlos,STB03151,Student Branch,Escola de Engenharia de Sao Carlos,,30,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
-Escuela Colombiana De Ingenieria Julio Garavito,STB27011,Student Branch,Escuela Colombiana De Ingenieria Julio Garavito,,10,12,No,1,,1,4,No,Yes,Yes,,Yes,Yes,No,Yes,Met,1/3,Not Met
+Escuela Colombiana De Ingenieria Julio Garavito,STB27011,Student Branch,Escuela Colombiana De Ingenieria Julio Garavito,,10,12,No,2,,0,4,No,Yes,Yes,,Yes,Yes,No,Yes,Met,1/3,Not Met
 Escuela Colombiana de Carreras Industriales,STB05421,Student Branch,Escuela Colombiana de Carreras Industriales,,21,12,Yes,6,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Escuela De Aviacion Del Ejercito,STB60204105,Student Branch,Escuela De Aviacion Del Ejercito,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Escuela Especializada Ingenieria ITCA-FEPADE,STB11409,Student Branch,Escuela Especializada Ingenieria ITCA-FEPADE,,23,12,Yes,16,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Escuela Especializada Ingenieria ITCA-FEPADE,STB11409,Student Branch,Escuela Especializada Ingenieria ITCA-FEPADE,,25,12,Yes,16,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Escuela Militar de Ingenieria-La Paz,STB60961,Student Branch,Escuela Militar de Ingenieria-La Paz,,24,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Escuela Militar de Ingenieria-Santa Cruz,STB11681,Student Branch,Escuela Militar de Ingenieria-Santa Cruz,,0,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
-Escuela Politecnica Nacional,STB12801,Student Branch,Escuela Politecnica Nacional,,256,12,Yes,26,,9,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Escuela Superior Politecnica Del Litoral,STB19041,Student Branch,Escuela Superior Politecnica del Litoral,,283,12,Yes,23,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Escuela Superior Politecnica de Chimborazo,STB65531,Student Branch,Escuela Superior Politecnica de Chimborazo,,269,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Escuela Politecnica Nacional,STB12801,Student Branch,Escuela Politecnica Nacional,,257,12,Yes,31,,4,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Escuela Superior Politecnica Del Litoral,STB19041,Student Branch,Escuela Superior Politecnica del Litoral,,284,12,Yes,23,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Escuela Superior Politecnica de Chimborazo,STB65531,Student Branch,Escuela Superior Politecnica de Chimborazo,,272,12,Yes,13,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Escuela Superior de Computo del IPN,STB66061,Student Branch,Escuela Superior de Computo del IPN,,13,12,Yes,3,,1,4,No,Yes,No,,Yes,Yes,Yes,No,Partial,1/3,Not Met
 Escuela Tecnologica Instituto Tecnico Central,STB13041,Student Branch,Escuela Tecnologica Instituto Tecnico Central,,11,12,No,1,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Faculdade de Tecnologia Senai Cimatec,STB06891,Student Branch,Faculdade de Tecnologia Senai Cimatec,,9,12,No,1,,0,4,No,No,No,,Yes,No,No,No,Not Met,0/3,Not Met
@@ -314,8 +314,8 @@ Federal Fluminense University,STB20521,Student Branch,Federal Fluminense Univers
 Federal Institute of Paraiba-Campina Grande,STB13561,Student Branch,Federal Institute of Paraiba-Campina Grande,,20,12,Yes,0,,3,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Federal Institute of Rio Grande do Norte,STB60229023,Student Branch,Federal Institute of Rio Grande do Norte,,24,12,Yes,0,,2,4,No,Yes,Yes,,Yes,Yes,No,Yes,Met,2/3,Not Met
 Federal University of Amazonas,STB60021833,Student Branch,Federal University of Amazonas,,23,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
-Federal University of Bahia,STB93051,Student Branch,Federal University of Bahia,,62,12,Yes,8,,27,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Federal University of Ceara,STB62081,Student Branch,Federal University of Ceara,,94,12,Yes,0,,7,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Federal University of Bahia,STB93051,Student Branch,Federal University of Bahia,,63,12,Yes,8,,27,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Federal University of Ceara,STB62081,Student Branch,Federal University of Ceara,,98,12,Yes,0,,7,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Federal University of Goias,STB08571,Student Branch,Federal University of Goias,,71,12,Yes,6,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Federal University of Mato Grosso,STB40192365,Student Branch,Federal University of Mato Grosso,,14,12,Yes,1,,0,4,No,Yes,No,,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
 Federal University of Minas Gerais,STB12521,Student Branch,Federal University of Minas Gerais,,27,12,Yes,1,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
@@ -333,14 +333,14 @@ Federal University of Vicosa,STB66311,Student Branch,Federal University of Vicos
 Federico Santa Maria Technical University,STB04321,Student Branch,Federico Santa Maria Technical University,,54,12,Yes,1,,3,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Fidelitas Univ,STB62171,Student Branch,Fidelitas Univ,,5,12,No,1,,0,4,No,Yes,No,,No,No,No,No,Partial,0/3,Not Met
 Fundacion Universitaria Compensar,STB60222205,Student Branch,Fundacion Universitaria Compensar,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Fundacion Universitaria Tecnologico Comfenalco,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
+Fundacion Universitaria Tecnologico Comfenalco,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Granada Univ Militar Nueva,STB63981,Student Branch,Granada Univ Militar Nueva,,12,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
-Honduras Univ Nacional Autonoma,STB28241,Student Branch,Honduras Univ Nacional Autonoma,,55,12,Yes,7,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Honduras Univ Nacional Autonoma,STB28241,Student Branch,Honduras Univ Nacional Autonoma,,55,12,Yes,12,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 IES 9012 San Rafael en Informatica,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 IFBA-Campus Vitoria da Conquista,STB39666,Student Branch,IFBA-Campus Vitoria da Conquista,,10,12,No,0,,0,4,No,No,Yes,,No,No,No,Yes,Partial,0/3,Not Met
 Icesi University,STB02571,Student Branch,Icesi University,,52,12,Yes,29,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Inst Fed de Educacao Ciencia e Tecn da Paraiba,STB04261,Student Branch,Inst Fed de Educacao Ciencia e Tecn da Paraiba,,10,12,No,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,1/3,Not Met
-Inst Politecnico Nacional Micro y Nanotecnologias,STB60233006,Student Branch,Inst Politecnico Nacional Micro y Nanotecnologias,,18,12,Yes,21,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Inst Politecnico Nacional Micro y Nanotecnologias,STB60233006,Student Branch,Inst Politecnico Nacional Micro y Nanotecnologias,,18,12,Yes,22,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Inst Superior Tec Privado TECSUP,STB12001,Student Branch,Inst Superior Tec Privado TECSUP,,143,12,Yes,54,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Inst Superior Tecnologico Martha Bucaram Roldos,STB60222645,Student Branch,Inst Superior Tecnologico Martha Bucaram Roldos,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Inst Tec Estudios Sup - Sonora Norte,STB60242562,Student Branch,Inst Tec Estudios Sup - Sonora Norte,,37,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
@@ -359,11 +359,11 @@ Instituto Federal de Educacao Ciencia e Tec-Bahia,STB64651,Student Branch,Instit
 Instituto Maua de Tecnologia,STB40243147,Student Branch,Instituto Maua de Tecnologia,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 "Instituto Nac De Astrofisica,Optica & Electronica",STB27051,Student Branch,"Instituto Nac De Astrofisica,Optica & Electronica",,24,12,Yes,15,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Instituto Politecnico Nacional Culhuacan-Esime,STB29441,Student Branch,Instituto Politecnico Nacional Culhuacan-Esime,,41,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
-Instituto Politecnico Nacional-Azcapotzalco,STB40111287,Student Branch,Instituto Politecnico Nacional-Azcapotzalco,,6,12,No,2,,0,4,No,No,No,,No,No,No,Yes,Not Met,0/3,Not Met
+Instituto Politecnico Nacional-Azcapotzalco,STB40111287,Student Branch,Instituto Politecnico Nacional-Azcapotzalco,,6,12,No,2,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Instituto Politecnico Nacional-ESIME Zacatenco,STB00571,Student Branch,Instituto Politecnico Nacional-ESIME Zacatenco,,56,12,Yes,15,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Instituto Politécnico Nacional-UPIIZ,STB60240676,Student Branch,Instituto Politécnico Nacional-UPIIZ,,21,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
 Instituto Tec De Aguascalientes,STB36051,Student Branch,Instituto Tec De Aguascalientes,,6,12,No,3,,5,4,No,Yes,Yes,,No,No,Yes,No,Met,1/3,Not Met
-Instituto Tec Estudios-Monterrey,STB05171,Student Branch,Instituto Tec Estudios-Monterrey,,28,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
+Instituto Tec Estudios-Monterrey,STB05171,Student Branch,Instituto Tec Estudios-Monterrey,,29,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
 Instituto Tec de Estudio Sup Monterrey-Guadalajara,STB39931,Student Branch,Insitutto Tec de Estudio Sup Monterrey-Guadalajara,,13,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Instituto Tec de Estudios Superior de Los Cabos,STB07171,Student Branch,Instituto Tec de Estudios Superior de Los Cabos,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Instituto Tecnologico Autonomo De Mexico,STB39981,Student Branch,Instituto Tecnologico Autonomo De Mexico,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -390,7 +390,7 @@ Instituto Tecnologico Superior de Atlixco,STB11479,Student Branch,Instituto Tecn
 Instituto Tecnologico Superior de Coatzacoalcos,STB03571,Student Branch,Instituto Tecnologico Superior de Coatzacoalcos,,57,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Instituto Tecnologico Superior de Comalcalco,STB12301,Student Branch,Instituto Tecnologico Superior de Comalcalco,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Instituto Tecnologico Superior de Guanajuato,STB17441,Student Branch,Instituto Tecnologico Superior de Guanajuato,,10,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Instituto Tecnologico Superior de Huauchinango,STB60207226,Student Branch,Instituto Tecnologico Superior de Huauchinango,,77,12,Yes,6,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Instituto Tecnologico Superior de Huauchinango,STB60207226,Student Branch,Instituto Tecnologico Superior de Huauchinango,,82,12,Yes,6,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Instituto Tecnologico Superior de Huichapan,STB14921,Student Branch,Instituto Tecnologico Superior de Huichapan,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Instituto Tecnologico Superior de Lerdo,STB60631,Student Branch,Instituto Tecnologico Superior de Lerdo,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Instituto Tecnologico Superior de Misantla,STB60224241,Student Branch,Instituto Tecnologico Superior de Misantla,,16,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
@@ -421,7 +421,7 @@ La Universidad Nacional Agraria de la Selva,STB64287,Student Branch,La Universid
 Leon Instituto Tecnologico,STB11011,Student Branch,Leon Instituto Tecnologico,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Mackenzie University-Escola De Eng,STB11071,Student Branch,Mackenzie University-Escola De Eng,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 National Univ of Central Buenos Aires (UNICEN),STB61851,Student Branch,National University of Central Buenos Aires,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-National University of Costa Rica,STB40239987,Student Branch,National University of Costa Rica,,42,12,Yes,10,,4,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+National University of Costa Rica,STB40239987,Student Branch,National University of Costa Rica,,42,12,Yes,11,,4,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 National University of Entre Rios,STB13251,Student Branch,National University of Entre Rios,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 National University of Rio Cuarto,STB63731,Student Branch,National University of Rio Cuarto,,7,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 National University of the Northeast-Argentina,STB40000286,Student Branch,National University of the Northeast-Argentina,,40,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
@@ -433,10 +433,10 @@ Polytechnic University of Puerto Rico,STB29291,Student Branch,Polytechnic Univer
 Pontifical Catholic University of Minas Gerais,STB04981,Student Branch,Pontifical Catholic University of Minas Gerais,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Pontifical Catholic University of Rio de Janeiro,STB14071,Student Branch,Pontifical Catholic University of Rio de Janeiro,,8,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Pontificia Univ Javeriana Sede Bogota,STB04591,Student Branch,Pontificia Univ Javeriana Sede Bogota,,54,12,Yes,100,,5,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Pontificia Universidad Catolica de Chile,STB09191,Student Branch,Pontificia Universidad Catolica de Chile,,51,12,Yes,3,,14,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Pontificia Universidad Catolica de Chile,STB09191,Student Branch,Pontificia Universidad Catolica de Chile,,52,12,Yes,4,,14,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Pontificia Universidad Catolica de Valparaiso,STB21611,Student Branch,Pontificia Universidad Catolica de Valparaiso,,63,12,Yes,1,,4,4,No,Yes,Yes,,No,No,Yes,Yes,Met,2/3,Not Met
 Pontificia Universidad Catolica del Ecuador,STB62531,Student Branch,Pontificia Universidad Catolica del Ecuador,,4,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
-Pontificia Universidad Catolica del Peru,STB03241,Student Branch,Pontificia Universidad Catolica del Peru,,130,12,Yes,245,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
+Pontificia Universidad Catolica del Peru,STB03241,Student Branch,Pontificia Universidad Catolica del Peru,,131,12,Yes,245,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Pontificia Universidad Javeriana-Cali,STB60181,Student Branch,Pontificia Universidad Javeriana-Cali,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Puerto Rico Univ Of-Mayaguez,STB01571,Student Branch,Puerto Rico Univ Of-Mayaguez,,205,12,Yes,11,,0,4,Yes,Yes,Yes,,Yes,Yes,No,No,Met,3/3,Met
 Rafael Landivar University,STB97041,Student Branch,Rafael Landivar University,,17,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
@@ -460,11 +460,11 @@ UNITEC - San Pedro Sula,STB99375,Student Branch,Universidad Tec. Centroamericana
 UPIBI - IPN,STB65511,Student Branch,UPIBI - IPN,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 UTN-Facultad Regional San Nicolas,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 UVM Guadalajara Sur,STB11758,Student Branch,Universidad del Valle de Mexico-Guadalajara Sur,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,STB62811,Student Branch,Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,,90,12,Yes,20,,13,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,STB62811,Student Branch,Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,,91,12,Yes,20,,13,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Unidades Tecnologicas de Santander,STB60137284,Student Branch,Unidades Tecnologicas de Santander,,16,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
 Unifesspa–Federal Univ of South and Southeast-Pará,STB60236490,Student Branch,Unifesspa–Federal Univ of South and Southeast-Pará,,13,12,Yes,2,,2,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Univ Autonoma Metropolitana-Iztapalapa,STB39941,Student Branch,Univ Autonoma Metropolitana-Iztapalapa,,9,12,No,1,,1,4,No,Yes,Yes,,No,Yes,No,No,Met,1/3,Not Met
-Univ Autonoma del Estado de Hidalgo - Tlahuelilpan,STB60217858,Student Branch,Univ Autonoma del Estado de Hidalgo - Tlahuelilpan,,0,12,No,3,,0,4,No,Yes,Yes,,No,Yes,Yes,No,Met,1/3,Not Met
+Univ Autonoma del Estado de Hidalgo - Tlahuelilpan,STB60217858,Student Branch,Univ Autonoma del Estado de Hidalgo - Tlahuelilpan,,0,12,No,3,,1,4,No,Yes,Yes,,No,Yes,Yes,No,Met,1/3,Not Met
 Univ Cooperativa De Colombia Sede Bogota,STB62391,Student Branch,Univ Cooperativa De Colombia Sede Bogota,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Univ Cooperativa de Colombia Sede Santa Martac,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,12,Yes,18,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Univ De Ibague - Coruniversitaria,STB62121,Student Branch,Univ De Ibague - Coruniversitaria,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -482,7 +482,7 @@ Univ Nacional de Villarrica del Espiritu Santo,STB60216316,Student Branch,Univ N
 Univ Nacional de la Patagonia San Juan Bosco,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Univ Pontificia Bolivariana (UPB),STB09021,Student Branch,Univ Pontificia Bolivariana (UPB),,5,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Univ Santo Tomas De Aquino,STB09851,Student Branch,Univ Santo Tomas De Aquino,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Univ Tec Centroamericana - UNITEC,STB14691,Student Branch,Universidad Tecnologica Centroamericana,,59,12,Yes,21,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Univ Tec Centroamericana - UNITEC,STB14691,Student Branch,Universidad Tecnologica Centroamericana,,61,12,Yes,21,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Univerdade Estadual Paulista,STB62761,Student Branch,Univerdade Estadual Paulista,,23,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad APEC,STB18771,Student Branch,Universidad APEC,,10,12,No,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,1/3,Not Met
 Universidad Adolfo Ibanez,STB11521,Student Branch,Universidad Adolfo Ibanez,,5,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -490,18 +490,18 @@ Universidad Ana G. Mendez,STB61461,Student Branch,Universidad Ana G Mendez,,8,12
 Universidad Andina del Cusco,STB10182,Student Branch,Universidad Andina del Cusco,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Andres Bello,STB10224,Student Branch,Universidad Andres Bello,,28,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Argentina de la Empresa,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad Austral De Chile,STB20241,Student Branch,Universidad Austral De Chile,,25,12,Yes,3,,2,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Universidad Austral De Chile,STB20241,Student Branch,Universidad Austral De Chile,,25,12,Yes,4,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Autonoma Gabriel Rene Moreno,STB60200848,Student Branch,Universidad Autonoma Gabriel Rene Moreno,,5,12,No,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,1/3,Not Met
 Universidad Autonoma Metropolitana Lerma Campus,STB60214183,Student Branch,Universidad Autonoma Metropolitana Lerma Campus,,41,12,Yes,3,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-Universidad Autonoma de Aguascalientes,STB60021134,Student Branch,Universidad Autonoma de Aguascalientes,,31,12,Yes,17,,8,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidad Autonoma de Aguascalientes,STB60021134,Student Branch,Universidad Autonoma de Aguascalientes,,32,12,Yes,17,,8,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Autonoma de Bucaramanga,STB65361,Student Branch,Universidad Autonoma de Bucaramanga,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Autonoma de Campeche,STB65681,Student Branch,Universidad Autonoma de Campeche,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Autonoma de Chihuahua,STB11592,Student Branch,Universidad Autonoma de Chihuahua,,48,12,Yes,11,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Autonoma de Ciudad Juarez,STB65721,Student Branch,Universidad Autonoma de Ciudad Juarez,,8,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Autonoma de Guadalajara,STB99961,Student Branch,Universidad Autonoma de Guadalajara,,4,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad Autonoma de Nuevo Leon,STB59501,Student Branch,Universidad Autonoma de Nuevo Leon,,91,12,Yes,10,,6,4,Yes,Yes,Yes,,No,No,No,No,Met,3/3,Met
+Universidad Autonoma de Nuevo Leon,STB59501,Student Branch,Universidad Autonoma de Nuevo Leon,,91,12,Yes,11,,6,4,Yes,Yes,Yes,,No,No,No,No,Met,3/3,Met
 Universidad Autonoma de Occidente,STB29341,Student Branch,Universidad Autonoma de Occidente,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad Autonoma de Queretaro,STB61841,Student Branch,Universidad Autonoma de Queretaro,,18,12,Yes,7,,14,4,Yes,No,Yes,,No,No,No,Yes,Partial,2/3,Not Met
+Universidad Autonoma de Queretaro,STB61841,Student Branch,Universidad Autonoma de Queretaro,,18,12,Yes,7,,15,4,Yes,No,Yes,,No,No,No,Yes,Partial,2/3,Not Met
 Universidad Autonoma de San Luis Potosi,STB16891,Student Branch,Universidad Autonoma de San Luis Potosi,,17,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Universidad Autonoma de Tlaxcala,STB63481,Student Branch,Universidad Autonoma de Tlaxcala,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Autonoma de Yucatan,STB03105,Student Branch,Universidad Autonoma de Yucatan,,40,12,Yes,2,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
@@ -512,7 +512,7 @@ Universidad Autonoma del Carmen,STB09251,Student Branch,Universidad Autonoma del
 Universidad Autonoma del Estado de Mexico,STB11766,Student Branch,Universidad Autonoma del Estado de Mexico,,18,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Autonoma del Estado de Morelos,STB62781,Student Branch,Universidad Autonoma del Estado de Morelos,,16,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Universidad Autonoma del Peru,STB10180,Student Branch,Universidad Autonoma del Peru,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad Bolivariana del Ecuador,STB60216295,Student Branch,Universidad Bolivariana del Ecuador,,15,12,Yes,7,,0,4,Yes,Yes,No,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
+Universidad Bolivariana del Ecuador,STB60216295,Student Branch,Universidad Bolivariana del Ecuador,,15,12,Yes,9,,0,4,Yes,Yes,No,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 Universidad Catolica Boliviana - Cochabamba,STB03232,Student Branch,Universidad Catolica Boliviana - Cochabamba,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Catolica Boliviana La Paz,STB60821,Student Branch,Universidad Catolica Boliviana La Paz,,71,12,Yes,3,,1,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Catolica Boliviana Santa Cruz,STB10179,Student Branch,Universidad Catolica Boliviana - Santa Cruz,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -532,15 +532,15 @@ Universidad Cesar Vallejo-Piura,STB09241,Student Branch,Universidad Cesar Vallej
 Universidad Continental de Ciencias e Ingenieria,STB12011,Student Branch,Universidad Continental de Ciencias e Ingenieria,,14,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Universidad Continental-Arequipa Campus,STB60209374,Student Branch,Universidad Continental-Arequipa Campus,,17,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Cristobal Colon,STB63191,Student Branch,Universidad Cristobal Colon,,33,12,Yes,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-Universidad De Chile,STB11791,Student Branch,Universidad De Chile,,114,12,Yes,24,,7,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
+Universidad De Chile,STB11791,Student Branch,Universidad De Chile,,114,12,Yes,25,,7,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Universidad De Montevideo,STB45891747,Student Branch,Universidad De Montevideo,,8,12,No,7,,2,4,Yes,Yes,Yes,,No,No,No,Yes,Met,2/3,Not Met
 Universidad Del Azuay,STB11021,Student Branch,Universidad del Azuay,,10,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Del Bio-Bio,STB33031,Student Branch,Universidad Del Bio-Bio,,18,12,Yes,1,,1,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
 Universidad Diego Portales,STB06771,Student Branch,Universidad Diego Portales,,26,12,Yes,7,,4,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Distrital Francisco Jose de Caldas,STB04331,Student Branch,Universidad Distrital Francisco Jose de Caldas,,94,12,Yes,5,,5,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Universidad Don Bosco,STB60431,Student Branch,Universidad Don Bosco,,156,12,Yes,55,,8,4,Yes,Yes,Yes,,Yes,No,Yes,Yes,Met,3/3,Met
+Universidad Don Bosco,STB60431,Student Branch,Universidad Don Bosco,,156,12,Yes,57,,8,4,Yes,Yes,Yes,,Yes,No,Yes,Yes,Met,3/3,Met
 Universidad Dr Jose Matias Delgado,STB10117,Student Branch,Universidad Dr Jose Matias Delgado,,49,12,Yes,11,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Universidad EAFIT,STB64421,Student Branch,Universidad EAFIT,,4,12,No,1,,0,4,No,Yes,No,,No,No,No,No,Partial,0/3,Not Met
+Universidad EAFIT,STB64421,Student Branch,Universidad EAFIT,,5,12,No,1,,0,4,No,Yes,No,,No,No,No,No,Partial,0/3,Not Met
 Universidad Especializada de las Americas (UDELAS),STB60205673,Student Branch,Universidad Especializada de las Americas (UDELAS),,38,12,Yes,10,,0,4,Yes,Yes,Yes,,No,Yes,No,Yes,Met,3/3,Met
 Universidad Estadual Paulista-Guaratingueta,STB62091,Student Branch,Universidad Estadual Paulista-Guaratingueta,,9,12,No,0,,0,4,No,Yes,Yes,,Yes,Yes,No,No,Met,1/3,Not Met
 Universidad Estadual Paulista-Ilha Solteira,STB20121,Student Branch,Universidad Estadual Paulista-Ilha Solteira,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -560,11 +560,11 @@ Universidad La Salle-Mexico City,STB98811,Student Branch,Universidad La Salle-Me
 Universidad Laica Eloy Alfaro de Manabi,STB10044,Student Branch,Universidad Laica Eloy Alfaro de Manabi,,21,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Latina de Costa Rica,STB65071,Student Branch,Universidad Latina de Costa Rica,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Latina de Panama,STB64631,Student Branch,Universidad Latina de Panama,,65,12,Yes,10,,4,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Universidad Libre–Barranquilla,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,12,Yes,9,,6,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidad Libre–Barranquilla,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,12,Yes,10,,6,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Loyola,STB00081,Student Branch,Universidad Loyola,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Mariana,STB14023,Student Branch,Universidad Mariana,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Mayor,STB41581008,Student Branch,Universidad Mayor,,13,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
-Universidad Mayor de San Andres,STB13441,Student Branch,Universidad Mayor de San Andres,,143,12,Yes,23,,5,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidad Mayor de San Andres,STB13441,Student Branch,Universidad Mayor de San Andres,,143,12,Yes,36,,4,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Mayor de San Simon,STB09361,Student Branch,Universidad Mayor de San Simon,,33,12,Yes,6,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Universidad Mesoamericana,STB20235,Student Branch,Universidad Mesoamericana,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Nacional Abierta y a Distancia,STB13071,Student Branch,Universidad Nacional Abierta y a Distancia,,29,12,Yes,15,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -589,9 +589,9 @@ Universidad Nacional de Colombia Sede de La Paz,STB60227842,Student Branch,Unive
 Universidad Nacional de Cordoba,STB28491,Student Branch,Universidad Nacional de Cordoba,,33,12,Yes,2,,3,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Nacional de General San Martin,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Nacional de Ingenieria Lima,STB05821,Student Branch,Universidad Nacional de Ingenieria Lima,,135,12,Yes,5,,33,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
-Universidad Nacional de Juliaca,STB64612,Student Branch,Universidad Nacional de Juliaca,,12,12,Yes,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Universidad Nacional de Juliaca,STB64612,Student Branch,Universidad Nacional de Juliaca,,13,12,Yes,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Nacional de La Plata,STB02551,Student Branch,Universidad Nacional de La Plata,,10,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad Nacional de Mar del Plata,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,12,Yes,13,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidad Nacional de Mar del Plata,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,27,12,Yes,13,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Nacional de Piura,STB07491,Student Branch,Universidad Nacional de Piura,,20,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Nacional de Rosario,STB11691,Student Branch,Universidad Nacional de Rosario,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Nacional de San Agustin,STB37031,Student Branch,Universidad Nacional de San Agustin,,62,12,Yes,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
@@ -611,15 +611,15 @@ Universidad Panamericana - Bonaterra,STB33751,Student Branch,Universidad Panamer
 Universidad Panamericana Campus Guadalajara,STB60209096,Student Branch,Universidad Panamericana Campus Guadalajara,,1,12,No,1,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Particular Ricardo Palma,STB40501,Student Branch,Universidad Particular Ricardo Palma,,28,12,Yes,1,,4,4,No,Yes,No,,Yes,Yes,Yes,No,Partial,1/3,Not Met
 Universidad Pedagogica Nacional,STB08221,Student Branch,Universidad Pedagogica Nacional,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad Pedagogica Y Tec de Colombia,STB60931,Student Branch,Universidad Pedagogica Y Tec de Colombia,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
+Universidad Pedagogica Y Tec de Colombia,STB60931,Student Branch,Universidad Pedagogica Y Tec de Colombia,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Peruana Cayetano Heredia,STB11477,Student Branch,Universidad Peruana Cayetano Heredia,,11,12,No,0,,1,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,1/3,Not Met
 Universidad Peruana Los Andes,STB18581,Student Branch,Universidad Peruana Los Andes,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad Peruana de Ciencias Aplicadas,STB60381,Student Branch,Universidad Peruana de Ciencias Aplicadas,,180,12,Yes,13,,6,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidad Peruana de Ciencias Aplicadas,STB60381,Student Branch,Universidad Peruana de Ciencias Aplicadas,,185,12,Yes,13,,6,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Piloto de Colombia,STB81721,Student Branch,Universidad Piloto de Colombia,,22,12,Yes,22,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Politecnica Salesiana - Quito,STB00751,Student Branch,Universidad Politecnica Salesiana - Quito,,37,12,Yes,1,,0,4,No,Yes,Yes,,Yes,No,Yes,Yes,Met,2/3,Not Met
-Universidad Politecnica Salesiana-Cuenca,STB65241,Student Branch,Universidad Politecnica Salesiana-Cuenca,,172,12,Yes,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Universidad Politecnica Salesiana-Cuenca,STB65241,Student Branch,Universidad Politecnica Salesiana-Cuenca,,173,12,Yes,9,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Politecnica Salesiana-Guayaquil,STB02631,Student Branch,Universidad Politecnica Salesiana-Guayaquil,,38,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-Universidad Politecnica Taiwan Paraguay,STB60216319,Student Branch,Universidad Politecnica Taiwan Paraguay,,18,12,Yes,3,,4,4,No,Yes,Yes,,Yes,Yes,No,No,Met,2/3,Not Met
+Universidad Politecnica Taiwan Paraguay,STB60216319,Student Branch,Universidad Politecnica Taiwan Paraguay,,18,12,Yes,3,,5,4,No,Yes,Yes,,Yes,Yes,No,No,Met,2/3,Not Met
 Universidad Politecnica de Aguascalientes,STB60093943,Student Branch,Universidad Politecnica de Aguascalientes,,60,12,Yes,7,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Politecnica de El Salvador,STB30041,Student Branch,Universidad Politecnica de El Salvador,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Politecnica de Pachuca,STB13261,Student Branch,Universidad Politecnica de Pachuca,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -656,7 +656,7 @@ Universidad Surcolombiana,STB16735,Student Branch,Universidad Surcolombiana,,25,
 Universidad Tec Milenio Campus Las Torres,STB10021,Student Branch,Universidad Tec Milenio Campus Las Torres,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Technologica De Morelia,STB18021,Student Branch,Universidad Tecnologica de Morelia,,5,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Technologica Metropolitana,STB01991,Student Branch,Universidad Tecnologica Metropolitana,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad Tecnica Del Norte,STB65891,Student Branch,Universidad Tecnica del Norte,,218,12,Yes,3,,1,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Universidad Tecnica Del Norte,STB65891,Student Branch,Universidad Tecnica del Norte,,221,12,Yes,3,,1,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Tecnica Estatal de Quevedo,STB60216631,Student Branch,Universidad Tecnica Estatal de Quevedo,,46,12,Yes,6,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Tecnica Particular de Loja,STB63711,Student Branch,Universidad Tecnica Particular de Loja,,17,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Tecnica de Ambato,STB65711,Student Branch,Universidad Tecnica de Ambato,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -682,7 +682,7 @@ Universidad Tecnológica Privada de Santa Cruz,STB60223996,Student Branch,Univer
 Universidad Tecnológica del Uruguay,STB60216685,Student Branch,Universidad Tecnológica del Uruguay,,28,12,Yes,7,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Universidad UTE,STB60242561,Student Branch,Universidad UTE,,5,12,No,1,,0,4,No,Yes,No,,Yes,Yes,Yes,Yes,Partial,0/3,Not Met
 Universidad Vasco de Quiroga,STB45891557,Student Branch,Universidad Vasco de Quiroga,,32,12,Yes,1,,0,4,No,Yes,Yes,,No,Yes,Yes,Yes,Met,2/3,Not Met
-Universidad Veracruzana - FIME,STB01022,Student Branch,Universidad Veracruzana - FIME,,55,12,Yes,5,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
+Universidad Veracruzana - FIME,STB01022,Student Branch,Universidad Veracruzana - FIME,,55,12,Yes,5,,4,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Universidad Veracruzana FIE,STB60191,Student Branch,Universidad Veracruzana FIE,,108,12,Yes,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Veracruzana Ing Boca del Rio,STB65671,Student Branch,Universidad Veracruzana Ing Boca del Rio,,155,12,Yes,18,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Veracruzana Microna,STB29161,Student Branch,Universidad Veracruzana Microna,,9,12,No,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,1/3,Not Met
@@ -701,14 +701,14 @@ Universidad de Costa Rica,STB11121,Student Branch,Universidad de Costa Rica,,41,
 Universidad de Costa Rica - Sede Guanacaste,STB10064,Student Branch,Universidad de Costa Rica - Sede Guanacaste,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad de Cuenca,STB86091,Student Branch,Universidad de Cuenca,,30,12,Yes,0,,0,4,No,Yes,No,,Yes,Yes,Yes,No,Partial,1/3,Not Met
 Universidad de Cundinamarca,STB64431,Student Branch,Universidad de Cundinamarca,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad de Guadalajara,STB05521,Student Branch,Universidad de Guadalajara,,94,12,Yes,8,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
+Universidad de Guadalajara,STB05521,Student Branch,Universidad de Guadalajara,,94,12,Yes,10,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Universidad de Guadalajara - Cutlajo,STB60216885,Student Branch,Universidad de Guadalajara - Cutlajo,,28,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad de Guadalajara-Valles,STB11553,Student Branch,Universidad de Guadalajara-Valles,,3,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Universidad de Guanajuato,STB15131,Student Branch,Universidad de Guanajuato,,34,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Universidad de Ingenieria y Tecnologia - UTEC,STB14431,Student Branch,Universidad de Ingenieria y Tecnologia - UTEC,,81,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
 Universidad de Investigacion y Desarrollo,STB64635,Student Branch,Universidad de Investigacion y Desarrollo,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad de Las Americas-Puebla,STB16711,Student Branch,Univ de Las Americas-Puebla,,25,12,Yes,7,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
-Universidad de Lima,STB64011,Student Branch,Universidad de Lima,,12,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
+Universidad de Las Americas-Puebla,STB16711,Student Branch,Univ de Las Americas-Puebla,,27,12,Yes,7,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
+Universidad de Lima,STB64011,Student Branch,Universidad de Lima,,13,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Universidad de Los Andes-Merida,STB17851,Student Branch,Universidad de Los Andes-Merida,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad de Los Lagos,STB60243777,Student Branch,Universidad de Los Lagos,,16,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad de Medellin,STB07871,Student Branch,Universidad de Medellin,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -722,20 +722,20 @@ Universidad de San Buenaventura,STB62571,Student Branch,Universidad de San Buena
 Universidad de San Buenaventura - Cali,STB07901,Student Branch,Universidad de San Buenaventura - Cali,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad de San Carlos de Guatemala,STB17091,Student Branch,Universidad de San Carlos de Guatemala,,64,12,Yes,5,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad de San Martin de Porres,STB62541,Student Branch,Universidad de San Martin de Porres,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad de Santiago de Chile,STB92021,Student Branch,Universidad de Santiago de Chile,,50,12,Yes,26,,2,4,Yes,Yes,No,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
+Universidad de Santiago de Chile,STB92021,Student Branch,Universidad de Santiago de Chile,,50,12,Yes,27,,1,4,Yes,Yes,No,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 Universidad de Sonora,STB20222,Student Branch,Universidad de Sonora,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad de Sonsonate,STB07081,Student Branch,Universidad de Sonsonate,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad de Sucre,STB60225041,Student Branch,Universidad de Sucre,,14,12,Yes,6,,10,4,Yes,Yes,No,,No,No,No,No,Partial,2/3,Not Met
+Universidad de Sucre,STB60225041,Student Branch,Universidad de Sucre,,14,12,Yes,6,,16,4,Yes,Yes,Yes,,No,No,No,No,Met,3/3,Met
 Universidad de Talca,STB60063426,Student Branch,Universidad de Talca,,15,12,Yes,1,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
 Universidad de Tarapaca,STB29371,Student Branch,Universidad de Tarapaca,,3,12,No,0,,0,4,No,Yes,No,,No,No,No,No,Partial,0/3,Not Met
 Universidad de Valparaiso,STB64627,Student Branch,Universidad de Valparaiso,,28,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
 Universidad de el Salvador,STB99671,Student Branch,Universidad de el Salvador,,94,12,Yes,10,,20,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
-Universidad de la Costa,STB65981,Student Branch,Universidad de la Costa,,72,12,Yes,36,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Universidad de la Fuerzas Armadas ESPE - Latacunga,STB11457,Student Branch,Universidad de la Fuerzas Armadas ESPE - Latacunga,,56,12,Yes,6,,3,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
+Universidad de la Costa,STB65981,Student Branch,Universidad de la Costa,,72,12,Yes,39,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidad de la Fuerzas Armadas ESPE - Latacunga,STB11457,Student Branch,Universidad de la Fuerzas Armadas ESPE - Latacunga,,57,12,Yes,6,,3,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
 Universidad de la Sabana,STB66041,Student Branch,Universidad de la Sabana,,37,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,No,No,Yes,Met,3/3,Met
-Universidad de las Americas-Quito,STB10045,Student Branch,Universidad de las Americas-Quito,,72,12,Yes,0,,0,4,No,Yes,No,,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
-Universidad de las Fuerzas Armadas - ESPE,STB63741,Student Branch,Universidad de las Fuerzas Armadas - ESPE,,151,12,Yes,25,,2,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
-Universidad de los Andes,STB12991,Student Branch,Universidad de los Andes,,124,12,Yes,124,,9,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidad de las Americas-Quito,STB10045,Student Branch,Universidad de las Americas-Quito,,73,12,Yes,0,,0,4,No,Yes,No,,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
+Universidad de las Fuerzas Armadas - ESPE,STB63741,Student Branch,Universidad de las Fuerzas Armadas - ESPE,,153,12,Yes,25,,2,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
+Universidad de los Andes,STB12991,Student Branch,Universidad de los Andes,,124,12,Yes,131,,9,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad de los Llanos,STB02331,Student Branch,Universidad de los Llanos,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad del Cauca,STB09161,Student Branch,Universidad del Cauca,,57,12,Yes,22,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad del Cono Sur de las Americas,STB04861,Student Branch,Universidad del Cono Sur de Las Americas,,16,12,Yes,2,,2,4,No,Yes,Yes,,Yes,Yes,No,No,Met,2/3,Not Met
@@ -748,9 +748,9 @@ Universidad del Rosario,STB99411,Student Branch,Universidad del Rosario,,15,12,Y
 Universidad del Salvador,STB63451,Student Branch,Universidad del Salvador,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad del Sol,STB62511,Student Branch,Universidad del Sol,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad del Valle,STB95801,Student Branch,Universidad del Valle,,111,12,Yes,53,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Universidad del Valle de Atemajac,STB63131,Student Branch,Universidad del Valle de Atemajac,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
+Universidad del Valle de Atemajac,STB63131,Student Branch,Universidad del Valle de Atemajac,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad del Valle de Guatemala,STB28211,Student Branch,Universidad del Valle de Guatemala,,20,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-Universidad del Valle-Cochabamba,STB11478,Student Branch,Universidad del Valle-Cochabamba,,15,12,Yes,1,,1,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
+Universidad del Valle-Cochabamba,STB11478,Student Branch,Universidad del Valle-Cochabamba,,16,12,Yes,1,,1,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Universidad del Zulia,STB29631,Student Branch,Universidad del Zulia,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad el Bosque,STB60951,Student Branch,Universidad El Bosque,,7,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Universidade Estadual Paulista,STB60133266,Student Branch,Universidade Estadual Paulista,,15,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
@@ -758,16 +758,16 @@ Universidade Estadual de Campinas,STB91201,Student Branch,Universidade Estadual 
 Universidade Estadual de Feira de Santana,STB11151,Student Branch,Universidade Estadual de Feira de Santana,,17,12,Yes,1,,1,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidade Estadual de Maringa,STB64306,Student Branch,Universidade Estadual de Maringa,,24,12,Yes,0,,2,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidade Estadual do Oeste do Parana,STB61791,Student Branch,Universidade Estadual do Oeste do Parana,,14,12,Yes,1,,2,4,No,Yes,No,,Yes,Yes,No,No,Partial,1/3,Not Met
-Universidade Federal De Juiz De Fora,STB13491,Student Branch,Universidade Federal De Juiz De Fora,,105,12,Yes,67,,9,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
+Universidade Federal De Juiz De Fora,STB13491,Student Branch,Universidade Federal De Juiz De Fora,,105,12,Yes,77,,9,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Universidade Federal Rural de Pernambuco,STB11448,Student Branch,Universidade Federal Rural de Pernambuco,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidade Federal Rural do Semi-Arido,STB99373,Student Branch,Universidade Federal Rural do Semi-Arido,,29,12,Yes,0,,0,4,No,No,Yes,,Yes,No,No,No,Partial,1/3,Not Met
+Universidade Federal Rural do Semi-Arido,STB99373,Student Branch,Universidade Federal Rural do Semi-Arido,,28,12,Yes,0,,0,4,No,No,Yes,,Yes,No,No,No,Partial,1/3,Not Met
 Universidade Federal da Paraiba,STB14711,Student Branch,Universidade Federal da Paraiba,,58,12,Yes,0,,2,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidade Federal de Alagoas,STB10043,Student Branch,Universidade Federal de Alagoas,,42,12,Yes,1,,11,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidade Federal de Campina Grande,STB05141,Student Branch,Universidade Federal de Campina Grande,,125,12,Yes,16,,2,4,Yes,Yes,Yes,,No,Yes,Yes,Yes,Met,3/3,Met
 Universidade Federal de Lavras,STB60021935,Student Branch,Universidade Federal de Lavras,,14,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidade Federal de Mato Grosso do Sul,STB11589,Student Branch,Universidade Federal de Mato Grosso do Sul,,33,12,Yes,33,,1,4,Yes,Yes,No,,No,Yes,No,Yes,Partial,2/3,Not Met
 Universidade Federal de Pernambuco,STB99374,Student Branch,Universidade Federal de Pernambuco,,31,12,Yes,0,,0,4,No,No,No,,Yes,Yes,Yes,Yes,Not Met,1/3,Not Met
-Universidade Federal de Santa Catarina,STB08701,Student Branch,Universidade Federal de Santa Catarina,,56,12,Yes,0,,0,4,No,Yes,Yes,,No,Yes,No,No,Met,2/3,Not Met
+Universidade Federal de Santa Catarina,STB08701,Student Branch,Universidade Federal de Santa Catarina,,55,12,Yes,0,,0,4,No,Yes,Yes,,No,Yes,No,No,Met,2/3,Not Met
 Universidade Federal de Santa Maria,STB15155,Student Branch,Universidade Federal de Santa Maria,,97,12,Yes,6,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Universidade Federal de Sao Carlos,STB39471,Student Branch,Universidade Federal de Sao Carlos,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidade Federal do ABC,STB03741,Student Branch,Universidade Federal do ABC,,42,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
@@ -779,7 +779,7 @@ Universidade Federal do Pampa,STB60095867,Student Branch,Universidade Federal do
 Universidade Federal do Para,STB02271,Student Branch,Universidade Federal do Para,,25,12,Yes,0,,1,4,No,Yes,No,,Yes,Yes,Yes,No,Partial,1/3,Not Met
 Universidade Federal do Para - Tucurui,STB12031,Student Branch,Universidade Federal do Para - Tucurui,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidade Federal do Reconcavo da Bahia,STB20150,Student Branch,Universidade Federal do Reconcavo da Bahia,,45,12,Yes,16,,3,4,Yes,Yes,Yes,,Yes,No,Yes,Yes,Met,3/3,Met
-Universidade Federal do Rio Grande do Norte,STB66301,Student Branch,Universidade Federal do Rio Grande do Norte,,202,12,Yes,17,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidade Federal do Rio Grande do Norte,STB66301,Student Branch,Universidade Federal do Rio Grande do Norte,,203,12,Yes,22,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidade Federal do Rio de Janeiro,STB03101,Student Branch,Universidade Federal do Rio de Janeiro,,31,12,Yes,5,,0,4,Yes,Yes,Yes,,Yes,No,Yes,No,Met,3/3,Met
 Universidade Federal do Vale do Sao Francisco,STB13801,Student Branch,Universidade Federal do Vale do Sao Francisco,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidade Tecnologica Federal do Parana,STB10175,Student Branch,Universidade Tecnologica Federal do Parana,,48,12,Yes,4,,6,4,Yes,Yes,Yes,,Yes,No,No,No,Met,3/3,Met
@@ -792,9 +792,9 @@ Universidade do Estado do Rio de Janeiro,STB63211,Student Branch,Universidade do
 Universidade do Vale do Rio dos Sinos,STB14002,Student Branch,Universidade do Vale do Rio dos Sinos,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 University Autonomous Tomas Frias,STB12131,Student Branch,University Autonomous Tomas Frias,,2,12,No,4,,0,4,Yes,Yes,No,,Yes,Yes,No,No,Partial,1/3,Not Met
 University of Atlántico,STB60239952,Student Branch,University of Atlántico,,31,12,Yes,10,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-University of Concepcion,STB04831,Student Branch,University of Concepcion,,97,12,Yes,43,,8,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+University of Concepcion,STB04831,Student Branch,University of Concepcion,,97,12,Yes,49,,7,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 University of Guayaquil,STB64620,Student Branch,University of Guayaquil,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-University of La Frontera,STB60061,Student Branch,University of La Frontera,,18,12,Yes,1,,1,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+University of La Frontera,STB60061,Student Branch,University of La Frontera,,18,12,Yes,5,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 University of Magallanes,STB20621,Student Branch,University of Magallanes,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 University of Palermo,STB08261,Student Branch,University of Palermo,,7,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 University of Pamplona,STB41556639,Student Branch,University of Pamplona,,45,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -805,10 +805,10 @@ University of Saint Francis Xavier,STB03108,Student Branch,University of Saint F
 University of San Buenaventura,STB03171,Student Branch,University of San Buenaventura,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Uruguay Catolica Univ De Damas Larranag,STB60011,Student Branch,Uruguay Univ Catolica De Damaso Larranaga,,9,12,No,2,,1,4,No,Yes,No,,No,No,No,No,Partial,0/3,Not Met
 Uruguay Univ del Trabajo,STB60001,Student Branch,Uruguay Univ del Trabajo,,0,12,No,1,,0,4,No,Yes,No,,No,No,No,No,Partial,0/3,Not Met
-West Indies Univ Of The-St Augustine,STB28151,Student Branch,West Indies Univ Of The-St Augustine,,39,12,Yes,11,,0,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
+West Indies Univ Of The-St Augustine,STB28151,Student Branch,West Indies Univ Of The-St Augustine,,39,12,Yes,12,,0,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
 Yachay Tech University,STB11735,Student Branch,Yachay Tech University,,146,12,Yes,17,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Antonio Narino University,COM19",SBC64411D,Student Branch Chapter,Antonio Narino University,COM19,28,6,Yes,1,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Antonio Narino University,EMB18",SBC64411C,Student Branch Chapter,Antonio Narino University,EMB18,21,6,Yes,2,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Antonio Narino University,COM19",SBC64411D,Student Branch Chapter,Antonio Narino University,COM19,28,6,Yes,3,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Antonio Narino University,EMB18",SBC64411C,Student Branch Chapter,Antonio Narino University,EMB18,21,6,Yes,3,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Antonio Narino University,RA24",SBC64411B,Student Branch Chapter,Antonio Narino University,RA24,30,6,Yes,3,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Antonio Narino University,TEM14",SBC64411A,Student Branch Chapter,Antonio Narino University,TEM14,29,6,Yes,4,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Antonio de Arevalo University Foundation,C16",SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,6,No,1,1,0,2,No,Yes,,No,No,No,Yes,No,Partial,0/3,Not Met
@@ -857,22 +857,22 @@ Yachay Tech University,STB11735,Student Branch,Yachay Tech University,,146,12,Ye
 "Cinvestav Zacatenco,CS23",SBC60521G,Student Branch Chapter,Cinvestav Zacatenco,CS23,11,6,Yes,11,11,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Cinvestav Zacatenco,ED15",SBC60521,Student Branch Chapter,Cinvestav Zacatenco,ED15,20,6,Yes,12,11,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Cinvestav Zacatenco,EMB18",SBC60521A,Student Branch Chapter,Cinvestav Zacatenco,EMB18,9,6,Yes,8,2,5,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
-"Cinvestav Zacatenco,NANO42",SBC60521E,Student Branch Chapter,Cinvestav Zacatenco,NANO42,21,6,Yes,17,4,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Cinvestav Zacatenco,NANO42",SBC60521E,Student Branch Chapter,Cinvestav Zacatenco,NANO42,2,6,No,17,4,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Cinvestav Zacatenco,RA24",SBC60521C,Student Branch Chapter,Cinvestav Zacatenco,RA24,10,6,Yes,0,0,3,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Cinvestav Zacatenco,SSC37",SBC60521B,Student Branch Chapter,Cinvestav Zacatenco,SSC37,26,6,Yes,9,3,5,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Cinvestav Zacatenco,SSC37",SBC60521B,Student Branch Chapter,Cinvestav Zacatenco,SSC37,26,6,Yes,9,3,6,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Cordoba Univ Tec Facultad Regional,RA24",SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Corporación Universitaria del Huila–CORHUILA,RA24",SBC60236869,Student Branch Chapter,Corporación Universitaria del Huila – CORHUILA,RA24,10,6,Yes,4,3,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "Costa Rica Inst of Technology,ED15",SBC39461J,Student Branch Chapter,Costa Rica Institute of Technology,ED15,16,6,Yes,13,6,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Costa Rica Inst of Technology,RFID741,BIO46",SBC39461F,Student Branch Chapter,Costa Rica Institute of Technology,BIO46,4,6,No,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
+"Costa Rica Inst of Technology,RFID741,BIO46",SBC39461F,Student Branch Chapter,Costa Rica Institute of Technology,BIO46,1,6,No,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
 "Costa Rica Institute of Technology,AES10",SBC39461I,Student Branch Chapter,Costa Rica Institute of Technology,AES10,12,6,Yes,2,1,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
 "Costa Rica Institute of Technology,C16",SBC39461E,Student Branch Chapter,Costa Rica Institute of Technology,C16,30,6,Yes,0,0,0,2,No,Yes,,Yes,No,Yes,Yes,Yes,Met,2/3,Not Met
 "Costa Rica Institute of Technology,CAS04",SBC39461B,Student Branch Chapter,Costa Rica Institute of Technology,CAS04,7,6,Yes,1,1,0,2,No,Yes,,No,No,No,Yes,No,Partial,1/3,Not Met
-"Costa Rica Institute of Technology,EMB18",SBC39461D,Student Branch Chapter,Costa Rica Institute of Technology,EMB18,26,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
+"Costa Rica Institute of Technology,EMB18",SBC39461D,Student Branch Chapter,Costa Rica Institute of Technology,EMB18,26,6,Yes,2,1,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Costa Rica Institute of Technology,IA34",SBC39461C,Student Branch Chapter,Costa Rica Institute of Technology,IA34,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Costa Rica Institute of Technology,IE13",SBC39461G,Student Branch Chapter,Costa Rica Institute of Technology,IE13,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Costa Rica Institute of Technology,NPS05",SBC39461A,Student Branch Chapter,Costa Rica Institute of Technology,NPS05,9,6,Yes,1,1,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
 "Costa Rica Institute of Technology,PE31",SBC39461,Student Branch Chapter,Costa Rica Institute of Technology,PE31,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Costa Rica Institute of Technology,RA24",SBC39461H,Student Branch Chapter,Costa Rica Institute of Technology,RA24,19,6,Yes,6,4,2,2,Yes,Yes,,Yes,No,Yes,No,Yes,Met,3/3,Met
+"Costa Rica Institute of Technology,RA24",SBC39461H,Student Branch Chapter,Costa Rica Institute of Technology,RA24,19,6,Yes,7,5,1,2,Yes,Yes,,Yes,No,Yes,No,Yes,Met,3/3,Met
 "De La Salle University,AES10",SBC40010389B,Student Branch Chapter,De La Salle University,AES10,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "De La Salle University,PE31",SBC40010389A,Student Branch Chapter,De La Salle University,PE31,1,6,No,0,0,0,2,No,Yes,,No,Yes,No,No,Yes,Partial,0/3,Not Met
 "De La Salle University,RA24",SBC40010389,Student Branch Chapter,De La Salle University,RA24,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -892,30 +892,30 @@ Yachay Tech University,STB11735,Student Branch,Yachay Tech University,,146,12,Ye
 "Escuela Especializada Ingenieria ITCA-FEPADE,ED15",SBC11409,Student Branch Chapter,Escuela Especializada Ingenieria ITCA-FEPADE,ED15,13,6,Yes,9,5,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Escuela Militar de Ingenieria-La Paz,C16",SBC60961,Student Branch Chapter,Escuela Militar de Ingenieria-La Paz,C16,14,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Escuela Militar de Ingenieria-La Paz,IA34",SBC609611,Student Branch Chapter,Escuela Militar de Ingenieria-La Paz,IA34,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Escuela Politecnica Nacional, C16",SBC1280A,Student Branch Chapter,Escuela Politecnica Nacional,C16,48,6,Yes,14,4,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Escuela Politecnica Nacional, CIS11",SBC1280E,Student Branch Chapter,Escuela Politecnica Nacional,CIS11,10,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
-"Escuela Politecnica Nacional, COM19",SBC12801,Student Branch Chapter,Escuela Politecnica Nacional,COM19,75,6,Yes,1,1,5,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Escuela Politecnica Nacional, PE31",SBC1280C,Student Branch Chapter,Escuela Politecnica Nacional,PE31,62,6,Yes,12,7,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Escuela Politecnica Nacional, RA24/CS23",SBC1280B,Student Branch Chapter,Escuela Politecnica Nacional,RA24/CS23,55,6,Yes,1,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Escuela Politecnica Nacional, C16",SBC1280A,Student Branch Chapter,Escuela Politecnica Nacional,C16,48,6,Yes,16,4,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Escuela Politecnica Nacional, CIS11",SBC1280E,Student Branch Chapter,Escuela Politecnica Nacional,CIS11,11,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
+"Escuela Politecnica Nacional, COM19",SBC12801,Student Branch Chapter,Escuela Politecnica Nacional,COM19,75,6,Yes,3,3,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Escuela Politecnica Nacional, PE31",SBC1280C,Student Branch Chapter,Escuela Politecnica Nacional,PE31,63,6,Yes,13,8,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Escuela Politecnica Nacional, RA24/CS23",SBC1280B,Student Branch Chapter,Escuela Politecnica Nacional,RA24/CS23,56,6,Yes,1,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Escuela Politecnica Nacional,AES10",SBC1280I,Student Branch Chapter,Escuela Politecnica Nacional,AES10,16,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Escuela Politecnica Nacional,AP03/MTT17/RFID741",SBC1280F,Student Branch Chapter,Escuela Politecnica Nacional,AP03/MTT17/RFID741,49,6,Yes,6,5,6,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Escuela Politecnica Nacional,EMB18",SBC1280G,Student Branch Chapter,Escuela Politecnica Nacional,EMB18,38,6,Yes,28,5,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Escuela Politecnica Nacional,AP03/MTT17/RFID741",SBC1280F,Student Branch Chapter,Escuela Politecnica Nacional,AP03/MTT17/RFID741,44,6,Yes,11,10,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Escuela Politecnica Nacional,EMB18",SBC1280G,Student Branch Chapter,Escuela Politecnica Nacional,EMB18,39,6,Yes,28,5,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Escuela Politecnica Nacional,PHO36",SBC12801F,Student Branch Chapter,Escuela Politecnica Nacional,PHO36,17,6,Yes,6,3,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Escuela Politecnica Nacional,TEC802/ITSS38/VT06",SBC1280H,Student Branch Chapter,Escuela Politecnica Nacional,TEC802/ITSS38/VT06,50,6,Yes,0,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Escuela Politecnica Nacional,TEC802/ITSS38/VT06",SBC1280H,Student Branch Chapter,Escuela Politecnica Nacional,TEC802/ITSS38/VT06,42,6,Yes,0,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Escuela Superior Politecnica Del Litoral,C16",SBC19041A,Student Branch Chapter,Escuela Superior Politecnica del Litoral,C16,75,6,Yes,27,13,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Escuela Superior Politecnica Del Litoral,COM19",SBC19041B,Student Branch Chapter,Escuela Superior Politecnica del Litoral,COM19,33,6,Yes,3,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Escuela Superior Politecnica Del Litoral,CS23",SBC19041F,Student Branch Chapter,Escuela Superior Politecnica del Litoral,CS23,23,6,Yes,12,7,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Escuela Superior Politecnica Del Litoral,IA34",SBC19041,Student Branch Chapter,Escuela Superior Politecnica del Litoral,IA34,101,6,Yes,57,21,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Escuela Superior Politecnica Del Litoral,OE22",SBC19041E,Student Branch Chapter,Escuela Superior Politecnica del Litoral,OE22,6,6,Yes,5,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Escuela Superior Politecnica Del Litoral,PE31",SBC19041C,Student Branch Chapter,Escuela Superior Politecnica del Litoral,PE31,61,6,Yes,15,7,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Escuela Superior Politecnica Del Litoral,RA24",SBC19041D,Student Branch Chapter,Escuela Superior Politecnica del Litoral,RA24,45,6,Yes,6,4,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Escuela Superior Politecnica Del Litoral,RA24",SBC19041D,Student Branch Chapter,Escuela Superior Politecnica del Litoral,RA24,46,6,Yes,6,4,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Escuela Superior Politecnica de Chimborazo,AP03",SBC65531A,Student Branch Chapter,Escuela Superior Politecnica de Chimborazo,AP03,32,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
-"Escuela Superior Politecnica de Chimborazo,C16",SBC65531E,Student Branch Chapter,Escuela Superior Politecnica de Chimborazo,C16,65,6,Yes,4,2,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Escuela Superior Politecnica de Chimborazo,C16",SBC65531E,Student Branch Chapter,Escuela Superior Politecnica de Chimborazo,C16,68,6,Yes,4,2,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Escuela Superior Politecnica de Chimborazo,COM19",SBC65531B,Student Branch Chapter,Escuela Superior Politecnica de Chimborazo,COM19,34,6,Yes,1,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Escuela Superior Politecnica de Chimborazo,EMB18",SBC65531C,Student Branch Chapter,Escuela Superior Politecnica de Chimborazo,EMB18,26,6,Yes,1,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Escuela Superior Politecnica de Chimborazo,IE13",SBC65531,Student Branch Chapter,Escuela Superior Politecnica de Chimborazo,IE13,11,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Escuela Superior Politecnica de Chimborazo,NPS05",SBC65531F,Student Branch Chapter,Escuela Superior Politecnica de Chimborazo,NPS05,6,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Escuela Superior Politecnica de Chimborazo,RA24",SBC65531D,Student Branch Chapter,Escuela Superior Politecnica de Chimborazo,RA24,72,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
+"Escuela Superior Politecnica de Chimborazo,RA24",SBC65531D,Student Branch Chapter,Escuela Superior Politecnica de Chimborazo,RA24,73,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Escuela Superior Politecnica del Litoral,AES10",SBC19041K,Student Branch Chapter,Escuela Superior Politecnica del Litoral,AES10,24,6,Yes,5,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Escuela Superior Politecnica del Litoral,CIS11",SBC19041I,Student Branch Chapter,Escuela Superior Politecnica del Litoral,CIS11,48,6,Yes,10,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Escuela Superior Politecnica del Litoral,EMB18",SBC19041H,Student Branch Chapter,Escuela Superior Politecnica del Litoral,EMB18,70,6,Yes,21,10,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -938,9 +938,9 @@ Yachay Tech University,STB11735,Student Branch,Yachay Tech University,,146,12,Ye
 "Federal Fluminense University,PE31",SBC20521,Student Branch Chapter,Federal Fluminense University,PE31,14,6,Yes,26,4,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Federal Institute of Paraiba-Campina Grande,COM19",SBC13561,Student Branch Chapter,Federal Institute of Paraiba-Campina Grande,COM19,5,6,No,0,0,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,0/3,Not Met
 "Federal Institute of Rio Grande do Norte,IE13",SBC60229023,Student Branch Chapter,Federal Institute of Rio Grande do Norte,IE13,22,6,Yes,1,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
-"Federal University of Bahia,C16",SBC93051,Student Branch Chapter,Federal University of Bahia,C16,27,6,Yes,25,8,9,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Federal University of Bahia,ED15",SBC93051A,Student Branch Chapter,Federal University of Bahia,ED15,25,6,Yes,10,2,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Federal University of Bahia,PE31",SBC93051B,Student Branch Chapter,Federal University of Bahia,PE31,23,6,Yes,17,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Federal University of Bahia,C16",SBC93051,Student Branch Chapter,Federal University of Bahia,C16,28,6,Yes,29,10,9,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Federal University of Bahia,ED15",SBC93051A,Student Branch Chapter,Federal University of Bahia,ED15,26,6,Yes,10,2,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Federal University of Bahia,PE31",SBC93051B,Student Branch Chapter,Federal University of Bahia,PE31,24,6,Yes,17,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Federal University of Campina Grande,AP03",SBC05141B,Student Branch Chapter,Universidade Federal de Campina Grande,AP03,41,6,Yes,6,1,3,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Federal University of Campina Grande,MTT17",SBC05141D,Student Branch Chapter,Universidade Federal de Campina Grande,MTT17,12,6,Yes,5,0,4,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Federal University of Campina Grande,PE31",SBC05141,Student Branch Chapter,Universidade Federal de Campina Grande,PE31,29,6,Yes,9,2,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -949,7 +949,7 @@ Yachay Tech University,STB11735,Student Branch,Yachay Tech University,,146,12,Ye
 "Federal University of Ceara,CAS04",SBC62081,Student Branch Chapter,Federal University of Ceara,CAS04,9,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Federal University of Ceara,COM19/SP01",SBC62081C,Student Branch Chapter,Federal University of Ceara,COM19/SP01,38,6,Yes,1,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Federal University of Ceara,RA24",SBC62081A,Student Branch Chapter,Federal University of Ceara,RA24,27,6,Yes,1,0,10,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Federal University of Ceara,TEC802/PEL35/IA34",SBC62081B,Student Branch Chapter,Federal University of Ceara,TEC802/PEL35/IA34,32,6,Yes,8,5,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Federal University of Ceara,TEC802/PEL35/IA34",SBC62081B,Student Branch Chapter,Federal University of Ceara,TEC802/PEL35/IA34,36,6,Yes,8,5,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Federal University of Goias,EMB18",SBC08571,Student Branch Chapter,Federal University of Goias,EMB18,10,6,Yes,0,0,0,2,No,Yes,,Yes,No,Yes,No,Yes,Met,2/3,Not Met
 "Federal University of Mato Grosso,IE13",SBC40192365,Student Branch Chapter,Federal University of Mato Grosso,IE13,9,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Federal University of Minas Gerais,IA34",SBC12521,Student Branch Chapter,Federal University of Minas Gerais,IA34,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -1006,7 +1006,7 @@ Icesi University COM19,SBC02571A,Student Branch Chapter,Icesi University,COM19,1
 "Inst Nac De Astrofisica,Optica & Electronica,ED15",SBC27051D,Student Branch Chapter,"Instituto Nac De Astrofisica,Optica & Electronica",ED15,3,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Inst Nac De Astrofisica,Optica & Electronica,EMB18",SBC27051E,Student Branch Chapter,"Instituto Nac De Astrofisica,Optica & Electronica",EMB18,10,6,Yes,5,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Inst Nac de Astrofisica,Optica & Electronica,IM09",SBC27051B,Student Branch Chapter,"Instituto Nac De Astrofisica,Optica & Electronica",IM09,3,6,No,3,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
-"Inst Poli Nacional Micro y Nano,NANO42/ED15",SBC60233006,Student Branch Chapter,Inst Politecnico Nacional Micro y Nanotecnologias,NANO42/ED15,17,6,Yes,20,13,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Inst Poli Nacional Micro y Nano,NANO42/ED15",SBC60233006,Student Branch Chapter,Inst Politecnico Nacional Micro y Nanotecnologias,NANO42/ED15,17,6,Yes,21,14,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Inst Politecnico Nacional Culhuacan-Esime,AES10",SBC29441,Student Branch Chapter,Instituto Politecnico Nacional Culhuacan-Esime,AES10,3,6,No,1,1,1,2,No,Yes,,Yes,Yes,No,No,No,Met,1/3,Not Met
 "Inst Politecnico Nacional-ESIME Zacatenco,PE31",SBC00571,Student Branch Chapter,Instituto Politecnico Nacional-ESIME Zacatenco,PE31,5,6,No,1,1,0,2,No,Yes,,Yes,Yes,No,Yes,Yes,Met,1/3,Not Met
 "Inst Superior Tec Privado TECSUP,C16",SBC12001D,Student Branch Chapter,Inst Superior Tec Privado TECSUP,C16,16,6,Yes,11,5,0,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
@@ -1046,7 +1046,7 @@ Icesi University COM19,SBC02571A,Student Branch Chapter,Icesi University,COM19,1
 "Instituto Tec Estudios Monterrey, RA24",SBC0517C,Student Branch Chapter,Instituto Tec Estudios-Monterrey,RA24,0,6,No,3,2,0,2,Yes,Yes,,Yes,Yes,No,Yes,No,Met,2/3,Not Met
 "Instituto Tec Estudios-Monterrey, C16",SBC05171,Student Branch Chapter,Instituto Tec Estudios-Monterrey,C16,1,6,No,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
 "Instituto Tec Estudios-Monterrey, COM19",SBC0517B,Student Branch Chapter,Instituto Tec Estudios-Monterrey,COM19,0,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
-"Instituto Tec Estudios-Monterrey,PEL35",SBC0517D,Student Branch Chapter,Instituto Tec Estudios-Monterrey,PEL35,9,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"Instituto Tec Estudios-Monterrey,PEL35",SBC0517D,Student Branch Chapter,Instituto Tec Estudios-Monterrey,PEL35,10,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Instituto Tec de Estudio Sup Mont - Guad, EMB18",SBC39931A,Student Branch Chapter,Insitutto Tec de Estudio Sup Monterrey-Guadalajara,EMB18,7,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Instituto Tec de Estudio Sup Mont - Guad,RA24",SBC39931B,Student Branch Chapter,Insitutto Tec de Estudio Sup Monterrey-Guadalajara,RA24,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Instituto Technologico de Nuevo Leon, RA24",SBC66521,Student Branch Chapter,Instituto Tecnologico de Nuevo Leon,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -1096,7 +1096,7 @@ Icesi University COM19,SBC02571A,Student Branch Chapter,Icesi University,COM19,1
 "Instituto Tecnologico de Minatitlan, C16",SBC092211,Student Branch Chapter,Instituto Tecnologico de Minatitlan,C16,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Instituto Tecnologico de Morelia,PEL35",SBC99521G,Student Branch Chapter,Instituto Tecnologico de Morelia,PEL35,5,6,No,0,0,0,2,No,Yes,,Yes,No,No,Yes,No,Met,1/3,Not Met
 "Instituto Tecnologico de Nuevo Leon,EMB18",SBC66521A,Student Branch Chapter,Instituto Tecnologico de Nuevo Leon,EMB18,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Instituto Tecnologico de Orizaba,RA24",SBC37821,Student Branch Chapter,Instituto Tecnologico de Orizaba,RA24,23,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Instituto Tecnologico de Orizaba,RA24",SBC37821,Student Branch Chapter,Instituto Tecnologico de Orizaba,RA24,23,6,Yes,0,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Instituto Tecnologico de Toluca,AES10",SBC03321A,Student Branch Chapter,Instituto Tecnologico de Toluca,AES10,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Instituto Tecnologico de Toluca,RA24",SBC03321,Student Branch Chapter,Instituto Tecnologico de Toluca,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Instituto de Desenvolvimento e Pesquisa,IE13",SBC60227687,Student Branch Chapter,Instituto de Desenvolvimento e Pesquisa,IE13,17,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
@@ -1112,7 +1112,7 @@ Icesi University COM19,SBC02571A,Student Branch Chapter,Icesi University,COM19,1
 "PUC Minas-Pocos de Caldas,PE31",SBC20129,Student Branch Chapter,PUC Minas-Pocos de Caldas,PE31,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "PUC Minas-Pocos de Caldas,RA24",SBC20129A,Student Branch Chapter,PUC Minas-Pocos de Caldas,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Panama Univ Tecnologica De, C16",SBC91021D,Student Branch Chapter,Universidad Tecnologica de Panama,C16,63,6,Yes,25,12,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Panama Univ Tecnologica De, RA24",SBC91021C,Student Branch Chapter,Universidad Tecnologica de Panama,RA24,21,6,Yes,6,2,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Panama Univ Tecnologica De, RA24",SBC91021C,Student Branch Chapter,Universidad Tecnologica de Panama,RA24,21,6,Yes,13,7,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Polytechnic University of Puerto Rico,C16",SBC29291,Student Branch Chapter,Polytechnic University of Puerto Rico,C16,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Polytechnic University of Puerto Rico,EMB18",SBC29291B,Student Branch Chapter,Polytechnic University of Puerto Rico,EMB18,44,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Polytechnic University of Puerto Rico,RA24",SBC29291A,Student Branch Chapter,Polytechnic University of Puerto Rico,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -1139,19 +1139,19 @@ Icesi University COM19,SBC02571A,Student Branch Chapter,Icesi University,COM19,1
 "Pontificia Universidad Catolica Del Peru,COM19",SBC03243,Student Branch Chapter,Pontificia Universidad Catolica del Peru,COM19,11,6,Yes,52,24,0,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
 "Pontificia Universidad Catolica de Chile, CAS04",SBC09191A,Student Branch Chapter,Pontificia Universidad Catolica de Chile,CAS04,7,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Pontificia Universidad Catolica de Chile,EMB18",SBC09191D,Student Branch Chapter,Pontificia Universidad Catolica de Chile,EMB18,6,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
-"Pontificia Universidad Catolica de Chile,OE22",SBC09191B,Student Branch Chapter,Pontificia Universidad Catolica de Chile,OE22,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Pontificia Universidad Catolica de Chile,OE22",SBC09191B,Student Branch Chapter,Pontificia Universidad Catolica de Chile,OE22,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Pontificia Universidad Catolica de Valparaiso,AP03",SBC2161F,Student Branch Chapter,Pontificia Universidad Catolica de Valparaiso,AP03,14,6,Yes,1,1,1,2,No,No,,No,Yes,Yes,Yes,Yes,Not Met,1/3,Not Met
 "Pontificia Universidad Catolica del Peru,AES10",SBC03241A,Student Branch Chapter,Pontificia Universidad Catolica del Peru,AES10,7,6,Yes,7,4,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Pontificia Universidad Catolica del Peru,C16",SBC03241C,Student Branch Chapter,Pontificia Universidad Catolica del Peru,C16,12,6,Yes,111,99,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Pontificia Universidad Catolica del Peru,CAS04",SBC0324A,Student Branch Chapter,Pontificia Universidad Catolica del Peru,CAS04,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Pontificia Universidad Catolica del Peru,CIS11",SBC03241K,Student Branch Chapter,Pontificia Universidad Catolica del Peru,CIS11,3,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Pontificia Universidad Catolica del Peru,CT08",SBC03241H,Student Branch Chapter,Pontificia Universidad Catolica del Peru,CT08,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Pontificia Universidad Catolica del Peru,EMB18",SBC03241G,Student Branch Chapter,Pontificia Universidad Catolica del Peru,EMB18,36,6,Yes,90,58,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Pontificia Universidad Catolica del Peru,EMB18",SBC03241G,Student Branch Chapter,Pontificia Universidad Catolica del Peru,EMB18,37,6,Yes,90,58,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Pontificia Universidad Catolica del Peru,IA34",SBC03241D,Student Branch Chapter,Pontificia Universidad Catolica del Peru,IA34,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Pontificia Universidad Catolica del Peru,MTT17",SBC03241L,Student Branch Chapter,Pontificia Universidad Catolica del Peru,MTT17,10,6,Yes,12,6,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Pontificia Universidad Catolica del Peru,OE22",SBC03241N,Student Branch Chapter,Pontificia Universidad Catolica del Peru,OE22,10,6,Yes,11,5,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Pontificia Universidad Catolica del Peru,PHO36",SBC03241M,Student Branch Chapter,Pontificia Universidad Catolica del Peru,PHO36,4,6,No,7,4,0,2,Yes,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Pontificia Universidad Catolica del Peru,RA24",SBC03241,Student Branch Chapter,Pontificia Universidad Catolica del Peru,RA24,13,6,Yes,12,6,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Pontificia Universidad Catolica del Peru,RA24",SBC03241,Student Branch Chapter,Pontificia Universidad Catolica del Peru,RA24,13,6,Yes,13,7,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Pontificia Universidad Catolica del Peru,TEM14",SBC03241I,Student Branch Chapter,Pontificia Universidad Catolica del Peru,TEM14,6,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Pontificia Universidad Catolica del Peru,UFFC20",SBC03241J,Student Branch Chapter,Pontificia Universidad Catolica del Peru,UFFC20,11,6,Yes,1,1,0,2,No,No,,No,No,No,No,Yes,Not Met,1/3,Not Met
 "Puerto Rico Univ Of - Mayaguez,RA24",SBC01571D,Student Branch Chapter,Puerto Rico Univ Of-Mayaguez,RA24,46,6,Yes,4,0,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
@@ -1172,12 +1172,12 @@ Icesi University COM19,SBC02571A,Student Branch Chapter,Icesi University,COM19,1
 "U Prof Interdiscip En Ing Tec Avanzadas-IPN,COM19",SBC62811B,Student Branch Chapter,Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,COM19,14,6,Yes,3,1,0,2,No,Yes,,No,Yes,Yes,Yes,No,Partial,1/3,Not Met
 "U Prof Interdiscip En Ing Tec Avanzadas-IPN,EMB18",SBC62811,Student Branch Chapter,Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,EMB18,12,6,Yes,12,2,3,2,Yes,Yes,,No,No,Yes,Yes,Yes,Partial,2/3,Not Met
 "U Prof Interdiscip En Ing Tec Avanzadas-IPN,PE31",SBC62811D,Student Branch Chapter,Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,PE31,20,6,Yes,3,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
-"U Prof Interdiscip En Ing Tec Avanzadas-IPN,RA24",SBC62811C,Student Branch Chapter,Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,RA24,11,6,Yes,2,0,1,2,No,Yes,,No,Yes,Yes,Yes,No,Partial,1/3,Not Met
+"U Prof Interdiscip En Ing Tec Avanzadas-IPN,RA24",SBC62811C,Student Branch Chapter,Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,RA24,12,6,Yes,2,0,1,2,No,Yes,,No,Yes,Yes,Yes,No,Partial,1/3,Not Met
 "U Prof Interdiscip En Ing Tec Avanzadas-IPN,VT06",SBC62811F,Student Branch Chapter,Unidad Prof Interdiscip En Ing Tec Avanzadas-IPN,VT06,19,6,Yes,8,3,6,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "UDG-Centro Universitario de Tonala,PE31",SBC10203,Student Branch Chapter,Universidad de Guadalajara-Centro Univ de Tonala,PE31,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "UPIBI - IPN, RA24",SBC65511A,Student Branch Chapter,UPIBI - IPN,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "UTN-Facultad Regional San Nicolas,EMB18",SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Uni Nac de Colombia Sede Bogota,EMC27/NANO42/SEN39",SBC06431H,Student Branch Chapter,Universidad Nacional De Colombia Sede Bogota,EMC27/NANO42/SEN39,14,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"Uni Nac de Colombia Sede Bogota,EMC27/NANO42/SEN39",SBC06431H,Student Branch Chapter,Universidad Nacional De Colombia Sede Bogota,EMC27/NANO42/SEN39,7,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Unifesspa–Federal Univ of South&Southeast-Pará,C16",SBC60236490,Student Branch Chapter,Unifesspa–Federal Univ of South and Southeast-Pará,C16,7,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Univ Autonoma Metropolitana-Iztapalapa,COM19",SBC39941A,Student Branch Chapter,Univ Autonoma Metropolitana-Iztapalapa,COM19,3,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Autonoma Metropolitana-Iztapalapa,PE31",SBC39941,Student Branch Chapter,Univ Autonoma Metropolitana-Iztapalapa,PE31,3,6,No,0,0,0,2,No,Yes,,No,Yes,No,No,No,Partial,0/3,Not Met
@@ -1216,27 +1216,27 @@ Icesi University COM19,SBC02571A,Student Branch Chapter,Icesi University,COM19,1
 "Univ El Bosque, IA34",SBC60951G,Student Branch Chapter,Universidad El Bosque,IA34,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ El Bosque, SIT30",SBC60951F,Student Branch Chapter,Universidad El Bosque,SIT30,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Federal Da Bahia,AES10",SBC93051C,Student Branch Chapter,Federal University of Bahia,AES10,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
-"Univ Federal De Juiz De Fora, IA34",SBC13491D,Student Branch Chapter,Universidade Federal De Juiz De Fora,IA34,50,6,Yes,25,13,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Univ Federal De Juiz De Fora, IA34",SBC13491D,Student Branch Chapter,Universidade Federal De Juiz De Fora,IA34,50,6,Yes,26,14,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Univ Federal De Juiz De Fora, RA24",SBC13491A,Student Branch Chapter,Universidade Federal De Juiz De Fora,RA24,42,6,Yes,17,10,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Univ Federal do Espirito Santo-Sao Mateus,RA024",SBC10204,Student Branch Chapter,Universidade Federal do Espirito Santo-Sao Mateus,RA024,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Federal do Reconcavo da Bahia-UFRB,SMC28/C16",SBC20150C,Student Branch Chapter,Universidade Federal do Reconcavo da Bahia,SMC28/C16,22,6,Yes,9,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Univ Federal do Rio Grande do Norte,PEL35,IA34",SBC66301B,Student Branch Chapter,Universidade Federal do Rio Grande do Norte,IA34,81,6,Yes,5,3,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Univ Mayor De La Republica Oriental-Uruguay,EMB18",SBC178411,Student Branch Chapter,Univ Mayor De La Republica Oriental Del Uruguay,EMB18,0,6,No,8,1,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,1/3,Not Met
+"Univ Federal do Rio Grande do Norte,PEL35,IA34",SBC66301B,Student Branch Chapter,Universidade Federal do Rio Grande do Norte,IA34,85,6,Yes,5,3,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Univ Mayor De La Republica Oriental-Uruguay,EMB18",SBC178411,Student Branch Chapter,Univ Mayor De La Republica Oriental Del Uruguay,EMB18,0,6,No,8,1,0,2,No,No,,Yes,Yes,Yes,No,No,Partial,0/3,Not Met
 "Univ Michoacana De San Nicolas De Hidalgo,C16",SBC02671B,Student Branch Chapter,Universidad Michoacana de San Nicolas de Hidalgo,C16,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Michoacana De San Nicolas De Hidalgo,IA34",SBC02671A,Student Branch Chapter,Universidad Michoacana de San Nicolas de Hidalgo,IA34,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Michoacana De San Nicolas De Hidalgo,PE31",SBC026711,Student Branch Chapter,Universidad Michoacana de San Nicolas de Hidalgo,PE31,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Michoacana de San Nicolas de Hidalgo,RA24",SBC02671C,Student Branch Chapter,Universidad Michoacana de San Nicolas de Hidalgo,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Univ Nacional San Antonio Abad del Cusco,CAS04",SBC11731K,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,CAS04,15,6,Yes,6,3,7,2,Yes,Yes,,Yes,No,No,Yes,No,Met,3/3,Met
-"Univ Nacional San Antonio Abad del Cusco,COM19",SBC11731E,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,COM19,8,6,Yes,5,4,2,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
-"Univ Nacional San Antonio Abad del Cusco,ED15",SBC11731I,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,ED15,26,6,Yes,7,4,9,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
+"Univ Nacional San Antonio Abad del Cusco,CAS04",SBC11731K,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,CAS04,15,6,Yes,6,3,8,2,Yes,Yes,,Yes,No,No,Yes,No,Met,3/3,Met
+"Univ Nacional San Antonio Abad del Cusco,COM19",SBC11731E,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,COM19,8,6,Yes,5,4,3,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
+"Univ Nacional San Antonio Abad del Cusco,ED15",SBC11731I,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,ED15,26,6,Yes,7,4,10,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
 "Univ Nacional San Antonio Abad del Cusco,EMB18",SBC11731D,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,EMB18,3,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Univ Nacional San Antonio Abad del Cusco,SSC37",SBC11731J,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,SSC37,12,6,Yes,6,3,2,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
+"Univ Nacional San Antonio Abad del Cusco,SSC37",SBC11731J,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,SSC37,12,6,Yes,6,3,3,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "Univ Nacional San Antonio Abad del Cusco,TEM14",SBC11731G,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,TEM14,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Nacional San Luis Gonzaga de Ica,COM19",SBC035911,Student Branch Chapter,Univ Nacional San Luis Gonzaga de Ica,COM19,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Nacional Sede Manizales, PE31",SBC61301A,Student Branch Chapter,Universidad Nacional sede Manizales,PE31,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Nacional Sede Manizales,ED15",SBC61301B,Student Branch Chapter,Universidad Nacional sede Manizales,ED15,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Pontificia Bolivariana (UPB),COM19",SBC090211,Student Branch Chapter,Univ Pontificia Bolivariana (UPB),COM19,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Univ San Ignacio De Loyola,CS/NANO/SYS/TEC",SBC17421D,Student Branch Chapter,Universidad San Ignacio De Loyola,CS/NANO/SYS/TEC,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Univ San Ignacio De Loyola,CS/NANO/SYS/TEC",SBC17421D,Student Branch Chapter,Universidad San Ignacio De Loyola,CS/NANO/SYS/TEC,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Santo Tomas De Aquino,C16",SBC0985A,Student Branch Chapter,Univ Santo Tomas De Aquino,C16,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Santo Tomas De Aquino,COM19",SBC09851,Student Branch Chapter,Univ Santo Tomas De Aquino,COM19,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Santo Tomas De Aquino,PE31",SBC09851B,Student Branch Chapter,Univ Santo Tomas De Aquino,PE31,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -1246,14 +1246,14 @@ Icesi University COM19,SBC02571A,Student Branch Chapter,Icesi University,COM19,1
 "Univ Tec Centroamericana - UNITEC, COM19",SBC14691B,Student Branch Chapter,Universidad Tecnologica Centroamericana,COM19,3,6,No,12,8,0,2,Yes,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Univ Tec Centroamericana - UNITEC,ED15",SBC14691E,Student Branch Chapter,Universidad Tecnologica Centroamericana,ED15,5,6,No,1,1,4,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
 "Univ Tec Centroamericana - UNITEC,EMB18",SBC14691A,Student Branch Chapter,Universidad Tecnologica Centroamericana,EMB18,9,6,Yes,9,4,2,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
-"Univ Tec Centroamericana - UNITEC,RA24",SBC14691,Student Branch Chapter,Universidad Tecnologica Centroamericana,RA24,7,6,Yes,3,3,12,2,Yes,Yes,,No,Yes,No,Yes,No,Partial,2/3,Not Met
+"Univ Tec Centroamericana - UNITEC,RA24",SBC14691,Student Branch Chapter,Universidad Tecnologica Centroamericana,RA24,8,6,Yes,3,3,12,2,Yes,Yes,,No,Yes,No,Yes,No,Partial,2/3,Not Met
 "Univ Tec Centroamericana-UNITEC,PE31",SBC14691D,Student Branch Chapter,Universidad Tecnologica Centroamericana,PE31,7,6,Yes,9,3,2,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
 "Univ Tecnologica Nacional-Buenos Aires,COM19",SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Tecnologica Nacional-Buenos Aires,EMB18",SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Tecnologica Nacional-Frba, PE31",SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Tecnologica Nacional-Frba,RA24",SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Tecnologica de Pereira,CS23/SEN39/CSC41",SBC17431B,Student Branch Chapter,Universidad Tecnologica de Pereira,CS23/SEN39/CSC41,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Univ de Las Americas-Puebla,COM19",SBC16711A,Student Branch Chapter,Univ de Las Americas-Puebla,COM19,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"Univ de Las Americas-Puebla,COM19",SBC16711A,Student Branch Chapter,Univ de Las Americas-Puebla,COM19,12,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Univ de la Fuerzas Armadas ESPE - Latacunda,EMB18",SBC11457A,Student Branch Chapter,Universidad de la Fuerzas Armadas ESPE - Latacunga,EMB18,8,6,Yes,3,2,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Univ de la Fuerzas Armadas ESPE - Latacunga,C16",SBC11457B,Student Branch Chapter,Universidad de la Fuerzas Armadas ESPE - Latacunga,C16,2,6,No,0,0,0,2,No,Yes,,No,Yes,No,No,No,Partial,0/3,Not Met
 "Univ de la Fuerzas Armadas ESPE - Latacunga,PE31",SBC11457,Student Branch Chapter,Universidad de la Fuerzas Armadas ESPE - Latacunga,PE31,16,6,Yes,7,4,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -1261,7 +1261,7 @@ Icesi University COM19,SBC02571A,Student Branch Chapter,Icesi University,COM19,1
 "Univ de la Fuerzas Armadas ESPE - Latacunga,VT06",SBC11457D,Student Branch Chapter,Universidad de la Fuerzas Armadas ESPE - Latacunga,VT06,5,6,No,0,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,1/3,Not Met
 "Univ del Cono Sur de las Americas,IA34",SBC04861B,Student Branch Chapter,Universidad del Cono Sur de Las Americas,IA34,6,6,Yes,5,5,0,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
 "Univ do Estado do Rio de Janeiro,AP03/COM19/SP01",SBC63211D,Student Branch Chapter,Universidade do Estado do Rio de Janeiro,AP03/COM19/SP01,10,6,Yes,9,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Univ. Federal do Acre,TEC802/SYSC45/SEN39/NANO42",SBC60096817B,Student Branch Chapter,Universidade Federal do Acre,TEC802/SYSC45/SEN39/NANO42,0,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
+"Univ. Federal do Acre,TEC802/SYSC45/SEN39/NANO42",SBC60096817B,Student Branch Chapter,Universidade Federal do Acre,TEC802/SYSC45/SEN39/NANO42,6,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Univ. Federal do Rio de Janeiro,PE31,PEL35,IA34",SBC03101B,Student Branch Chapter,Universidade Federal do Rio de Janeiro,IA34,6,6,Yes,5,3,0,2,Yes,Yes,,Yes,Yes,No,Yes,No,Met,3/3,Met
 "Universidad Ana G Mendez,PE31",SBC61461,Student Branch Chapter,Universidad Ana G Mendez,PE31,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Andres Bello,RA24,CIS11,C16",SBC10224,Student Branch Chapter,Universidad Andres Bello,"RA24,CIS11,C16",1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -1305,7 +1305,7 @@ Icesi University COM19,SBC02571A,Student Branch Chapter,Icesi University,COM19,1
 "Universidad Catolica Boliviana La Paz,AP03",SBC60821J,Student Branch Chapter,Universidad Catolica Boliviana La Paz,AP03,9,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad Catolica Boliviana La Paz,C16",SBC60821B,Student Branch Chapter,Universidad Catolica Boliviana La Paz,C16,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Catolica Boliviana La Paz,COM19",SBC60821A,Student Branch Chapter,Universidad Catolica Boliviana La Paz,COM19,8,6,Yes,5,5,1,2,Yes,Yes,,Yes,No,No,No,Yes,Met,3/3,Met
-"Universidad Catolica Boliviana La Paz,CS23",SBC60821I,Student Branch Chapter,Universidad Catolica Boliviana La Paz,CS23,11,6,Yes,2,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Universidad Catolica Boliviana La Paz,CS23",SBC60821I,Student Branch Chapter,Universidad Catolica Boliviana La Paz,CS23,11,6,Yes,2,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Catolica Boliviana La Paz,EMB18",SBC60821,Student Branch Chapter,Universidad Catolica Boliviana La Paz,EMB18,10,6,Yes,0,0,0,2,No,No,,No,No,Yes,No,No,Not Met,1/3,Not Met
 "Universidad Catolica San Pablo,C16",SBC66271A,Student Branch Chapter,Universidad Catolica San Pablo,C16,12,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Catolica San Pablo,COM19",SBC662711,Student Branch Chapter,Universidad Catolica San Pablo,COM19,7,6,Yes,8,8,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -1329,8 +1329,8 @@ Icesi University COM19,SBC02571A,Student Branch Chapter,Icesi University,COM19,1
 "Universidad De Chile,CIS11",SBC11791E,Student Branch Chapter,Universidad De Chile,CIS11,12,6,Yes,13,6,2,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
 "Universidad De Chile,IA34",SBC11791B,Student Branch Chapter,Universidad De Chile,IA34,9,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad De Chile,PE31",SBC11791A,Student Branch Chapter,Universidad De Chile,PE31,15,6,Yes,14,6,2,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
-"Universidad De Chile,RA24",SBC11791C,Student Branch Chapter,Universidad De Chile,RA24,13,6,Yes,27,19,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Universidad De Chile,TEC802",SBC11791F,Student Branch Chapter,Universidad De Chile,TEC802,13,6,Yes,0,0,0,2,No,Yes,,Yes,No,Yes,No,No,Met,2/3,Not Met
+"Universidad De Chile,RA24",SBC11791C,Student Branch Chapter,Universidad De Chile,RA24,13,6,Yes,28,20,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad De Chile,TEC802",SBC11791F,Student Branch Chapter,Universidad De Chile,TEC802,0,6,No,0,0,0,2,No,Yes,,Yes,No,Yes,No,No,Met,1/3,Not Met
 "Universidad De La Costa,COM19",SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad De Montevideo,COM19/C16",SBC45891747A,Student Branch Chapter,Universidad De Montevideo,COM19/C16,5,6,No,4,0,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
 "Universidad De Montevideo,RA24",SBC45891747,Student Branch Chapter,Universidad De Montevideo,RA24,4,6,No,4,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -1348,7 +1348,7 @@ Icesi University COM19,SBC02571A,Student Branch Chapter,Icesi University,COM19,1
 "Universidad Don Bosco,EMB18",SBC60431E,Student Branch Chapter,Universidad Don Bosco,EMB18,38,6,Yes,12,4,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Don Bosco,IA34",SBC60431H,Student Branch Chapter,Universidad Don Bosco,IA34,25,6,Yes,17,5,0,2,Yes,Yes,,Yes,No,Yes,Yes,No,Met,3/3,Met
 "Universidad Don Bosco,PE31",SBC60431,Student Branch Chapter,Universidad Don Bosco,PE31,19,6,Yes,3,2,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Universidad Don Bosco,RA24",SBC60431B,Student Branch Chapter,Universidad Don Bosco,RA24,20,6,Yes,11,6,4,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
+"Universidad Don Bosco,RA24",SBC60431B,Student Branch Chapter,Universidad Don Bosco,RA24,20,6,Yes,12,7,3,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "Universidad Don Bosco,TEM14",SBC60431F,Student Branch Chapter,Universidad Don Bosco,TEM14,24,6,Yes,9,4,1,2,Yes,Yes,,Yes,Yes,No,No,Yes,Met,3/3,Met
 "Universidad El Bosque, PE31",SBC60951D,Student Branch Chapter,Universidad El Bosque,PE31,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Estadual Paulista,C16",SBC62761,Student Branch Chapter,Univerdade Estadual Paulista,C16,8,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
@@ -1388,17 +1388,17 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Laica Eloy Alfaro de Manabi, PE31",SBC10044D,Student Branch Chapter,Universidad Laica Eloy Alfaro de Manabi,PE31,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Laica Eloy Alfaro de Manabi, RA24",SBC10044A,Student Branch Chapter,Universidad Laica Eloy Alfaro de Manabi,RA24,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Latina de Panama,EMB18",SBC646311,Student Branch Chapter,Universidad Latina de Panama,EMB18,22,6,Yes,10,7,5,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidad Latina de Panama,RA24",SBC646311A,Student Branch Chapter,Universidad Latina de Panama,RA24,24,6,Yes,9,7,4,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
+"Universidad Latina de Panama,RA24",SBC646311A,Student Branch Chapter,Universidad Latina de Panama,RA24,24,6,Yes,10,8,3,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidad Libre–Barranquilla,CIS11/C16",SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,6,Yes,0,0,5,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Mayor de San Andres,AP03",SBC1344H,Student Branch Chapter,Universidad Mayor de San Andres,AP03,39,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad Mayor de San Andres,C16",SBC1344E,Student Branch Chapter,Universidad Mayor de San Andres,C16,18,6,Yes,1,0,2,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Universidad Mayor de San Andres,CAS04",SBC1344C,Student Branch Chapter,Universidad Mayor de San Andres,CAS04,39,6,Yes,27,14,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Mayor de San Andres,CAS04",SBC1344C,Student Branch Chapter,Universidad Mayor de San Andres,CAS04,40,6,Yes,32,19,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Mayor de San Andres,COM19",SBC1344A,Student Branch Chapter,Universidad Mayor de San Andres,COM19,39,6,Yes,20,14,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Mayor de San Andres,CS23",SBC1344B,Student Branch Chapter,Universidad Mayor de San Andres,CS23,4,6,No,2,1,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Mayor de San Andres,EMB18",SBC1344F,Student Branch Chapter,Universidad Mayor de San Andres,EMB18,30,6,Yes,4,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Universidad Mayor de San Andres,NANO42",SBC1344D,Student Branch Chapter,Universidad Mayor de San Andres,NANO42,23,6,Yes,1,1,0,2,No,Yes,,No,Yes,No,No,No,Partial,1/3,Not Met
+"Universidad Mayor de San Andres,NANO42",SBC1344D,Student Branch Chapter,Universidad Mayor de San Andres,NANO42,3,6,No,1,1,0,2,No,Yes,,No,Yes,No,No,No,Partial,0/3,Not Met
 "Universidad Mayor de San Andres,PE31",SBC13441,Student Branch Chapter,Universidad Mayor de San Andres,PE31,5,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
-"Universidad Mayor de San Andres,RA24",SBC13441C,Student Branch Chapter,Universidad Mayor de San Andres,RA24,18,6,Yes,6,2,3,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Mayor de San Andres,RA24",SBC13441C,Student Branch Chapter,Universidad Mayor de San Andres,RA24,18,6,Yes,9,5,2,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Mayor de San Andres,TEM14",SBC1344G,Student Branch Chapter,Universidad Mayor de San Andres,TEM14,10,6,Yes,8,4,0,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
 "Universidad Mayor de San Simon,PE31",SBC09361,Student Branch Chapter,Universidad Mayor de San Simon,PE31,12,6,Yes,17,5,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Universidad Nacional Abierta y a Distancia,AES10",SBC13071A,Student Branch Chapter,Universidad Nacional Abierta y a Distancia,AES10,8,6,Yes,15,9,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -1427,7 +1427,7 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Nacional De Loja,E25",SBC65231A,Student Branch Chapter,Universidad Nacional De Loja,E25,24,6,Yes,2,1,2,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Nacional Federico Villarreal, C16",SBC64001B,Student Branch Chapter,Universidad Nacional Federico Villarreal,C16,7,6,Yes,4,4,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "Universidad Nacional Federico Villarreal, COM19",SBC640011,Student Branch Chapter,Universidad Nacional Federico Villarreal,COM19,5,6,No,7,6,1,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Universidad Nacional Federico Villarreal, RA24",SBC64001A,Student Branch Chapter,Universidad Nacional Federico Villarreal,RA24,4,6,No,2,1,2,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,1/3,Not Met
+"Universidad Nacional Federico Villarreal, RA24",SBC64001A,Student Branch Chapter,Universidad Nacional Federico Villarreal,RA24,4,6,No,2,1,3,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,1/3,Not Met
 "Universidad Nacional Federico Villarreal,EMB18",SBC64001D,Student Branch Chapter,Universidad Nacional Federico Villarreal,EMB18,7,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Nacional Federico Villarreal,IA34",SBC64001C,Student Branch Chapter,Universidad Nacional Federico Villarreal,IA34,2,6,No,0,0,1,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Nacional Jorge Basadre Grohmann,C16",SBC60045248,Student Branch Chapter,Universidad Nacional Jorge Basadre Grohmann,C16,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -1442,7 +1442,7 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Nacional Mayor de San Marcos,IA34",SBC03221F,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,IA34,7,6,Yes,1,1,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
 "Universidad Nacional Mayor de San Marcos,NPS05",SBC03221J,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,NPS05,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Nacional Mayor de San Marcos,PE31",SBC03221D,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,PE31,15,6,Yes,53,44,8,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidad Nacional Mayor de San Marcos,RA24",SBC03221B,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,RA24,26,6,Yes,15,6,10,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
+"Universidad Nacional Mayor de San Marcos,RA24",SBC03221B,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,RA24,26,6,Yes,16,7,9,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidad Nacional Mayor de San Marcos,SP01",SBC03221L,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,SP01,8,6,Yes,20,16,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Nacional Mayor de San Marcos,TEM14",SBC03221I,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,TEM14,6,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Nacional Siglo XX Potosi,EMB18",SBC60222590,Student Branch Chapter,Universidad Nacional Siglo XX Potosi,EMB18,18,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
@@ -1454,7 +1454,7 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Nacional Tecnologica de Lima Sur,EMB18",SBC08771F,Student Branch Chapter,Universidad Nacional Tecnologica de Lima Sur,EMB18,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Nacional Tecnologica de Lima Sur,IA34",SBC08771E,Student Branch Chapter,Universidad Nacional Tecnologica de Lima Sur,IA34,7,6,Yes,0,0,1,2,No,Yes,,No,Yes,Yes,Yes,No,Partial,1/3,Not Met
 "Universidad Nacional Tecnologica de Lima Sur,PE31",SBC08771D,Student Branch Chapter,Universidad Nacional Tecnologica de Lima Sur,PE31,4,6,No,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,1/3,Not Met
-"Universidad Nacional de Asuncion,AES10",SBC37161F,Student Branch Chapter,Universidad Nacional de Asuncion,AES10,8,6,Yes,3,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Universidad Nacional de Asuncion,AES10",SBC37161F,Student Branch Chapter,Universidad Nacional de Asuncion,AES10,8,6,Yes,3,2,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Universidad Nacional de Asuncion,C16",SBC37161E,Student Branch Chapter,Universidad Nacional de Asuncion,C16,14,6,Yes,6,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Universidad Nacional de Asuncion,EMB18",SBC37161A,Student Branch Chapter,Universidad Nacional de Asuncion,EMB18,7,6,Yes,6,1,1,2,No,Yes,,No,Yes,No,No,No,Partial,1/3,Not Met
 "Universidad Nacional de Asuncion,IA34",SBC37161D,Student Branch Chapter,Universidad Nacional de Asuncion,IA34,6,6,Yes,4,0,0,2,No,Yes,,No,No,No,Yes,No,Partial,1/3,Not Met
@@ -1486,7 +1486,7 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Nacional de San Agustin,COM19",SBC37031,Student Branch Chapter,Universidad Nacional de San Agustin,COM19,13,6,Yes,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Universidad Nacional de San Agustin,EMB18",SBC37031C,Student Branch Chapter,Universidad Nacional de San Agustin,EMB18,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Nacional de San Agustin,MTT17",SBC37031B,Student Branch Chapter,Universidad Nacional de San Agustin,MTT17,9,6,Yes,3,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidad Nacional de San Agustin,PE31",SBC37031A,Student Branch Chapter,Universidad Nacional de San Agustin,PE31,7,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"Universidad Nacional de San Agustin,PE31",SBC37031A,Student Branch Chapter,Universidad Nacional de San Agustin,PE31,8,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Nacional de San Agustin,RA24",SBC37031D,Student Branch Chapter,Universidad Nacional de San Agustin,RA24,9,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Nacional de San Juan,EMB18",SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,6,Yes,12,7,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "Universidad Nacional de San Juan,PE31",SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,6,No,2,1,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
@@ -1506,7 +1506,7 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Nacional del Altiplano,COM19",SBC01301E,Student Branch Chapter,Universidad Nacional del Altiplano,COM19,3,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Universidad Nacional del Callao, C16",SBC21571C,Student Branch Chapter,Universidad Nacional del Callao,C16,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Nacional del Callao, COM19",SBC21571F,Student Branch Chapter,Universidad Nacional del Callao,COM19,11,6,Yes,12,10,2,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
-"Universidad Nacional del Callao, CS23",SBC21571D,Student Branch Chapter,Universidad Nacional del Callao,CS23,6,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Universidad Nacional del Callao, CS23",SBC21571D,Student Branch Chapter,Universidad Nacional del Callao,CS23,6,6,Yes,3,3,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Nacional del Callao, EMB18",SBC2157E,Student Branch Chapter,Universidad Nacional del Callao,EMB18,14,6,Yes,6,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Nacional del Callao, IA34",SBC21571G,Student Branch Chapter,Universidad Nacional del Callao,IA34,14,6,Yes,5,3,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Nacional del Callao, PE31",SBC21571,Student Branch Chapter,Universidad Nacional del Callao,PE31,18,6,Yes,44,40,15,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -1533,17 +1533,17 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Pedagogica Nacional, E25",SBC08221,Student Branch Chapter,Universidad Pedagogica Nacional,E25,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Peruana Cayetano Heredia,EMB18",SBC11477,Student Branch Chapter,Universidad Peruana Cayetano Heredia,EMB18,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Peruana de Ciencias Aplicadas,AES10",SBC60381E,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,AES10,10,6,Yes,1,0,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
-"Universidad Peruana de Ciencias Aplicadas,C16",SBC60381,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,C16,17,6,Yes,6,4,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidad Peruana de Ciencias Aplicadas,CAS04",SBC60381F,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,CAS04,19,6,Yes,9,8,0,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
-"Universidad Peruana de Ciencias Aplicadas,CIS11",SBC60381G,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,CIS11,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Universidad Peruana de Ciencias Aplicadas,C16",SBC60381,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,C16,20,6,Yes,6,4,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Universidad Peruana de Ciencias Aplicadas,CAS04",SBC60381F,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,CAS04,20,6,Yes,9,8,0,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
+"Universidad Peruana de Ciencias Aplicadas,CIS11",SBC60381G,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,CIS11,6,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Peruana de Ciencias Aplicadas,COM19",SBC60381C,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,COM19,12,6,Yes,20,15,9,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Peruana de Ciencias Aplicadas,E25",SBC60381J,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,E25,16,6,Yes,8,7,6,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Peruana de Ciencias Aplicadas,EMB18",SBC60381D,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,EMB18,43,6,Yes,64,25,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Peruana de Ciencias Aplicadas,IA34",SBC60381B,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,IA34,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Peruana de Ciencias Aplicadas,OE22",SBC60381H,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,OE22,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad Peruana de Ciencias Aplicadas,RA24",SBC60381A,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,RA24,26,6,Yes,2,0,11,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
+"Universidad Peruana de Ciencias Aplicadas,RA24",SBC60381A,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,RA24,29,6,Yes,2,0,11,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Universidad Peruana de Ciencias Aplicadas,TEM14",SBC60381I,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,TEM14,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad Piloto de Colombia,ITSS38",SBC81721,Student Branch Chapter,Universidad Piloto de Colombia,ITSS38,14,6,Yes,4,3,0,2,Yes,Yes,,Yes,Yes,No,Yes,No,Met,3/3,Met
+"Universidad Piloto de Colombia,ITSS38",SBC81721,Student Branch Chapter,Universidad Piloto de Colombia,ITSS38,14,6,Yes,4,3,0,2,Yes,Yes,,Yes,Yes,No,Yes,Yes,Met,3/3,Met
 "Universidad Politecnica Salesiana - Guayaqui,CS23",SBC02631B,Student Branch Chapter,Universidad Politecnica Salesiana-Guayaquil,CS23,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Politecnica Salesiana - Guayaquil,C16",SBC02631,Student Branch Chapter,Universidad Politecnica Salesiana-Guayaquil,C16,12,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Politecnica Salesiana - Quito,C16",SBC00751E,Student Branch Chapter,Universidad Politecnica Salesiana - Quito,C16,11,6,Yes,0,0,2,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
@@ -1560,7 +1560,7 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Politecnica Salesiana-Cuenca,EMB18",SBC6524A,Student Branch Chapter,Universidad Politecnica Salesiana-Cuenca,EMB18,28,6,Yes,2,1,1,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
 "Universidad Politecnica Salesiana-Cuenca,MTT17",SBC65241H,Student Branch Chapter,Universidad Politecnica Salesiana-Cuenca,MTT17,8,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Politecnica Salesiana-Cuenca,TMC14",SBC65241,Student Branch Chapter,Universidad Politecnica Salesiana-Cuenca,TMC14,9,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Universidad Politecnica Salesiana-Cuenca,VT06",SBC65241F,Student Branch Chapter,Universidad Politecnica Salesiana-Cuenca,VT06,7,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Universidad Politecnica Salesiana-Cuenca,VT06",SBC65241F,Student Branch Chapter,Universidad Politecnica Salesiana-Cuenca,VT06,8,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Politecnica Salesiana-Guayaquil,COM19",SBC02631C,Student Branch Chapter,Universidad Politecnica Salesiana-Guayaquil,COM19,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Politecnica Salesiana-Guayaquil,EMB18",SBC02631A,Student Branch Chapter,Universidad Politecnica Salesiana-Guayaquil,EMB18,16,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Politecnica de Aguascalientes,RA24",SBC60093943,Student Branch Chapter,Universidad Politecnica de Aguascalientes,RA24,12,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,No,Yes,No,Met,2/3,Not Met
@@ -1596,9 +1596,9 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Publica de El Alto,COM19",SBC17991,Student Branch Chapter,Universidad Publica de El Alto,COM19,26,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad Publica de El Alto,PE31",SBC17991B,Student Branch Chapter,Universidad Publica de El Alto,PE31,18,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad San Francisco de Quito,AES10",SBC14971E,Student Branch Chapter,Universidad San Francisco de Quito,AES10,5,6,No,1,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,1/3,Not Met
-"Universidad San Francisco de Quito,C16",SBC14971D,Student Branch Chapter,Universidad San Francisco de Quito,C16,64,6,Yes,5,4,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad San Francisco de Quito,C16",SBC14971D,Student Branch Chapter,Universidad San Francisco de Quito,C16,64,6,Yes,6,4,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad San Francisco de Quito,CAS04",SBC14971C,Student Branch Chapter,Universidad San Francisco de Quito,CAS04,7,6,Yes,0,0,5,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Universidad San Francisco de Quito,CIS11",SBC14971G,Student Branch Chapter,Universidad San Francisco de Quito,CIS11,34,6,Yes,3,2,5,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad San Francisco de Quito,CIS11",SBC14971G,Student Branch Chapter,Universidad San Francisco de Quito,CIS11,34,6,Yes,8,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad San Francisco de Quito,ED15",SBC14971,Student Branch Chapter,Universidad San Francisco de Quito,ED15,8,6,Yes,0,0,4,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
 "Universidad San Francisco de Quito,EMB18",SBC14971A,Student Branch Chapter,Universidad San Francisco de Quito,EMB18,5,6,No,2,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,1/3,Not Met
 "Universidad San Francisco de Quito,NPS05",SBC14971F,Student Branch Chapter,Universidad San Francisco de Quito,NPS05,7,6,Yes,4,2,0,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
@@ -1621,10 +1621,10 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Santo Tomas-Bucaramanga,RA24",SBC60232106,Student Branch Chapter,Universidad Santo Tomas-Bucaramanga,RA24,16,6,Yes,5,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Universidad Senor de Sipan,COM19",SBC662611,Student Branch Chapter,Universidad Senor de Sipan,COM19,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Sergio Arboleda,EMB18/RA24",SBC01201,Student Branch Chapter,Universidad Sergio Arboleda,EMB18/RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad Simon Bolivar,C16",SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,6,Yes,12,3,0,2,Yes,Yes,,No,Yes,No,Yes,Yes,Partial,2/3,Not Met
+"Universidad Simon Bolivar,C16",SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,6,Yes,13,4,0,2,Yes,Yes,,No,Yes,No,Yes,Yes,Partial,2/3,Not Met
 "Universidad Simon Bolivar,CIS11",SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,6,Yes,17,11,1,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidad Simon Bolivar,ED15",SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,6,Yes,3,3,2,2,Yes,Yes,,Yes,Yes,No,Yes,Yes,Met,3/3,Met
-"Universidad Simon Bolivar,EMB18",SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,6,Yes,2,1,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"Universidad Simon Bolivar,EMB18",SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,6,Yes,2,1,0,2,No,No,,No,No,Yes,No,No,Not Met,1/3,Not Met
 "Universidad Simon Bolivar,NPS05",SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,6,No,8,7,0,2,Yes,Yes,,No,No,No,Yes,No,Partial,1/3,Not Met
 "Universidad Simon Bolivar,RA24",SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,6,No,4,3,1,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Simon Bolivar,SIT30",SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,6,Yes,3,1,0,2,No,Yes,,No,Yes,No,Yes,No,Partial,1/3,Not Met
@@ -1643,12 +1643,12 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Tecnica de Ambato,C16",SBC65711,Student Branch Chapter,Universidad Tecnica de Ambato,C16,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Tecnica de Cotopaxi,PE31",SBC14005,Student Branch Chapter,Universidad Tecnica de Cotopaxi,PE31,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Tecnica de Cotopaxi,RA24",SBC14005A,Student Branch Chapter,Universidad Tecnica de Cotopaxi,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad Tecnica del Norte, C16",SBC65891C,Student Branch Chapter,Universidad Tecnica del Norte,C16,99,6,Yes,11,3,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Tecnica del Norte, C16",SBC65891C,Student Branch Chapter,Universidad Tecnica del Norte,C16,100,6,Yes,11,3,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Tecnica del Norte, EMB18",SBC65891B,Student Branch Chapter,Universidad Tecnica del Norte,EMB18,76,6,Yes,5,2,6,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
 "Universidad Tecnica del Norte, RA24",SBC65891,Student Branch Chapter,Universidad Tecnica del Norte,RA24,15,6,Yes,1,1,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad Tecnica del Norte,GRS29",SBC65891E,Student Branch Chapter,Universidad Tecnica del Norte,GRS29,30,6,Yes,2,1,2,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Tecnica del Norte,PE31",SBC65891D,Student Branch Chapter,Universidad Tecnica del Norte,PE31,12,6,Yes,2,0,3,2,No,Yes,,Yes,Yes,Yes,No,Yes,Met,2/3,Not Met
-"Universidad Tecnica del Norte,VT06",SBC65891F,Student Branch Chapter,Universidad Tecnica del Norte,VT06,50,6,Yes,0,0,0,2,No,Yes,,Yes,No,Yes,Yes,No,Met,2/3,Not Met
+"Universidad Tecnica del Norte,VT06",SBC65891F,Student Branch Chapter,Universidad Tecnica del Norte,VT06,53,6,Yes,0,0,0,2,No,Yes,,Yes,No,Yes,Yes,No,Met,2/3,Not Met
 "Universidad Tecnologica De Bolivar,AES10",SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,6,Yes,8,2,7,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Tecnologica De Bolivar,C16/CIS11",SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,6,Yes,8,5,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Tecnologica De Bolivar,CAS04",SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,6,Yes,11,4,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -1662,18 +1662,18 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Tecnologica Nacional-Buenos Aires,IA34",SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Tecnologica Nacional-Tucuman,RA24",SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Tecnologica de Campeche,PE31",SBC18881,Student Branch Chapter,Universidad Tecnologica de Campeche,PE31,13,6,Yes,0,0,0,2,No,Yes,,No,Yes,No,No,No,Partial,1/3,Not Met
-"Universidad Tecnologica de Campeche,RA24",SBC18881A,Student Branch Chapter,Universidad Tecnologica de Campeche,RA24,27,6,Yes,3,2,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Tecnologica de Campeche,RA24",SBC18881A,Student Branch Chapter,Universidad Tecnologica de Campeche,RA24,27,6,Yes,4,3,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Tecnologica de Panama,CAS04",SBC91021H,Student Branch Chapter,Universidad Tecnologica de Panama,CAS04,21,6,Yes,4,1,3,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Tecnologica de Panama,CIS11",SBC91021E,Student Branch Chapter,Universidad Tecnologica de Panama,CIS11,9,6,Yes,2,0,0,2,No,Yes,,Yes,No,No,Yes,No,Met,2/3,Not Met
 "Universidad Tecnologica de Panama,COM19",SBC91021A,Student Branch Chapter,Universidad Tecnologica de Panama,COM19,37,6,Yes,27,15,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Universidad Tecnologica de Panama,EMB18",SBC91021G,Student Branch Chapter,Universidad Tecnologica de Panama,EMB18,10,6,Yes,2,0,1,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"Universidad Tecnologica de Panama,EMB18",SBC91021G,Student Branch Chapter,Universidad Tecnologica de Panama,EMB18,10,6,Yes,3,1,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Tecnologica de Panama,IA34",SBC91021B,Student Branch Chapter,Universidad Tecnologica de Panama,IA34,38,6,Yes,6,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Tecnologica de Panama,PE31",SBC91021,Student Branch Chapter,Universidad Tecnologica de Panama,PE31,60,6,Yes,2,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Tecnologica de Panama,TEM014",SBC91021F,Student Branch Chapter,Universidad Tecnologica de Panama,TEM014,12,6,Yes,3,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Tecnologica de Pereira, PE31",SBC17431,Student Branch Chapter,Universidad Tecnologica de Pereira,PE31,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Tecnologica de Pereira, PEL35",SBC17431A,Student Branch Chapter,Universidad Tecnologica de Pereira,PEL35,7,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Tecnologica de Pereira,AES10",SBC17431E,Student Branch Chapter,Universidad Tecnologica de Pereira,AES10,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad Tecnologica de Pereira,CAS04",SBC17431F,Student Branch Chapter,Universidad Tecnologica de Pereira,CAS04,13,6,Yes,2,2,0,2,Yes,No,,Yes,No,No,Yes,No,Partial,2/3,Not Met
+"Universidad Tecnologica de Pereira,CAS04",SBC17431F,Student Branch Chapter,Universidad Tecnologica de Pereira,CAS04,13,6,Yes,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Tecnologica de Pereira,IA34",SBC17431C,Student Branch Chapter,Universidad Tecnologica de Pereira,IA34,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Tecnologica de Pereira,RA24",SBC17431D,Student Branch Chapter,Universidad Tecnologica de Pereira,RA24,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Tecnologica del Peru, C16",SBC63761C,Student Branch Chapter,Universidad Tecnologica del Peru,C16,13,6,Yes,8,4,0,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
@@ -1685,7 +1685,7 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Tecnológica del Uruguay,COM19",SBC60216685A,Student Branch Chapter,Universidad Tecnológica del Uruguay,COM19,12,6,Yes,2,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad Tecnológica del Uruguay,EMB18",SBC60216685,Student Branch Chapter,Universidad Tecnológica del Uruguay,EMB18,11,6,Yes,1,1,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad Veracruzana - FIME,ED15",SBC01022A,Student Branch Chapter,Universidad Veracruzana - FIME,ED15,40,6,Yes,1,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
-"Universidad Veracruzana - FIME,PE31",SBC01022,Student Branch Chapter,Universidad Veracruzana - FIME,PE31,43,6,Yes,1,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
+"Universidad Veracruzana - FIME,PE31",SBC01022,Student Branch Chapter,Universidad Veracruzana - FIME,PE31,43,6,Yes,1,1,2,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Universidad Veracruzana FIE,AES10",SBC60191B,Student Branch Chapter,Universidad Veracruzana FIE,AES10,22,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad Veracruzana FIE,EMB18",SBC60191A,Student Branch Chapter,Universidad Veracruzana FIE,EMB18,31,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Universidad Veracruzana FIE,RA24",SBC60191,Student Branch Chapter,Universidad Veracruzana FIE,RA24,38,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
@@ -1702,7 +1702,7 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad Veracruzana Sede Coatzacoalcos,ED15",SBC11411A,Student Branch Chapter,Universidad Veracruzana Sede Coatzacoalcos,ED15,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Veracruzana Sede Coatzacoalcos,PE31",SBC11411,Student Branch Chapter,Universidad Veracruzana Sede Coatzacoalcos,PE31,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Veracruzana-LSCA,C16",SBC60221827,Student Branch Chapter,Universidad Veracruzana-LSCA,C16,6,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
-"Universidad de Antioquia, PE31",SBC14361A,Student Branch Chapter,Universidad de Antioquia,PE31,2,6,No,1,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Universidad de Antioquia, PE31",SBC14361A,Student Branch Chapter,Universidad de Antioquia,PE31,3,6,No,1,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad de Antofagasta,PE31",SBC28261,Student Branch Chapter,Universidad de Antofagasta,PE31,7,6,Yes,1,1,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Universidad de Antofagasta,RA24",SBC28261A,Student Branch Chapter,Universidad de Antofagasta,RA24,7,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Universidad de Buenos Aires,C16",SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,10,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
@@ -1723,7 +1723,7 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad de Guadalajara,C16",SBC05521F,Student Branch Chapter,Universidad de Guadalajara,C16,13,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad de Guadalajara,CAS04",SBC05521A,Student Branch Chapter,Universidad de Guadalajara,CAS04,20,6,Yes,3,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad de Guadalajara,EMB18",SBC05521,Student Branch Chapter,Universidad de Guadalajara,EMB18,10,6,Yes,4,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Universidad de Guadalajara,GRS29",SBC05521B,Student Branch Chapter,Universidad de Guadalajara,GRS29,7,6,Yes,2,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Universidad de Guadalajara,GRS29",SBC05521B,Student Branch Chapter,Universidad de Guadalajara,GRS29,7,6,Yes,2,0,2,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad de Guadalajara,IE13",SBC05521E,Student Branch Chapter,Universidad de Guadalajara,IE13,16,6,Yes,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Universidad de Guadalajara,PHO36",SBC05521C,Student Branch Chapter,Universidad de Guadalajara,PHO36,16,6,Yes,5,2,0,2,Yes,Yes,,Yes,No,Yes,Yes,No,Met,3/3,Met
 "Universidad de Guadalajara,RA24",SBC05521D,Student Branch Chapter,Universidad de Guadalajara,RA24,9,6,Yes,4,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
@@ -1743,7 +1743,7 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad de Ingenieria y Tecnologia - UTEC,CS23",SBC14431H,Student Branch Chapter,Universidad de Ingenieria y Tecnologia - UTEC,CS23,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad de Ingenieria y Tecnologia - UTEC,SP01",SBC14431I,Student Branch Chapter,Universidad de Ingenieria y Tecnologia - UTEC,SP01,6,6,Yes,1,1,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad de Ingenieria y Tecnologia UTEC,C16",SBC14431F,Student Branch Chapter,Universidad de Ingenieria y Tecnologia - UTEC,C16,3,6,No,8,7,0,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Universidad de Ingenieria y Tecnologia-UTEC, RA24",SBC14431C,Student Branch Chapter,Universidad de Ingenieria y Tecnologia - UTEC,RA24,8,6,Yes,4,3,48,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
+"Universidad de Ingenieria y Tecnologia-UTEC, RA24",SBC14431C,Student Branch Chapter,Universidad de Ingenieria y Tecnologia - UTEC,RA24,8,6,Yes,5,4,47,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
 "Universidad de Ingenieria y Tecnologia-UTEC,AES10",SBC14431G,Student Branch Chapter,Universidad de Ingenieria y Tecnologia - UTEC,AES10,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad de Ingenieria y Tecnologia-UTEC,CAS04",SBC14431E,Student Branch Chapter,Universidad de Ingenieria y Tecnologia - UTEC,CAS04,10,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Universidad de Ingenieria y Tecnologia-UTEC,EMB018",SBC14431D,Student Branch Chapter,Universidad de Ingenieria y Tecnologia - UTEC,EMB018,8,6,Yes,1,1,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
@@ -1809,7 +1809,7 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad de el Salvador,ED15",SBC99671G,Student Branch Chapter,Universidad de el Salvador,ED15,16,6,Yes,2,1,7,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
 "Universidad de el Salvador,GRS29",SBC99671D,Student Branch Chapter,Universidad de el Salvador,GRS29,33,6,Yes,1,1,1,2,No,Yes,,No,No,Yes,Yes,No,Partial,1/3,Not Met
 "Universidad de el Salvador,RA24",SBC99671E,Student Branch Chapter,Universidad de el Salvador,RA24,8,6,Yes,1,1,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
-"Universidad de la Costa, C16",SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,6,Yes,10,7,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad de la Costa, C16",SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,6,Yes,11,8,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad de la Costa,CIS11",SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,6,Yes,4,3,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad de la Costa,NPS05",SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad de la Costa,PE31",SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,6,Yes,2,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
@@ -1821,11 +1821,11 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad de las Americas-Quito,EMB18",SBC10045A,Student Branch Chapter,Universidad de las Americas-Quito,EMB18,11,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Universidad de las Fuerzas Armadas - ESPE,AES10",SBC63741E,Student Branch Chapter,Universidad de las Fuerzas Armadas - ESPE,AES10,7,6,Yes,7,2,2,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidad de las Fuerzas Armadas - ESPE,CIS11",SBC63741C,Student Branch Chapter,Universidad de las Fuerzas Armadas - ESPE,CIS11,4,6,No,4,0,1,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad de las Fuerzas Armadas - ESPE,COM19",SBC63741B,Student Branch Chapter,Universidad de las Fuerzas Armadas - ESPE,COM19,44,6,Yes,14,10,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad de las Fuerzas Armadas - ESPE,COM19",SBC63741B,Student Branch Chapter,Universidad de las Fuerzas Armadas - ESPE,COM19,44,6,Yes,15,11,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad de las Fuerzas Armadas - ESPE,EMB18",SBC63741D,Student Branch Chapter,Universidad de las Fuerzas Armadas - ESPE,EMB18,17,6,Yes,8,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Universidad de las Fuerzas Armadas - ESPE,GRS29",SBC63741H,Student Branch Chapter,Universidad de las Fuerzas Armadas - ESPE,GRS29,8,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad de las Fuerzas Armadas - ESPE,MTT17",SBC63741G,Student Branch Chapter,Universidad de las Fuerzas Armadas - ESPE,MTT17,31,6,Yes,1,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Universidad de las Fuerzas Armadas - ESPE,RA24",SBC63741A,Student Branch Chapter,Universidad de las Fuerzas Armadas - ESPE,RA24,11,6,Yes,8,4,2,2,Yes,Yes,,No,Yes,No,Yes,Yes,Partial,2/3,Not Met
+"Universidad de las Fuerzas Armadas - ESPE,RA24",SBC63741A,Student Branch Chapter,Universidad de las Fuerzas Armadas - ESPE,RA24,12,6,Yes,8,4,2,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidad de las Fuerzas Armadas - ESPE,SP01",SBC63741F,Student Branch Chapter,Universidad de las Fuerzas Armadas - ESPE,SP01,7,6,Yes,3,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad de los Andes,AES10",SBC12991K,Student Branch Chapter,Universidad de los Andes,AES10,4,6,No,4,1,0,2,No,Yes,,Yes,Yes,No,Yes,No,Met,1/3,Not Met
 "Universidad de los Andes,C16",SBC12991H,Student Branch Chapter,Universidad de los Andes,C16,23,6,Yes,8,4,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -1854,9 +1854,9 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidad del Magdalena, GRS29",SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad del Magdalena,C16",SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,6,Yes,4,2,0,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidad del Magdalena,OE22",SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Universidad del Magdalena,PE31/SYS45",SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,3,6,No,1,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad del Magdalena,RA24/SEN39/SYS45",SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad del Norte,AES010",SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,6,Yes,3,2,0,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
+"Universidad del Magdalena,PE31/SYS45",SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,2,6,No,1,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Universidad del Magdalena,RA24/SEN39/SYS45",SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Universidad del Norte,AES010",SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,6,Yes,3,2,1,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidad del Norte,E25",SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,6,Yes,17,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad del Norte,IA34",SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,6,Yes,16,9,0,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
 "Universidad del Norte,TEM14",SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,6,Yes,2,1,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
@@ -1902,16 +1902,16 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidade Fed. Rural do Semi-Arido,PEL35,IA34",SBC99373D,Student Branch Chapter,Universidade Federal Rural do Semi-Arido,IA34,13,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidade Federal De Juiz De Fora,AES10",SBC13491I,Student Branch Chapter,Universidade Federal De Juiz De Fora,AES10,14,6,Yes,11,10,1,2,Yes,Yes,,Yes,Yes,No,No,Yes,Met,3/3,Met
 "Universidade Federal De Juiz De Fora,AP03",SBC13491H,Student Branch Chapter,Universidade Federal De Juiz De Fora,AP03,54,6,Yes,5,2,0,2,Yes,Yes,,Yes,Yes,No,No,No,Met,3/3,Met
-"Universidade Federal De Juiz De Fora,C16",SBC13491G,Student Branch Chapter,Universidade Federal De Juiz De Fora,C16,71,6,Yes,20,15,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Universidade Federal De Juiz De Fora,CAS04",SBC13491B,Student Branch Chapter,Universidade Federal De Juiz De Fora,CAS04,24,6,Yes,10,9,1,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
+"Universidade Federal De Juiz De Fora,C16",SBC13491G,Student Branch Chapter,Universidade Federal De Juiz De Fora,C16,71,6,Yes,21,16,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidade Federal De Juiz De Fora,CAS04",SBC13491B,Student Branch Chapter,Universidade Federal De Juiz De Fora,CAS04,24,6,Yes,11,10,1,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Universidade Federal De Juiz De Fora,COM19",SBC13491C,Student Branch Chapter,Universidade Federal De Juiz De Fora,COM19,60,6,Yes,6,4,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidade Federal De Juiz De Fora,E25",SBC13491E,Student Branch Chapter,Universidade Federal De Juiz De Fora,E25,63,6,Yes,39,8,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidade Federal De Juiz De Fora,E25",SBC13491E,Student Branch Chapter,Universidade Federal De Juiz De Fora,E25,63,6,Yes,40,9,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidade Federal De Juiz De Fora,PE31",SBC13491,Student Branch Chapter,Universidade Federal De Juiz De Fora,PE31,60,6,Yes,36,34,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidade Federal De Juiz De Fora,VT06",SBC13491F,Student Branch Chapter,Universidade Federal De Juiz De Fora,VT06,43,6,Yes,2,1,1,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Universidade Federal Rural do Semi-Arido,AP03",SBC99373B,Student Branch Chapter,Universidade Federal Rural do Semi-Arido,AP03,15,6,Yes,1,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
+"Universidade Federal Rural do Semi-Arido,AP03",SBC99373B,Student Branch Chapter,Universidade Federal Rural do Semi-Arido,AP03,14,6,Yes,1,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Universidade Federal Rural do Semi-Arido,IE13",SBC99373C,Student Branch Chapter,Universidade Federal Rural do Semi-Arido,IE13,16,6,Yes,3,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Universidade Federal Rural do Semi-Arido,MTT17",SBC99373,Student Branch Chapter,Universidade Federal Rural do Semi-Arido,MTT17,21,6,Yes,2,0,10,2,No,Yes,,Yes,No,Yes,Yes,No,Met,2/3,Not Met
-"Universidade Federal Rural do Semi-Arido,PE31",SBC99373A,Student Branch Chapter,Universidade Federal Rural do Semi-Arido,PE31,14,6,Yes,0,0,2,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Universidade Federal Rural do Semi-Arido,MTT17",SBC99373,Student Branch Chapter,Universidade Federal Rural do Semi-Arido,MTT17,20,6,Yes,2,0,10,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Universidade Federal Rural do Semi-Arido,PE31",SBC99373A,Student Branch Chapter,Universidade Federal Rural do Semi-Arido,PE31,13,6,Yes,0,0,2,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidade Federal da Paraiba,C16/CIS11",SBC14711A,Student Branch Chapter,Universidade Federal da Paraiba,C16/CIS11,8,6,Yes,1,0,1,2,No,Yes,,No,No,Yes,No,Yes,Partial,1/3,Not Met
 "Universidade Federal da Paraiba,PE31",SBC14711,Student Branch Chapter,Universidade Federal da Paraiba,PE31,13,6,Yes,3,2,2,2,Yes,Yes,,No,Yes,No,Yes,Yes,Partial,2/3,Not Met
 "Universidade Federal da Paraiba,PEL35/IA34",SBC14711C,Student Branch Chapter,Universidade Federal da Paraiba,PEL35/IA34,7,6,Yes,5,1,4,2,No,No,,No,Yes,Yes,Yes,Yes,Not Met,1/3,Not Met
@@ -1923,14 +1923,14 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidade Federal de Campina Grande,IM09",SBC05141G,Student Branch Chapter,Universidade Federal de Campina Grande,IM09,14,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidade Federal de Campina Grande,PHO36",SBC05141F,Student Branch Chapter,Universidade Federal de Campina Grande,PHO36,9,6,Yes,8,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Universidade Federal de Mato Grosso do Sul,GRS29",SBC11589,Student Branch Chapter,Universidade Federal de Mato Grosso do Sul,GRS29,9,6,Yes,16,2,0,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
-"Universidade Federal de Mato Grosso do Sul,IA34",SBC11589B,Student Branch Chapter,Universidade Federal de Mato Grosso do Sul,IA34,22,6,Yes,19,4,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
-"Universidade Federal de Mato Grosso do Sul,PEL35",SBC11589A,Student Branch Chapter,Universidade Federal de Mato Grosso do Sul,PEL35,15,6,Yes,23,6,0,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
+"Universidade Federal de Mato Grosso do Sul,IA34",SBC11589B,Student Branch Chapter,Universidade Federal de Mato Grosso do Sul,IA34,23,6,Yes,19,4,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
+"Universidade Federal de Mato Grosso do Sul,PEL35",SBC11589A,Student Branch Chapter,Universidade Federal de Mato Grosso do Sul,PEL35,17,6,Yes,23,6,0,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
 "Universidade Federal de Pernambuco,MAG33",SBC99374,Student Branch Chapter,Universidade Federal de Pernambuco,MAG33,2,6,No,0,0,0,2,No,Yes,,Yes,Yes,No,Yes,No,Met,1/3,Not Met
 "Universidade Federal de Pernambuco,MTT17",SBC99374A,Student Branch Chapter,Universidade Federal de Pernambuco,MTT17,5,6,No,1,0,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,0/3,Not Met
 "Universidade Federal de Santa Catarina,IE13",SBC08701A,Student Branch Chapter,Universidade Federal de Santa Catarina,IE13,11,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidade Federal de Santa Catarina,PEL35",SBC08701,Student Branch Chapter,Universidade Federal de Santa Catarina,PEL35,9,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,No,Yes,Met,2/3,Not Met
 "Universidade Federal de Santa Maria, IA34",SBC15155A,Student Branch Chapter,Universidade Federal de Santa Maria,IA34,27,6,Yes,4,2,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidade Federal de Santa Maria, PE31",SBC15155B,Student Branch Chapter,Universidade Federal de Santa Maria,PE31,8,6,Yes,0,0,2,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"Universidade Federal de Santa Maria, PE31",SBC15155B,Student Branch Chapter,Universidade Federal de Santa Maria,PE31,8,6,Yes,0,0,3,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidade Federal de Santa Maria, RA24",SBC15155C,Student Branch Chapter,Universidade Federal de Santa Maria,RA24,6,6,Yes,0,0,1,2,No,Yes,,No,Yes,Yes,Yes,No,Partial,1/3,Not Met
 "Universidade Federal de Santa Maria,CAS04",SBC15155D,Student Branch Chapter,Universidade Federal de Santa Maria,CAS04,42,6,Yes,2,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidade Federal de Santa Maria,COM19",SBC15155G,Student Branch Chapter,Universidade Federal de Santa Maria,COM19,10,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
@@ -1954,7 +1954,7 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Universidade Federal do Rio Grande do Norte,C16",SBC66301A,Student Branch Chapter,Universidade Federal do Rio Grande do Norte,C16,86,6,Yes,30,2,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidade Federal do Rio Grande do Norte,EMB18",SBC66301D,Student Branch Chapter,Universidade Federal do Rio Grande do Norte,EMB18,42,6,Yes,3,1,6,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Universidade Federal do Rio Grande do Norte,IE13",SBC66301E,Student Branch Chapter,Universidade Federal do Rio Grande do Norte,IE13,82,6,Yes,12,4,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Universidade Federal do Rio Grande do Norte,PE31",SBC66301,Student Branch Chapter,Universidade Federal do Rio Grande do Norte,PE31,93,6,Yes,16,6,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidade Federal do Rio Grande do Norte,PE31",SBC66301,Student Branch Chapter,Universidade Federal do Rio Grande do Norte,PE31,94,6,Yes,16,6,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidade Federal do Rio Grande do Norte,RA24",SBC66301C,Student Branch Chapter,Universidade Federal do Rio Grande do Norte,RA24,25,6,Yes,17,4,9,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidade Federal do Rio de Janeiro,RA24",SBC03101A,Student Branch Chapter,Universidade Federal do Rio de Janeiro,RA24,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidade Federal do Vale do Sao Francisco,ED15",SBC13801A,Student Branch Chapter,Universidade Federal do Vale do Sao Francisco,ED15,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -2005,6 +2005,6 @@ Universidad Estatal Peninsula de Santa Elena.RA24,SBC20209A,Student Branch Chapt
 "Yachay Tech University,EP21",SBC11735C,Student Branch Chapter,Yachay Tech University,EP21,27,6,Yes,8,7,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Yachay Tech University,GRS29",SBC11735D,Student Branch Chapter,Yachay Tech University,GRS29,14,6,Yes,2,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Yachay Tech University,MTT17",SBC11735H,Student Branch Chapter,Yachay Tech University,MTT17,10,6,Yes,3,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Yachay Tech University,NANO42",SBC11735F,Student Branch Chapter,Yachay Tech University,NANO42,37,6,Yes,7,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Yachay Tech University,NANO42",SBC11735F,Student Branch Chapter,Yachay Tech University,NANO42,7,6,Yes,7,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Yachay Tech University,PHO36",SBC11735J,Student Branch Chapter,Yachay Tech University,PHO36,7,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Yachay Tech University,RA24",SBC11735E,Student Branch Chapter,Yachay Tech University,RA24,5,6,No,4,2,6,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met

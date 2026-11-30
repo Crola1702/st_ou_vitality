@@ -11,20 +11,20 @@ Universidad de la Costa WIE,SBA65981,Affinity Group,Universidad de la Costa,WIE,
 "Universidad del Norte,SIGHT",SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,6,Yes,3,,0,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
 "University of Atlántico,WIE",SBA60239952,Affinity Group,University of Atlántico,WIE,17,6,Yes,4,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 Antonio de Arevalo University Foundation,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,12,No,6,,0,4,Yes,Yes,Yes,,No,No,Yes,Yes,Met,2/3,Not Met
-Fundacion Universitaria Tecnologico Comfenalco,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
+Fundacion Universitaria Tecnologico Comfenalco,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Institucion Universitaria de Barranquilla,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,12,Yes,4,,5,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
 Politecnico de la Costa Atlantica,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Univ Cooperativa de Colombia Sede Santa Martac,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,12,Yes,18,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Autonoma del Caribe,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,12,Yes,18,,4,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Universidad Libre–Barranquilla,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,12,Yes,9,,6,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidad Libre–Barranquilla,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,12,Yes,10,,6,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Nacional de Colombia Sede de La Paz,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,12,No,1,,0,4,No,Yes,No,,Yes,Yes,Yes,No,Partial,0/3,Not Met
 Universidad Pontificia Bolivariana-Monteria,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,12,Yes,12,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Popular Del Cesar,STB65351,Student Branch,Universidad Popular Del Cesar,,1,12,No,0,,0,4,No,Yes,Yes,,No,No,No,Yes,Met,1/3,Not Met
 Universidad Simon Bolivar,STB60043388,Student Branch,Universidad Simon Bolivar,,72,12,Yes,9,,4,4,Yes,Yes,Yes,,No,Yes,Yes,Yes,Met,3/3,Met
 Universidad Tecnologica De Bolivar,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,148,12,Yes,40,,25,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad de Cordoba,STB20126,Student Branch,Universidad de Cordoba,,11,12,No,0,,0,4,No,No,Yes,,No,No,Yes,Yes,Partial,0/3,Not Met
-Universidad de Sucre,STB60225041,Student Branch,Universidad de Sucre,,14,12,Yes,6,,10,4,Yes,Yes,No,,No,No,No,No,Partial,2/3,Not Met
-Universidad de la Costa,STB65981,Student Branch,Universidad de la Costa,,72,12,Yes,36,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidad de Sucre,STB60225041,Student Branch,Universidad de Sucre,,14,12,Yes,6,,16,4,Yes,Yes,Yes,,No,No,No,No,Met,3/3,Met
+Universidad de la Costa,STB65981,Student Branch,Universidad de la Costa,,72,12,Yes,39,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad del Magdalena,STB08871,Student Branch,Universidad del Magdalena,,23,12,Yes,7,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad del Norte,STB63011,Student Branch,Universidad del Norte,,178,12,Yes,140,,8,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 University of Atlántico,STB60239952,Student Branch,University of Atlántico,,31,12,Yes,10,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -48,10 +48,10 @@ University of Atlántico,STB60239952,Student Branch,University of Atlántico,,31
 "Universidad Autonoma del Caribe,C16",SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,6,Yes,3,1,2,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad De La Costa,COM19",SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Libre–Barranquilla,CIS11/C16",SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,6,Yes,0,0,5,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Universidad Simon Bolivar,C16",SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,6,Yes,12,3,0,2,Yes,Yes,,No,Yes,No,Yes,Yes,Partial,2/3,Not Met
+"Universidad Simon Bolivar,C16",SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,6,Yes,13,4,0,2,Yes,Yes,,No,Yes,No,Yes,Yes,Partial,2/3,Not Met
 "Universidad Simon Bolivar,CIS11",SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,6,Yes,17,11,1,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidad Simon Bolivar,ED15",SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,6,Yes,3,3,2,2,Yes,Yes,,Yes,Yes,No,Yes,Yes,Met,3/3,Met
-"Universidad Simon Bolivar,EMB18",SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,6,Yes,2,1,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"Universidad Simon Bolivar,EMB18",SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,6,Yes,2,1,0,2,No,No,,No,No,Yes,No,No,Not Met,1/3,Not Met
 "Universidad Simon Bolivar,NPS05",SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,6,No,8,7,0,2,Yes,Yes,,No,No,No,Yes,No,Partial,1/3,Not Met
 "Universidad Simon Bolivar,RA24",SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,6,No,4,3,1,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Universidad Simon Bolivar,SIT30",SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,6,Yes,3,1,0,2,No,Yes,,No,Yes,No,Yes,No,Partial,1/3,Not Met
@@ -63,7 +63,7 @@ University of Atlántico,STB60239952,Student Branch,University of Atlántico,,31
 "Universidad Tecnologica De Bolivar,PE31",SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,6,Yes,4,2,2,2,Yes,Yes,,No,Yes,Yes,No,Yes,Partial,2/3,Not Met
 "Universidad Tecnologica De Bolivar,RA24",SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,6,Yes,15,4,3,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidad Tecnologica De Bolivar,TEM14",SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,6,Yes,1,0,2,2,No,Yes,,Yes,No,Yes,No,No,Met,2/3,Not Met
-"Universidad de la Costa, C16",SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,6,Yes,10,7,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad de la Costa, C16",SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,6,Yes,11,8,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad de la Costa,CIS11",SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,6,Yes,4,3,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad de la Costa,NPS05",SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad de la Costa,PE31",SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,6,Yes,2,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
@@ -71,9 +71,9 @@ University of Atlántico,STB60239952,Student Branch,University of Atlántico,,31
 "Universidad del Magdalena, GRS29",SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad del Magdalena,C16",SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,6,Yes,4,2,0,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidad del Magdalena,OE22",SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Universidad del Magdalena,PE31/SYS45",SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,3,6,No,1,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad del Magdalena,RA24/SEN39/SYS45",SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad del Norte,AES010",SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,6,Yes,3,2,0,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
+"Universidad del Magdalena,PE31/SYS45",SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,2,6,No,1,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Universidad del Magdalena,RA24/SEN39/SYS45",SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Universidad del Norte,AES010",SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,6,Yes,3,2,1,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Universidad del Norte,E25",SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,6,Yes,17,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad del Norte,IA34",SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,6,Yes,16,9,0,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
 "Universidad del Norte,TEM14",SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,6,Yes,2,1,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
