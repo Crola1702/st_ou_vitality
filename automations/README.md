@@ -108,11 +108,15 @@ until filters are applied, and use Tableau's index-based categorical
 filtering — captured from a real session). If a preset ever starts coming
 back empty or with the wrong rows, the domain order may have shifted —
 re-capture a HAR of applying the filters manually and update the indices.
-`student_branch_summary_r9` and `volunteer_positions_r9` are the same exports
+`volunteer_positions_r9` is the same volunteer export
 for all of Region 9; `volunteer_positions_r9_section_officers` exports the
 Section and Council Chair/SSAC/SSR. `volunteer_positions_all` is the same
 volunteer export for every Region (for `global/`); the worldwide member counts
-need no preset, a plain `export` of GeoOUAnalysis is unfiltered. HAR captures contain session cookies and the downloaded
+need no preset, a plain `export` of GeoOUAnalysis is unfiltered.
+`run_all.sh` exports that unfiltered view every run and cuts it by name with
+`scope_branch_summary.py` (Colombia Section for the root, Region 9 for
+`r9/`), because the view's own Section/Region filters only work by index
+and that order shifts. HAR captures contain session cookies and the downloaded
 personal data, so keep them out of the repo.
 
 ## Batch PDF export from the command line

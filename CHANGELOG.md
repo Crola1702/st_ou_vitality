@@ -4,6 +4,19 @@ Notable changes to this project. Format loosely follows
 [Keep a Changelog](https://keepachangelog.com/), dated by day rather than by
 version since this project doesn't cut releases.
 
+## 2026-12-03
+
+### Fixed
+
+- `./run_all.sh` no longer fetches the Colombia and Region 9 member counts
+  with index-based Tableau filters. The Region list's order shifted, so
+  index 8 became Region 8: the Colombia step failed with "The crosstab has
+  no data" and the Region 9 step silently fetched Region 8. It now exports
+  the Student Branch Summary unfiltered once into `global/data/` and cuts it
+  by Section/Region name with the new `automations/scope_branch_summary.py`,
+  which refuses to write an empty cut. The `student_branch_summary` and
+  `student_branch_summary_r9` presets are removed.
+
 ## 2026-11-27
 
 ### Changed

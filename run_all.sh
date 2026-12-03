@@ -124,17 +124,20 @@ if [ "$RUN_GLOBAL" = 1 ]; then
   exit 0
 fi
 
-echo "== 1/5: Student Branch Summary (both crosstabs) =="
-"$VENV_PY" automations/tableau_export.py export --headed --filters student_branch_summary \
+echo "== 1/5: Student Branch Summary (both crosstabs, unfiltered) =="
+# The view's Section/Region filters only work by index, and that order shifts.
+# Fetch every Region once and cut by name: the root here, r9/ further down.
+mkdir -p global/data
+"$VENV_PY" automations/tableau_export.py export --headed \
   --workbook GeoOUAnalysis --view StudentBranchSummary --sheet "Student Branch Summary" \
-  --sheetdoc-id "{9F37FD96-C0CB-44E2-B6C0-4AD55CC98A4A}" --out "Student Branch and Member Count.csv" \
-  --sheetdoc-id "{CED8B60A-2103-44CD-9018-C8E76B42E9BA}" --out "Student Branch Chapters and Affinity Group Member Count.csv"
+  --sheetdoc-id "{9F37FD96-C0CB-44E2-B6C0-4AD55CC98A4A}" --out "global/data/Student Branch and Member Count.csv" \
+  --sheetdoc-id "{CED8B60A-2103-44CD-9018-C8E76B42E9BA}" --out "global/data/Student Branch Chapters and Affinity Group Member Count.csv"
+python3 automations/scope_branch_summary.py global/data "Section Name" "Colombia Section" .
 
 echo "== 2/5: Volunteer List by OU (all Regions) =="
 # The Colombia and R9 presets filter on the officer's own Section/Region, so
 # they miss officers of our OUs registered elsewhere (IEEE still counts them).
 # Fetch every Region once: r9/ reads it directly, the root gets a Colombia cut.
-mkdir -p global/data
 "$VENV_PY" automations/tableau_export.py export-preset volunteer_positions_all --out "global/data/Volunteer List by OU.csv" --headed
 python3 automations/scope_volunteers.py "global/data/Volunteer List by OU.csv" "Volunteer List by OU.csv"
 
@@ -163,11 +166,8 @@ fi
 
 R9_DATA="r9/R9 Data"
 mkdir -p "$R9_DATA"
-echo "== Region 9: Student Branch Summary (both crosstabs) =="
-"$VENV_PY" automations/tableau_export.py export --headed --filters student_branch_summary_r9 \
-  --workbook GeoOUAnalysis --view StudentBranchSummary --sheet "Student Branch Summary" \
-  --sheetdoc-id "{9F37FD96-C0CB-44E2-B6C0-4AD55CC98A4A}" --out "$R9_DATA/Student Branch and Member Count.csv" \
-  --sheetdoc-id "{CED8B60A-2103-44CD-9018-C8E76B42E9BA}" --out "$R9_DATA/Student Branch Chapters and Affinity Group Member Count.csv"
+echo "== Region 9: Student Branch Summary (cut from step 1's unfiltered export) =="
+python3 automations/scope_branch_summary.py global/data "Region Name" "Latin America - Region 9" "$R9_DATA"
 echo "== Region 9: Section officers (Chair, SSAC, SSR) =="
 "$VENV_PY" automations/tableau_export.py export-preset volunteer_positions_r9_section_officers --out "$R9_DATA/Section Officers.csv" --headed
 echo "== Region 9: vTools Events (public feed, all of R9, ~4 min) =="

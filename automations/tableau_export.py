@@ -62,27 +62,6 @@ STATE_FILE = Path(__file__).resolve().parent / "storage_state.json"
 # but if a report ever starts coming back empty or with the wrong rows again, the domain
 # order may have shifted — re-capture a HAR of applying the filters manually and update here.
 FILTER_PRESETS = {
-    # Without these the view exports every OU worldwide. Its other crosstab
-    # ({CED8B60A-...}) shares the filters: `export --filters student_branch_summary`.
-    "student_branch_summary": {
-        "workbook": "GeoOUAnalysis",
-        "view": "StudentBranchSummary",
-        "landing_sheet": "Student Branch Summary",
-        "export_sheet": "Student Branch Summary",
-        "sheetdoc_id": "{9F37FD96-C0CB-44E2-B6C0-4AD55CC98A4A}",
-        "parameters": [],
-        "filters": [
-            # Section: Colombia Section (index into the full, unfiltered 360-value domain,
-            # so this must run before the Region filter narrows it)
-            {"worksheet": "Analysis by Section (Student Branch Summary)",
-             "globalFieldName": "[federated.0p2ukz61by12sj15vbbz30g00k6c].[none:Section:nk]",
-             "op": "replace", "indices": [66]},
-            # Region: R9 only (R1..R10, index 8)
-            {"worksheet": "Analysis by Section (Student Branch Summary)",
-             "globalFieldName": "[federated.0p2ukz61by12sj15vbbz30g00k6c].[none:Calculation_1129840590165643272:nk]",
-             "op": "replace", "indices": [8]},
-        ],
-    },
     "volunteer_positions": {
         "workbook": "VolunteerPositionsHistory",
         "view": "VolunteerPositions",
@@ -103,22 +82,9 @@ FILTER_PRESETS = {
              "op": "remove", "indices": [1]},
         ],
     },
-    # Region 9 variants, captured from manual_exports/GeoOUAnalysis_R9.har and
-    # VolunteerPositions_R9.har. Output goes to r9/R9 Data/.
-    "student_branch_summary_r9": {
-        "workbook": "GeoOUAnalysis",
-        "view": "StudentBranchSummary",
-        "landing_sheet": "Student Branch Summary",
-        "export_sheet": "Student Branch Summary",
-        "sheetdoc_id": "{9F37FD96-C0CB-44E2-B6C0-4AD55CC98A4A}",
-        "parameters": [],
-        "filters": [
-            # Region: R9 only (R1..R10, index 8)
-            {"worksheet": "Analysis by Section (Student Branch Summary)",
-             "globalFieldName": "[federated.0p2ukz61by12sj15vbbz30g00k6c].[none:Calculation_1129840590165643272:nk]",
-             "op": "replace", "indices": [8]},
-        ],
-    },
+    # Region 9 variant, captured from manual_exports/VolunteerPositions_R9.har.
+    # Output goes to r9/R9 Data/. (The Student Branch Summary needs no preset:
+    # run_all.sh exports it unfiltered and cuts it by name, scope_branch_summary.py.)
     "volunteer_positions_r9": {
         "workbook": "VolunteerPositionsHistory",
         "view": "VolunteerPositions",
