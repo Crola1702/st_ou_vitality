@@ -47,6 +47,16 @@ fetch_volunteers() {
   OU_ANALYTICS_PAT_NAME="${OU_ANALYTICS_PAT_NAME:-}" OU_ANALYTICS_PAT="${OU_ANALYTICS_PAT:-}" \
     "$VENV_PY" automations/volunteers_api_export.py --out "$1"
 }
+# Submitted Student Branch Annual Plans, every Region. Optional data: on failure
+# drop the old file, so the dashboards leave the column out instead of showing
+# stale "Not submitted" cells, and carry on.
+fetch_annual_plans() {
+  if ! IEEE_EMAIL="${IEEE_EMAIL:-}" IEEE_PASSWORD="${IEEE_PASSWORD:-}" \
+    "$VENV_PY" automations/annual_plans_export.py --out "global/data/Annual Plans.csv"; then
+    echo "WARNING: annual plans not fetched; the dashboards will not offer that column." >&2
+    rm -f "global/data/Annual Plans.csv"
+  fi
+}
 HAS_CREDENTIALS=0
 [ -n "${IEEE_EMAIL:-}" ] && [ -n "${IEEE_PASSWORD:-}" ] && HAS_CREDENTIALS=1
 
@@ -132,6 +142,8 @@ if [ "$RUN_GLOBAL" = 1 ]; then
     --sheetdoc-id "{CED8B60A-2103-44CD-9018-C8E76B42E9BA}" --out "$GLOBAL_DATA/Student Branch Chapters and Affinity Group Member Count.csv"
   echo "== Worldwide 2/4: Volunteer List by OU (all Regions, REST API) =="
   fetch_volunteers "$GLOBAL_DATA/Volunteer List by OU.csv"
+  echo "== Worldwide: Student Branch Annual Plans =="
+  fetch_annual_plans
   echo "== Worldwide 3/4: vTools Events (Events List API, every event since Jan 1, ~5 min) =="
   python3 automations/vtools_feed_export.py --all --out "$GLOBAL_DATA/IEEE_vTools_Events_All.csv"
   echo "== Worldwide 4/4: dashboards =="
@@ -156,6 +168,9 @@ echo "== 2/5: Volunteer List by OU (all Regions) =="
 # Fetch every Region once: r9/ reads it directly, the root gets a Colombia cut.
 fetch_volunteers "global/data/Volunteer List by OU.csv"
 python3 automations/scope_volunteers.py "global/data/Volunteer List by OU.csv" "Volunteer List by OU.csv"
+
+echo "== Student Branch Annual Plans (all Regions) =="
+fetch_annual_plans
 
 echo "== 3/5: Member Detail View =="
 "$VENV_PY" automations/tableau_export.py export-preset members_detail --out "Member Detail View.csv" --headed

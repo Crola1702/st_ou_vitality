@@ -4,6 +4,26 @@ Notable changes to this project. Format loosely follows
 [Keep a Changelog](https://keepachangelog.com/), dated by day rather than by
 version since this project doesn't cut releases.
 
+## 2026-12-21
+
+### Added
+
+- Optional **Annual Plan** column in the Student Branch table (Colombia,
+  Region 9 and worldwide dashboards): whether each branch submitted its
+  Annual Plan for the reporting year (2027) and whether the Chair and
+  Counselor signed it. Off by default; the "Show Annual Plan" checkbox shows
+  it and adds it to the "Export current view" CSV and Excel files. It does not
+  affect vitality. `vitality_report.csv` gets `Annual Plan Year` and
+  `Annual Plan` columns.
+- `automations/annual_plans_export.py` fetches the plans from vTools Student
+  Branch Reporting behind the IEEE SSO, every Region in one request, and saves
+  no names, emails or finances. `./run_all.sh` runs it; if it fails, the run
+  continues and the dashboards leave the column out.
+
+### Fixed
+
+- The automatic IEEE login retries once when the sign-in page load is aborted.
+
 ## 2026-12-17
 
 ### Changed

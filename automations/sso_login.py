@@ -1,4 +1,5 @@
-"""Shared IEEE SSO login for tableau_export.py and vtools_export.py.
+"""Shared IEEE SSO login for tableau_export.py, vtools_export.py and
+annual_plans_export.py.
 
 With IEEE_EMAIL and IEEE_PASSWORD in the environment (e.g. exported from a
 git-ignored .envrc), the SSO form is filled in automatically; otherwise (or
@@ -10,7 +11,10 @@ import os
 
 def sso_login(page, url: str, done_host: str) -> None:
     """Open url, sign in through IEEE SSO, and return once back on done_host."""
-    page.goto(url)
+    try:
+        page.goto(url)
+    except Exception:
+        page.goto(url)  # IEEE's redirect to the sign-in page is aborted now and then
     email, password = os.environ.get("IEEE_EMAIL"), os.environ.get("IEEE_PASSWORD")
     if not (email and password):
         print("Complete the IEEE SSO login in the browser window, then press Enter here...")

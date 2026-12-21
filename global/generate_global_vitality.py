@@ -28,7 +28,14 @@ GLOBAL_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(GLOBAL_DIR.parent))
 sys.path.insert(0, str(GLOBAL_DIR.parent / "r9"))
 
-from generate_vitality_report import OU, find_events_file, load_events, load_officers, load_ou_universe  # noqa: E402
+from generate_vitality_report import (  # noqa: E402
+    OU,
+    find_events_file,
+    load_annual_plans,
+    load_events,
+    load_officers,
+    load_ou_universe,
+)
 from generate_r9_vitality import (  # noqa: E402
     Scope,
     build_scopes,
@@ -111,6 +118,7 @@ def main() -> None:
     load_officers(units_map, volunteer_file)
     events_path = find_events_file(DATA_DIR)
     load_events(units_map, events_path, tz=timezone.utc)  # every time zone at once: no one local clock fits
+    load_annual_plans(units_map)
 
     units = sorted(units_map.values(), key=lambda o: (o.ou_type, o.name))
     regions = build_region_scopes(units)

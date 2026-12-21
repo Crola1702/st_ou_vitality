@@ -83,6 +83,11 @@ python automations/vtools_export.py export \
 # without it, all of Region 9 from 2026-01-01 (~4 min). Override with --span,
 # or pass explicit --spoids A,B.
 python3 automations/vtools_feed_export.py --ou-universe --out "IEEE_vTools_Events_2026.csv"
+
+# 6: Student Branch Annual Plans (optional column), every Region in one file.
+# Signs in with IEEE_EMAIL/IEEE_PASSWORD, or by hand in the window. Bump
+# PLAN_YEAR in the script each year, or pass --year.
+python automations/annual_plans_export.py --out "global/data/Annual Plans.csv"
 ```
 
 `--headed` shows the browser window, which is the default recommendation

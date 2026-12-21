@@ -73,6 +73,12 @@ what you export:
   dashboard** link next to the filter opens that Section's own, lighter
   page with the other filters carried over.
 
+**Show Annual Plan** adds a column to the Student Branch table with whether
+each branch submitted its Annual Plan for the reporting year, and who signed
+it. It is informational (it never counts toward vitality), and while it is on,
+the CSV and Excel exports include it; the PDFs don't. The checkbox only
+appears when `global/data/Annual Plans.csv` exists (`./run_all.sh` fetches it).
+
 The tables, the tiles at the top and the member counts all follow the
 filters. Tables list the OUs with the most members first; clicking the
 **Members** header flips the order. The filters are kept in the page

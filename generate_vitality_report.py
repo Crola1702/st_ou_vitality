@@ -50,6 +50,9 @@ BASE_DIR = Path(__file__).resolve().parent
 BRANCH_MEMBER_FILE = BASE_DIR / "Student Branch and Member Count.csv"
 CHAPTER_MEMBER_FILE = BASE_DIR / "Student Branch Chapters and Affinity Group Member Count.csv"
 VOLUNTEER_FILE = BASE_DIR / "Volunteer List by OU.csv"
+# Optional, worldwide: which Student Branches submitted their Annual Plan
+# (automations/annual_plans_export.py). Root, r9/ and global/ all read it.
+ANNUAL_PLANS_FILE = BASE_DIR / "global" / "data" / "Annual Plans.csv"
 
 MIN_EVENT_YEAR = 2026
 # Local time for the event year cutoff: Colombia, and close enough for the
@@ -221,6 +224,8 @@ class OU:
         "section",
         "council",
         "region",
+        "annual_plan_year",
+        "annual_plan",
     )
 
     def __init__(
@@ -251,6 +256,9 @@ class OU:
         self.events_unreported_general = 0
         self.events_unreported_technical = 0
         self.officers: set[str] = set()
+        # Informational, Student Branches only; "" = no annual plan data.
+        self.annual_plan_year = ""
+        self.annual_plan = ""  # e.g. "Submitted, signed by Chair" / "Not submitted"
 
 
 def load_ou_universe(
@@ -319,6 +327,30 @@ def load_officers(units: dict[str, OU], volunteer_file: Path = VOLUNTEER_FILE) -
         if ou is None:
             continue
         ou.officers.add(normalize_position(row["OU Position"].strip()))
+
+
+def load_annual_plans(units: dict[str, OU], path: Path = ANNUAL_PLANS_FILE) -> None:
+    """Set every Student Branch's Annual Plan text. Informational only:
+    evaluate() never reads it. Without the file (or any row in it) the
+    branches stay blank, so missing data never reads as "Not submitted"."""
+    if not path.exists():
+        return
+    with open(path, encoding="utf-8", newline="") as f:
+        plans = {row["SPO ID"]: row for row in csv.DictReader(f)}
+    if not plans:
+        return
+    year = max(row["Reporting Year"] for row in plans.values())
+    for ou in units.values():
+        if ou.ou_type != "Student Branch":
+            continue
+        ou.annual_plan_year = year
+        plan = plans.get(ou.spoid)
+        if plan is None or plan["Reporting Year"] != year:
+            ou.annual_plan = "Not submitted"
+        elif plan["Signed By"]:
+            ou.annual_plan = f"Submitted, signed by {plan['Signed By']}"
+        else:
+            ou.annual_plan = "Submitted, not signed"
 
 
 def parse_event_date(value: str) -> datetime | None:
@@ -428,6 +460,8 @@ def write_csv(units: list[OU], path: Path) -> None:
         "Officers Status",
         "Requirements Met",
         "Overall Vitality",
+        "Annual Plan Year",
+        "Annual Plan",
     ]
     with open(path, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
@@ -461,6 +495,8 @@ def write_csv(units: list[OU], path: Path) -> None:
                     "Officers Status": result["officers_status"],
                     "Requirements Met": f"{result['requirements_met']}/3",
                     "Overall Vitality": "Met" if result["overall"] else "Not Met",
+                    "Annual Plan Year": ou.annual_plan_year,
+                    "Annual Plan": ou.annual_plan,
                 }
             )
 
@@ -1050,6 +1086,12 @@ def build_dashboard(
             f'data-council="{html.escape(ou.council)}"'
         )
 
+    plan_year = next((ou.annual_plan_year for ou in units if ou.annual_plan_year), "")
+    plan_toggle = (
+        f'<label class="plan-toggle"><input type="checkbox" id="plan-toggle"> Show Annual Plan {html.escape(plan_year)}</label>'
+        if plan_year else ""
+    )
+
     row_counter = 0
 
     def render_section(ou_type: str, ou_list: list[OU]) -> str:
@@ -1061,6 +1103,9 @@ def build_dashboard(
         table_id = f"table-{member_summary_slug[ou_type]}"
 
         header_cols = ["Unit Name", "SPO ID", "Members", "Events", "Officers", "Requirements Met"]
+        # Hidden until the "Show Annual Plan" checkbox is ticked.
+        show_plan = bool(plan_year) and ou_type == "Student Branch"
+        ncol = len(header_cols) + show_plan
 
         rows_html = []
         # Most members first by default (stable, so ties keep name order): sorting
@@ -1084,6 +1129,11 @@ def build_dashboard(
 
             req_color = REQUIREMENTS_COLOR[result["requirements_met"]]
             req_cell = stat_span(f"{result['requirements_met']}/3 · {REQUIREMENTS_LABEL[result['requirements_met']]}", req_color)
+
+            plan_cell = ""
+            if show_plan:
+                plan_color = STATUS_WARNING if ou.annual_plan == "Not submitted" else STATUS_GOOD
+                plan_cell = f'<td class="plan-col">{stat_span(html.escape(ou.annual_plan), plan_color)}</td>'
 
             events_detail_bits = [f"Reported general events: <strong>{ou.events_general}</strong>"]
             if criteria["technical_only"]:
@@ -1116,10 +1166,10 @@ def build_dashboard(
                   <td>{member_cell}</td>
                   <td class="clickable" onclick="toggleRow('{ev_id}')">{events_cell}</td>
                   <td class="clickable" onclick="toggleRow('{of_id}')">{officers_cell}</td>
-                  <td>{req_cell}</td>
+                  <td>{req_cell}</td>{plan_cell}
                 </tr>
-                <tr class="detail-row" id="{ev_id}" style="display:none"><td colspan="6"><div class="detail-panel">{events_detail}</div></td></tr>
-                <tr class="detail-row" id="{of_id}" style="display:none"><td colspan="6"><div class="detail-panel"><div class="chip-row">{officer_chips}</div></div></td></tr>"""
+                <tr class="detail-row" id="{ev_id}" style="display:none"><td colspan="{ncol}"><div class="detail-panel">{events_detail}</div></td></tr>
+                <tr class="detail-row" id="{of_id}" style="display:none"><td colspan="{ncol}"><div class="detail-panel"><div class="chip-row">{officer_chips}</div></div></td></tr>"""
             )
 
         header_html = "".join(
@@ -1128,6 +1178,8 @@ def build_dashboard(
             else f"<th>{html.escape(c)}</th>"
             for c in header_cols
         )
+        if show_plan:
+            header_html += f'<th class="plan-col">Annual Plan {html.escape(plan_year)}</th>'
 
         return f"""
         <section class="ou-section" data-type="{TYPE_KEYS[ou_type]}">
@@ -1136,8 +1188,8 @@ def build_dashboard(
           <table id="{table_id}">
             <thead><tr>{header_html}</tr></thead>
             <tbody>
-              {''.join(rows_html) if rows_html else '<tr><td colspan="6" class="empty">No units found</td></tr>'}
-              <tr class="filtered-empty" hidden><td colspan="6" class="empty">No units match the current filters.</td></tr>
+              {''.join(rows_html) if rows_html else f'<tr><td colspan="{ncol}" class="empty">No units found</td></tr>'}
+              <tr class="filtered-empty" hidden><td colspan="{ncol}" class="empty">No units match the current filters.</td></tr>
             </tbody>
           </table>
           </div>
@@ -1414,6 +1466,7 @@ def build_dashboard(
         <label><input type="checkbox" value="chapter" checked> Chapters</label>
         <label><input type="checkbox" value="ag" checked> Affinity Groups</label>
       </span>
+      {plan_toggle}
       <button type="button" class="export-view-btn" id="export-view-btn">Export current view</button>
     </div>
 
@@ -1763,6 +1816,7 @@ def export_records(units: list[OU]) -> list[dict]:
             "e": r["event_count"], "em": c["min_events"], "eo": r["events_met"], "tech": c["technical_only"],
             "ch": r["chair_met"], "r2": r["role2"], "cn": r["counselor_met"],
             "rq": r["requirements_met"], "ok": r["overall"], "miss": missing_requirements(ou, r),
+            **({"pl": ou.annual_plan} if ou.annual_plan else {}),
         })
     return records
 
@@ -1794,6 +1848,7 @@ def main() -> None:
     load_officers(units_map)
     events_path = find_events_file()
     load_events(units_map)
+    load_annual_plans(units_map)
 
     units = list(units_map.values())
     units.sort(key=lambda o: (o.ou_type, o.name))

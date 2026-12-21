@@ -8,6 +8,8 @@
   const sectionSelect = document.getElementById('section-filter');
   const statusSelect = document.getElementById('status-filter');
   const typeBoxes = Array.from(document.querySelectorAll('#type-filter input'));
+  // Only when the page has annual plan data; shows the Student Branch table's extra column.
+  const planToggle = document.getElementById('plan-toggle');
   const memberSlugByTable = { 'table-stb': 'stb', 'table-sbc': 'sbc', 'table-sba': 'sba' };
   const typeOfTable = { 'table-stb': 'branch', 'table-sbc': 'chapter', 'table-sba': 'ag' };
   const universityToSocieties = @@university_to_societies_json@@;
@@ -68,6 +70,7 @@
   }
 
   function applyFilters() {
+    document.body.classList.toggle('show-plan', !!(planToggle && planToggle.checked));
     const sums = { stb: 0, sbc: 0, sba: 0 };
     const counts = { branch: [0, 0], chapter: [0, 0], ag: [0, 0] };  // [met, total]
 
@@ -133,6 +136,7 @@
     if (societySelect.value) params.set('society', societySelect.value);
     if (statusSelect.value) params.set('status', statusSelect.value);
     if (selectedTypes().length !== typeBoxes.length) params.set('types', selectedTypes().join(','));
+    if (planToggle && planToggle.checked) params.set('plan', '1');
     const qs = params.toString();
     history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
 
@@ -157,6 +161,7 @@
     if (params.has('university')) universitySelect.value = params.get('university');
     if (params.has('society')) societySelect.value = params.get('society');
     if (params.has('status')) statusSelect.value = params.get('status');
+    if (planToggle) planToggle.checked = params.get('plan') === '1';
     if (params.has('types')) {
       const want = params.get('types').split(',');
       if (typeBoxes.some(b => want.includes(b.value))) typeBoxes.forEach(b => { b.checked = want.includes(b.value); });
@@ -168,6 +173,7 @@
   societySelect.addEventListener('change', () => { refineFilterOptions(); applyFilters(); });
   [councilSelect, sectionSelect].forEach(sel => sel && sel.addEventListener('change', () => { refineFilterOptions(); applyFilters(); }));
   statusSelect.addEventListener('change', applyFilters);
+  if (planToggle) planToggle.addEventListener('change', applyFilters);
   typeBoxes.forEach(b => b.addEventListener('change', () => {
     if (!typeBoxes.some(x => x.checked)) b.checked = true;  // keep at least one type
     applyFilters();

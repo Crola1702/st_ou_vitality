@@ -92,6 +92,8 @@
   .filter-row { align-items: center; }
   .type-filter { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 0.88rem; color: var(--text-primary); }
   .type-filter label { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
+  .plan-toggle { display: inline-flex; align-items: center; gap: 5px; font-size: 0.88rem; color: var(--text-primary); cursor: pointer; }
+  body:not(.show-plan) .plan-col { display: none; }
   .export-view-btn {
     margin-left: auto; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--text-primary);
     background: var(--text-primary); color: var(--page-plane); font: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer;

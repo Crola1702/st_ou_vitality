@@ -39,6 +39,7 @@ from generate_vitality_report import (  # noqa: E402
     build_university_report,
     evaluate,
     find_events_file,
+    load_annual_plans,
     load_events,
     load_officers,
     load_ou_universe,
@@ -349,6 +350,7 @@ def main() -> None:
     load_officers(units_map, volunteer_file())
     events_path = find_events_file(DATA_DIR)
     load_events(units_map, events_path)
+    load_annual_plans(units_map)
 
     units = list(units_map.values())
     units.sort(key=lambda o: (o.ou_type, o.name))
