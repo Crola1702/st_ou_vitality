@@ -275,3 +275,138 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-11-27,SBC02281A,Student Branch Chapter,West Virginia Univ,PE31,3,1,No,No,Met,Not Met
 2026-11-27,SBC02281,Student Branch Chapter,West Virginia Univ,C16,14,2,Yes,No,Met,Not Met
 2026-11-27,SBC12081,Student Branch Chapter,Wright State Univ,C16,1,0,No,No,Not Met,Not Met
+2026-12-21,SBA00601,Affinity Group,Cleveland State University,WIE,5,1,No,Yes,Partial,Not Met
+2026-12-21,SBA09651,Affinity Group,DeVry University Online,WIE,0,0,No,No,Partial,Not Met
+2026-12-21,SBA13301S,Affinity Group,Drexel Univ Graduate,SIGHT,0,0,No,No,Not Met,Not Met
+2026-12-21,SBA10130,Affinity Group,Marshall University,WIE,3,0,No,No,Not Met,Not Met
+2026-12-21,SBA02701,Affinity Group,Ohio Northern Univ,WIE,8,2,Yes,No,Met,Not Met
+2026-12-21,SBA39341,Affinity Group,Rowan Univ,WIE,1,0,No,No,Partial,Not Met
+2026-12-21,SBA39341S,Affinity Group,Rowan Univ,ersity SIGHT,0,0,No,No,Not Met,Not Met
+2026-12-21,SBA15141,Affinity Group,Shepherd Univ,"ersity, WIE",0,0,No,No,Not Met,Not Met
+2026-12-21,SBA04241,Affinity Group,Temple University,WIE,4,0,No,No,Partial,Not Met
+2026-12-21,SBA00491,Affinity Group,University of Dayton,WIE,6,1,Yes,No,Partial,Not Met
+2026-12-21,SBA00501,Affinity Group,University of Delaware,WIE,2,0,No,No,Not Met,Not Met
+2026-12-21,SBA02281,Affinity Group,West Virginia Univ,WIE,7,2,Yes,No,Met,Not Met
+2026-12-21,STB18111,Student Branch,American Public University System,,5,0,No,No,Not Met,Not Met
+2026-12-21,STB30002,Student Branch,Anne Arundel Community College,,1,0,No,No,Not Met,Not Met
+2026-12-21,STB00221,Student Branch,Bucknell Univ,,10,0,No,No,Partial,Not Met
+2026-12-21,STB12891,Student Branch,California Univ Of Pennsylvania,,1,0,No,No,Not Met,Not Met
+2026-12-21,STB00301,Student Branch,Capitol Technology University,,26,2,Yes,No,Met,Not Met
+2026-12-21,STB00311,Student Branch,Carnegie Mellon University,,260,1,Yes,No,Partial,Not Met
+2026-12-21,STB00321,Student Branch,Case Western Reserve University,,91,1,Yes,No,Partial,Not Met
+2026-12-21,STB00331,Student Branch,Catholic Univ Of America,,7,0,No,No,Partial,Not Met
+2026-12-21,STB36361,Student Branch,Cedarville Univ,,3,0,No,No,Partial,Not Met
+2026-12-21,STB00601,Student Branch,Cleveland State University,,37,1,Yes,No,Partial,Not Met
+2026-12-21,STB52002,Student Branch,Columbus State Community College,,2,0,No,No,Not Met,Not Met
+2026-12-21,STB09651,Student Branch,DeVry University Online,,4,2,No,Yes,Met,Not Met
+2026-12-21,STB07601,Student Branch,Delaware State University,,7,1,No,No,Met,Not Met
+2026-12-21,STB62801,Student Branch,Devry University-Arlington,,1,0,No,No,Not Met,Not Met
+2026-12-21,STB05622,Student Branch,Devry University-Columbus,,0,0,No,No,Not Met,Not Met
+2026-12-21,STB13301,Student Branch,Drexel Univ Graduate,,4,0,No,No,Not Met,Not Met
+2026-12-21,STB00551,Student Branch,Drexel University,,48,1,Yes,No,Partial,Not Met
+2026-12-21,STB60991,Student Branch,Ecpi College Of Tech,,3,0,No,No,Not Met,Not Met
+2026-12-21,STB20143,Student Branch,Elizabethtown College,,10,1,No,No,Met,Not Met
+2026-12-21,STB10292,Student Branch,Fairmont State University,,0,0,No,No,Not Met,Not Met
+2026-12-21,STB02482,Student Branch,Franklin Univ,,3,0,No,No,Not Met,Not Met
+2026-12-21,STB00621,Student Branch,Gannon Univ,,4,0,No,No,Partial,Not Met
+2026-12-21,STB88601,Student Branch,Geneva College,,0,0,No,No,Partial,Not Met
+2026-12-21,STB93701,Student Branch,George Mason University,,156,3,Yes,Yes,Met,Met
+2026-12-21,STB00631,Student Branch,George Washington Univ,,65,3,Yes,Yes,Met,Met
+2026-12-21,STB05671,Student Branch,Grove City College,,2,0,No,No,Partial,Not Met
+2026-12-21,STB60102242,Student Branch,Harrisburg University of Science & Technology,,20,2,Yes,No,Met,Not Met
+2026-12-21,STB00701,Student Branch,Howard Univ,,18,1,Yes,No,Partial,Not Met
+2026-12-21,STB00801,Student Branch,Johns Hopkins University,,177,1,Yes,No,Partial,Not Met
+2026-12-21,STB28132,Student Branch,Kent State Univ-Tuscarawas,,2,0,No,No,Not Met,Not Met
+2026-12-21,STB00851,Student Branch,Lafayette College,,12,2,Yes,No,Met,Not Met
+2026-12-21,STB00891,Student Branch,Lehigh University,,86,3,Yes,Yes,Met,Met
+2026-12-21,STB02931,Student Branch,Loyola College,,0,0,No,No,Partial,Not Met
+2026-12-21,STB10130,Student Branch,Marshall University,,12,1,Yes,No,Not Met,Not Met
+2026-12-21,STB01021,Student Branch,Maryland Univ of-College Park,,123,3,Yes,Yes,Met,Met
+2026-12-21,STB2537874,Student Branch,Messiah University,,20,2,Yes,No,Met,Not Met
+2026-12-21,STB05691,Student Branch,Miami University-Ohio,,16,1,Yes,No,Partial,Not Met
+2026-12-21,STB97301,Student Branch,Montgomery College,,9,1,No,No,Met,Not Met
+2026-12-21,STB34881,Student Branch,Morgan State Univ,,65,1,Yes,No,Not Met,Not Met
+2026-12-21,STB10881,Student Branch,Northern Kentucky University,,6,0,No,No,Partial,Not Met
+2026-12-21,STB02701,Student Branch,Ohio Northern Univ,,25,3,Yes,Yes,Met,Met
+2026-12-21,STB01401,Student Branch,Ohio State University,,123,3,Yes,Yes,Met,Met
+2026-12-21,STB07591,Student Branch,Ohio State University-Graduate,,33,1,Yes,No,Partial,Not Met
+2026-12-21,STB01411,Student Branch,Ohio University,,26,1,Yes,No,Not Met,Not Met
+2026-12-21,STB11801,Student Branch,Penn State Univ-Harrisburg,,26,2,Yes,No,Met,Not Met
+2026-12-21,STB60321,Student Branch,Pennsylvania College Of Tech,,10,0,No,No,Partial,Not Met
+2026-12-21,STB28011,Student Branch,Pennsylvania State Univ-Abington,,2,0,No,No,Not Met,Not Met
+2026-12-21,STB14092,Student Branch,Pennsylvania State Univ-Behrend College,,2,0,No,No,Not Met,Not Met
+2026-12-21,STB01501,Student Branch,Pennsylvania State University-Univ Park,,236,3,Yes,Yes,Met,Met
+2026-12-21,STB06651,Student Branch,University of Pittsburgh -Johnstown,,7,0,No,No,Partial,Not Met
+2026-12-21,STB96081,Student Branch,Point Park University,,1,0,No,No,Not Met,Not Met
+2026-12-21,STB63871,Student Branch,Richard Stockton College Of New Jersey,,0,0,No,No,Partial,Not Met
+2026-12-21,STB39341,Student Branch,Rowan Univ,,23,1,Yes,No,Not Met,Not Met
+2026-12-21,STB35672,Student Branch,Shawnee State Univ,,8,0,No,No,Not Met,Not Met
+2026-12-21,STB15141,Student Branch,Shepherd Univ,,0,0,No,No,Not Met,Not Met
+2026-12-21,STB11399,Student Branch,Shippensburg University,,8,0,No,No,Partial,Not Met
+2026-12-21,STB04542,Student Branch,Sinclair College,,2,0,No,No,Not Met,Not Met
+2026-12-21,STB35092,Student Branch,Stark State College,,11,1,No,Yes,Partial,Not Met
+2026-12-21,STB10581,Student Branch,Steubenville Franciscan Univ Of,,13,1,Yes,No,Not Met,Not Met
+2026-12-21,STB01891,Student Branch,Swarthmore College,,3,0,No,No,Not Met,Not Met
+2026-12-21,STB04241,Student Branch,Temple University,,126,3,Yes,Yes,Met,Met
+2026-12-21,STB03331,Student Branch,The Air Force Inst Of Tech,,11,0,No,No,Partial,Not Met
+2026-12-21,STB02071,Student Branch,U S Naval Academy,,0,0,No,No,Partial,Not Met
+2026-12-21,STB60731,Student Branch,Univ of Maryland Eastern Shore,,3,0,No,No,Partial,Not Met
+2026-12-21,STB00031,Student Branch,University of Akron,,32,1,Yes,No,Partial,Not Met
+2026-12-21,STB00371,Student Branch,University of Cincinnati,,54,1,Yes,No,Partial,Not Met
+2026-12-21,STB00491,Student Branch,University of Dayton,,54,1,Yes,No,Partial,Not Met
+2026-12-21,STB00501,Student Branch,University of Delaware,,121,1,Yes,No,Partial,Not Met
+2026-12-21,STB22744946,Student Branch,University of Maryland Global Campus (was UMUC),,62,3,Yes,Yes,Met,Met
+2026-12-21,STB34091,Student Branch,University of Maryland-Baltimore County,,88,2,Yes,No,Met,Not Met
+2026-12-21,STB60210258,Student Branch,University of Mount Union,,8,1,No,No,Met,Not Met
+2026-12-21,STB01511,Student Branch,University of Pennsylvania,,178,2,Yes,No,Met,Not Met
+2026-12-21,STB01521,Student Branch,University of Pittsburgh,,123,2,Yes,No,Met,Not Met
+2026-12-21,STB94801,Student Branch,University of Scranton,,34,3,Yes,Yes,Met,Met
+2026-12-21,STB86152,Student Branch,University of the District of Columbia,,7,0,No,No,Partial,Not Met
+2026-12-21,STB02171,Student Branch,Villanova University,,36,2,Yes,No,Met,Not Met
+2026-12-21,STB03231,Student Branch,West Virginia Inst Of Tech,,2,0,No,No,Partial,Not Met
+2026-12-21,STB02281,Student Branch,West Virginia Univ,,60,3,Yes,Yes,Met,Met
+2026-12-21,STB01491,Student Branch,Widener Univ,,1,0,No,No,Not Met,Not Met
+2026-12-21,STB79501,Student Branch,Wilkes University,,13,3,Yes,Yes,Met,Met
+2026-12-21,STB12081,Student Branch,Wright State Univ,,18,1,Yes,No,Partial,Not Met
+2026-12-21,STB11526,Student Branch,York College of PA,,7,2,No,Yes,Met,Not Met
+2026-12-21,STB02361,Student Branch,Youngstown State Univ,,13,2,Yes,No,Met,Not Met
+2026-12-21,STB32012,Student Branch,Zane State College,,0,1,No,No,Met,Not Met
+2026-12-21,SBC00321,Student Branch Chapter,Case Western Reserve University,C16,6,1,Yes,No,Not Met,Not Met
+2026-12-21,SBC00551,Student Branch Chapter,Drexel University,C16,4,0,No,No,Partial,Not Met
+2026-12-21,SBC0055A,Student Branch Chapter,Drexel University,EMB18,2,0,No,No,Not Met,Not Met
+2026-12-21,SBC93701,Student Branch Chapter,George Mason University,C16,16,1,Yes,No,Not Met,Not Met
+2026-12-21,SBC9370A,Student Branch Chapter,George Mason University,CT08,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC00631B,Student Branch Chapter,George Washington Univ,PE31/IA34,6,2,Yes,No,Met,Not Met
+2026-12-21,SBC00631,Student Branch Chapter,George Washington Univ,C16,11,1,Yes,No,Not Met,Not Met
+2026-12-21,SBC0063A,Student Branch Chapter,George Washington Univ,COM19,3,0,No,No,Not Met,Not Met
+2026-12-21,SBC00891A,Student Branch Chapter,Lehigh University,PE31,4,0,No,No,Partial,Not Met
+2026-12-21,SBC008911,Student Branch Chapter,Lehigh University,PHO36,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC10130,Student Branch Chapter,Marshall University,C16,2,0,No,No,Partial,Not Met
+2026-12-21,SBC01021C,Student Branch Chapter,Maryland Univ of-College Park,EP21,2,0,No,No,Not Met,Not Met
+2026-12-21,SBC0102A,Student Branch Chapter,Maryland Univ of-College Park,C16,9,2,Yes,No,Met,Not Met
+2026-12-21,SBC01021B,Student Branch Chapter,Maryland Univ of-College Park,IA34,0,0,No,No,Partial,Not Met
+2026-12-21,SBC01021,Student Branch Chapter,Maryland Univ of-College Park,PE31,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC01021D,Student Branch Chapter,Maryland Univ of-College Park,RL07,7,2,Yes,No,Met,Not Met
+2026-12-21,SBC34881,Student Branch Chapter,Morgan State Univ,SSC37,24,3,Yes,Yes,Met,Met
+2026-12-21,SBC01401,Student Branch Chapter,Ohio State University,C16,2,0,No,No,Not Met,Not Met
+2026-12-21,SBC01401A,Student Branch Chapter,Ohio State University,GRS29,6,2,Yes,No,Met,Not Met
+2026-12-21,SBC01401B,Student Branch Chapter,Ohio State University,PEL35,7,2,Yes,No,Met,Not Met
+2026-12-21,SBC07591,Student Branch Chapter,Ohio State University-Graduate,IA34,1,0,No,No,Partial,Not Met
+2026-12-21,SBC01411,Student Branch Chapter,Ohio University,C16,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC01501,Student Branch Chapter,Pennsylvania State University-Univ Park,C16,13,1,Yes,No,Not Met,Not Met
+2026-12-21,SBC01501A,Student Branch Chapter,Pennsylvania State University-Univ Park,EP21,7,2,Yes,No,Met,Not Met
+2026-12-21,SBC39341A,Student Branch Chapter,Rowan Univ,RA24,1,0,No,No,Partial,Not Met
+2026-12-21,SBC04241A,Student Branch Chapter,Temple University,EMB18,6,2,Yes,No,Met,Not Met
+2026-12-21,SBC04241B,Student Branch Chapter,Temple University,PE31,13,2,Yes,No,Met,Not Met
+2026-12-21,SBC00031,Student Branch Chapter,University of Akron,C16,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC00031A,Student Branch Chapter,University of Akron,IA34,0,0,No,No,Partial,Not Met
+2026-12-21,SBC00491,Student Branch Chapter,University of Dayton,C16,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC60210258,Student Branch Chapter,University of Mount Union,MTT17,6,2,Yes,No,Met,Not Met
+2026-12-21,SBC01511,Student Branch Chapter,University of Pennsylvania,C16,10,1,Yes,No,Not Met,Not Met
+2026-12-21,SBC01521,Student Branch Chapter,University of Pittsburgh,C16,10,1,Yes,No,Not Met,Not Met
+2026-12-21,SBC01521B,Student Branch Chapter,University of Pittsburgh,"PE31,PEL35",5,0,No,No,Partial,Not Met
+2026-12-21,SBC01521A,Student Branch Chapter,University of Pittsburgh,RA24,4,1,No,No,Met,Not Met
+2026-12-21,SBC94801,Student Branch Chapter,University of Scranton,ED15,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC02281A,Student Branch Chapter,West Virginia Univ,PE31,2,1,No,No,Met,Not Met
+2026-12-21,SBC02281,Student Branch Chapter,West Virginia Univ,C16,13,2,Yes,No,Met,Not Met
+2026-12-21,SBC12081,Student Branch Chapter,Wright State Univ,C16,1,0,No,No,Not Met,Not Met

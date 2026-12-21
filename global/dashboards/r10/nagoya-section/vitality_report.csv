@@ -1,4 +1,4 @@
-Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality
-Nagoya Univ,STB05991,Student Branch,Nagoya Univ,,80,12,Yes,3,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
-Shizuoka Univ,STB06151,Student Branch,Shizuoka Univ,,15,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
-University of Fukui,STB10004,Student Branch,University of Fukui,,19,12,Yes,3,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality,Annual Plan Year,Annual Plan
+Nagoya Univ,STB05991,Student Branch,Nagoya Univ,,84,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met,2027,Not submitted
+Shizuoka Univ,STB06151,Student Branch,Shizuoka Univ,,15,12,Yes,3,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met,2027,Not submitted
+University of Fukui,STB10004,Student Branch,University of Fukui,,20,12,Yes,5,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met,2027,Not submitted
