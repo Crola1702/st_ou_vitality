@@ -33,8 +33,10 @@ python vtools_export.py login
 To skip typing the credentials, export `IEEE_EMAIL` and `IEEE_PASSWORD`
 (e.g. from a git-ignored `.envrc` with `export IEEE_EMAIL=...`); `login` then
 fills in the SSO form itself and saves the session without waiting for Enter.
-`./run_all.sh` loads the repo-root `.envrc` itself (no `export` or direnv
-needed there) and logs in automatically when both variables are set.
+`./run_all.sh` reads the repo-root `.envrc` itself and logs in automatically
+when both variables are set. It refuses an `.envrc` other users can read
+(`chmod 600 .envrc`), and it does not export the file's variables: only the
+login step gets the SSO password and only the officer fetch gets the token.
 
 This saves `storage_state.json` and `vtools_storage_state.json` next to
 these scripts — **both are session cookies and must stay git-ignored** (see
@@ -55,10 +57,12 @@ python automations/tableau_export.py export --headed \
   --sheetdoc-id "{9F37FD96-C0CB-44E2-B6C0-4AD55CC98A4A}" --out "Student Branch and Member Count.csv" \
   --sheetdoc-id "{CED8B60A-2103-44CD-9018-C8E76B42E9BA}" --out "Student Branch Chapters and Affinity Group Member Count.csv"
 
-# 3: Volunteer List by OU. Fetch every Region, then keep the Colombia OUs: the
+# 3: Volunteer List by OU, through the Tableau REST API with a personal access
+# token (see Credentials). Fetch every Region, then keep the Colombia OUs: the
 # `volunteer_positions` preset filters on the officer's own Section and misses
 # officers registered elsewhere (e.g. a Chapter Advisor living in R6).
-python automations/tableau_export.py export-preset volunteer_positions_all --out "global/data/Volunteer List by OU.csv" --headed
+OU_ANALYTICS_PAT_NAME=... OU_ANALYTICS_PAT=... \
+  python automations/volunteers_api_export.py --out "global/data/Volunteer List by OU.csv"
 python automations/scope_volunteers.py "global/data/Volunteer List by OU.csv" "Volunteer List by OU.csv"
 
 # 4: Members and Affiliates -> Detail (needed for the Society Memberships trend
@@ -111,7 +115,8 @@ re-capture a HAR of applying the filters manually and update the indices.
 `volunteer_positions_r9` is the same volunteer export
 for all of Region 9; `volunteer_positions_r9_section_officers` exports the
 Section and Council Chair/SSAC/SSR. `volunteer_positions_all` is the same
-volunteer export for every Region (for `global/`); the worldwide member counts
+volunteer export for every Region (the SSO fallback for
+`volunteers_api_export.py`); the worldwide member counts
 need no preset, a plain `export` of GeoOUAnalysis is unfiltered.
 `run_all.sh` exports that unfiltered view every run and cuts it by name with
 `scope_branch_summary.py` (Colombia Section for the root, Region 9 for
@@ -179,7 +184,13 @@ files, so links stay stable. They are private to your account; pass
 
 ## Credentials
 
-`.env` (`TABLEAU_PAT_NAME`/`TABLEAU_PAT`, a Tableau Personal Access Token)
-came along from the original tooling but isn't read by either script — both
-authenticate purely via the saved browser session instead. It's git-ignored
-either way; ignore it unless you're building a REST-API-based path later.
+The officer list comes from the Tableau REST API (`volunteers_api_export.py`,
+view "Queries for Tableau API users" > Volunteer Positions). It signs in with
+an OU Analytics personal access token: create one under your account menu >
+My Account Settings > Personal Access Tokens, and put its name and secret in
+the repo-root `.envrc` as `OU_ANALYTICS_PAT_NAME` and `OU_ANALYTICS_PAT`.
+The API's CSV pads some header names with spaces; the script strips them and
+stops if a column the loaders need is missing. Every other Tableau export
+still uses the saved SSO session: the Student Branch Summary's per-unit
+crosstabs are not available through the API (only its map sheet is).
+`.envrc` holds both the SSO password and the token, so keep it `chmod 600`.

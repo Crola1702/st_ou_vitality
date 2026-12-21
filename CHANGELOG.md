@@ -4,6 +4,25 @@ Notable changes to this project. Format loosely follows
 [Keep a Changelog](https://keepachangelog.com/), dated by day rather than by
 version since this project doesn't cut releases.
 
+## 2026-12-17
+
+### Changed
+
+- `./run_all.sh` now fetches the all-Regions officer list through the
+  Tableau REST API with an OU Analytics personal access token
+  (`OU_ANALYTICS_PAT_NAME`/`OU_ANALYTICS_PAT` in `.envrc`) instead of
+  replaying the browser session. The new `automations/volunteers_api_export.py`
+  strips the API's space-padded header names (an unstripped
+  `"Volunteer Position Status "` would have counted past officers as
+  current, and names/emails would have read empty) and refuses to write a
+  file missing a required column. The other Tableau exports still use SSO.
+
+### Security
+
+- `./run_all.sh` refuses an `.envrc` other users can read and no longer
+  exports its variables to every step: the SSO password goes only to the
+  login and the token only to the officer fetch.
+
 ## 2026-12-03
 
 ### Fixed

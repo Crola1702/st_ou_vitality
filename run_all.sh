@@ -7,8 +7,10 @@
 # that).
 #
 # Assumes you've already run the one-time setup in automations/README.md.
-# Login: if .envrc (git-ignored) sets IEEE_EMAIL and IEEE_PASSWORD, it is
-# loaded and the Tableau login runs automatically at the start of every run.
+# Login: if .envrc (git-ignored, chmod 600) sets IEEE_EMAIL and IEEE_PASSWORD,
+# the Tableau login runs automatically at the start of every run. The officer
+# list comes from the Tableau REST API with the personal access token in
+# OU_ANALYTICS_PAT_NAME / OU_ANALYTICS_PAT, also from .envrc.
 # Otherwise the saved session is reused; if a fetch step fails with an auth
 # error, run `./run_all.sh --login` (or the command below), then re-run this:
 #   automations/.venv/bin/python automations/tableau_export.py login
@@ -27,10 +29,24 @@ cd "$(dirname "${BASH_SOURCE[0]}")"
 VENV_PY="automations/.venv/bin/python"
 
 if [ -f .envrc ]; then
-  set -a
+  # It holds the SSO password and the API token: refuse it if others can read
+  # it, and keep both out of the environment, so only the two steps that need
+  # them (the login and the officer fetch) get them, passed explicitly below.
+  if [ -n "$(find .envrc -perm /077)" ]; then
+    echo ".envrc is readable by other users; run: chmod 600 .envrc" >&2
+    exit 1
+  fi
   . ./.envrc
-  set +a
+  export -n IEEE_EMAIL IEEE_PASSWORD OU_ANALYTICS_PAT_NAME OU_ANALYTICS_PAT
 fi
+tableau_login() {
+  IEEE_EMAIL="${IEEE_EMAIL:-}" IEEE_PASSWORD="${IEEE_PASSWORD:-}" "$VENV_PY" automations/tableau_export.py login
+}
+# Officers of every student OU in every Region, from the Tableau REST API.
+fetch_volunteers() {
+  OU_ANALYTICS_PAT_NAME="${OU_ANALYTICS_PAT_NAME:-}" OU_ANALYTICS_PAT="${OU_ANALYTICS_PAT:-}" \
+    "$VENV_PY" automations/volunteers_api_export.py --out "$1"
+}
 HAS_CREDENTIALS=0
 [ -n "${IEEE_EMAIL:-}" ] && [ -n "${IEEE_PASSWORD:-}" ] && HAS_CREDENTIALS=1
 
@@ -65,7 +81,7 @@ fi
 
 case "${1:-}" in
   -h|--help)
-    sed -n '2,22p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'
+    sed -n '2,25p' "${BASH_SOURCE[0]}" | sed 's/^# \{0,1\}//'
     echo "  --login    Run the interactive login steps, then exit."
     echo "  --pdfs     Also save one PDF per Student Branch (automations/export_report_pdfs.py,"
     echo "             into report_pdfs/<date>/, for Colombia and, when it ran, all of Region 9;"
@@ -87,7 +103,7 @@ case "${1:-}" in
       echo "automations/.venv not found — see automations/README.md's Setup section first." >&2
       exit 1
     fi
-    "$VENV_PY" automations/tableau_export.py login
+    tableau_login
     exit 0
     ;;
 esac
@@ -98,7 +114,7 @@ if [ ! -x "$VENV_PY" ]; then
 fi
 if [ "$HAS_CREDENTIALS" = 1 ]; then
   echo "== Logging in to Tableau with the .envrc credentials =="
-  "$VENV_PY" automations/tableau_export.py login
+  tableau_login
 elif [ ! -f "automations/storage_state.json" ]; then
   echo "No saved login session and no IEEE_EMAIL/IEEE_PASSWORD in .envrc." >&2
   echo "Fill in .envrc, or run the login step in automations/README.md first:" >&2
@@ -114,8 +130,8 @@ if [ "$RUN_GLOBAL" = 1 ]; then
     --workbook GeoOUAnalysis --view StudentBranchSummary --sheet "Student Branch Summary" \
     --sheetdoc-id "{9F37FD96-C0CB-44E2-B6C0-4AD55CC98A4A}" --out "$GLOBAL_DATA/Student Branch and Member Count.csv" \
     --sheetdoc-id "{CED8B60A-2103-44CD-9018-C8E76B42E9BA}" --out "$GLOBAL_DATA/Student Branch Chapters and Affinity Group Member Count.csv"
-  echo "== Worldwide 2/4: Volunteer List by OU (all Regions) =="
-  "$VENV_PY" automations/tableau_export.py export-preset volunteer_positions_all --out "$GLOBAL_DATA/Volunteer List by OU.csv" --headed
+  echo "== Worldwide 2/4: Volunteer List by OU (all Regions, REST API) =="
+  fetch_volunteers "$GLOBAL_DATA/Volunteer List by OU.csv"
   echo "== Worldwide 3/4: vTools Events (Events List API, every event since Jan 1, ~5 min) =="
   python3 automations/vtools_feed_export.py --all --out "$GLOBAL_DATA/IEEE_vTools_Events_All.csv"
   echo "== Worldwide 4/4: dashboards =="
@@ -138,7 +154,7 @@ echo "== 2/5: Volunteer List by OU (all Regions) =="
 # The Colombia and R9 presets filter on the officer's own Section/Region, so
 # they miss officers of our OUs registered elsewhere (IEEE still counts them).
 # Fetch every Region once: r9/ reads it directly, the root gets a Colombia cut.
-"$VENV_PY" automations/tableau_export.py export-preset volunteer_positions_all --out "global/data/Volunteer List by OU.csv" --headed
+fetch_volunteers "global/data/Volunteer List by OU.csv"
 python3 automations/scope_volunteers.py "global/data/Volunteer List by OU.csv" "Volunteer List by OU.csv"
 
 echo "== 3/5: Member Detail View =="

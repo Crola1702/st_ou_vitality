@@ -275,8 +275,8 @@ Regions, 340 Sections). It reads `global/data/` (git-ignored), which
 - `Student Branch and Member Count.csv` and `Student Branch Chapters and
   Affinity Group Member Count.csv`: the GeoOUAnalysis crosstabs with no
   filter applied
-- `Volunteer List by OU.csv` (Tableau preset `volunteer_positions_all`; a
-  manual download named `Volunteer List by OU with Region & Section.csv` is
+- `Volunteer List by OU.csv` (Tableau REST API with a personal access
+  token, `automations/volunteers_api_export.py`; a manual download named `Volunteer List by OU with Region & Section.csv` is
   also accepted). The worldwide export lists empty seats as `Vacant` rows;
   the loader skips them
 - Any `*Events*.csv`: every vTools event since January 1st, from the Events
