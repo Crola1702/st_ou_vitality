@@ -30,6 +30,14 @@ version since this project doesn't cut releases.
   its export column and the `Annual Plan Year` and `Annual Plan` columns of
   `vitality_report.csv` are gone.
 - The events file is now `IEEE_vTools_Events.csv`, without the year.
+- `chapter_outreach/` is now `ou_outreach/` and covers every student OU that
+  misses a requirement (Student Branches and Affinity Groups besides
+  Chapters), each checked against its own thresholds. The list is
+  `ou_outreach.csv`, with `OU Name`, `OU Type`, `OU SPO ID`, `Events` and
+  `Officer Contacts` columns replacing the `Chapter ...` ones.
+- The outreach email names the OU and its type, keeps the closure notice for
+  Chapters only, and refuses to send while the response deadline is not set,
+  a column is missing or an OU type is unknown.
 
 ## 2026-12-21
 

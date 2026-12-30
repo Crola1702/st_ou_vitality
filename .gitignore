@@ -14,7 +14,9 @@ r9/R9 Data/
 global/data/
 
 # Generated outreach lists contain officer names/emails — also PII, never commit.
-chapter_outreach/chapter_outreach.csv
+ou_outreach/ou_outreach.csv
+# Old name of the file above; clones may still hold a copy.
+chapter_outreach/
 officer_terms/officer_terms.csv
 # Per-OU member roster (names, emails, phones) — never commit.
 ou_members/ou_members.csv

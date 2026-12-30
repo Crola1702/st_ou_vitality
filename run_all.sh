@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # One-shot pipeline: fetch every source CSV via automations/, then regenerate
 # the vitality report/dashboard and every downstream tool that reads it,
-# including chapter_outreach/ and officer_terms/ (both write officer
+# including ou_outreach/ and officer_terms/ (both write officer
 # names/emails to a local CSV — .gitignore keeps those out of the repo,
 # same as every other PII output here; nothing about this script changes
 # that).
@@ -181,7 +181,7 @@ python3 automations/vtools_feed_export.py --ou-universe --out "IEEE_vTools_Event
 
 echo "== 5/5: Regenerating report, dashboard, and downstream tools =="
 python3 generate_vitality_report.py
-python3 chapter_outreach/generate_chapter_outreach.py
+python3 ou_outreach/generate_ou_outreach.py
 python3 officer_terms/generate_officer_terms.py
 python3 member_society_lookup/generate_member_society_lookup.py
 python3 ou_members/generate_ou_members.py

@@ -161,8 +161,8 @@ clicking through the portals by hand each time, see `automations/README.md`
 done the one-time setup/login there, `./run_all.sh` from the project root
 runs the whole pipeline in one shot: fetch every source file, then
 regenerate the report, dashboard, and every downstream tool
-(`chapter_outreach/`, `officer_terms/`, `member_society_lookup/`) — the
-one command to run periodically. `chapter_outreach/` and `officer_terms/`
+(`ou_outreach/`, `officer_terms/`, `member_society_lookup/`) — the
+one command to run periodically. `ou_outreach/` and `officer_terms/`
 write officer names/emails to a local CSV each time — same as running them
 by hand, those files stay git-ignored (see their sections below).
 
@@ -347,36 +347,37 @@ first (or `./run_all.sh`), then pick one. PDF commands use
 | R9 SAC sheet CSV (emails, % vitality, report links) | `python3 r9/generate_section_sheet.py` (after the upload, to fill Report Link) |
 | Everything, fetched fresh | `./run_all.sh` (add `--pdfs` for the PDFs) |
 
-## Chapter revitalization outreach
+## OU revitalization outreach
 
-Everything for this lives in `chapter_outreach/`. `generate_chapter_outreach.py`
+Everything for this lives in `ou_outreach/`. `generate_ou_outreach.py`
 (run after `generate_vitality_report.py`, since it reuses the same source
-CSVs) builds a contact list for every Student Branch Chapter that doesn't
-meet all 3 vitality requirements:
+CSVs) builds a contact list for every Student Branch, Chapter and Affinity
+Group that doesn't meet all 3 vitality requirements:
 
 ```sh
-python3 chapter_outreach/generate_chapter_outreach.py
+python3 ou_outreach/generate_ou_outreach.py
 ```
 
-This writes `chapter_outreach/chapter_outreach.csv` — one row per
-non-compliant chapter, with that chapter's officer emails, its parent
-Student Branch's Chair/Counselor emails, which specific requirements it's
+This writes `ou_outreach/ou_outreach.csv` — one row per
+non-compliant OU, with its officer emails, its parent Student Branch's
+Chair/Counselor emails (Chapters and Affinity Groups), which specific requirements it's
 missing, and a ready-to-use deduped recipient list. **This file contains
 personal data and is git-ignored — never commit it.**
 
 To actually send the revitalization email:
 
-1. Import `chapter_outreach/chapter_outreach.csv` into a Google Sheet, on a
+1. Import `ou_outreach/ou_outreach.csv` into a Google Sheet, on a
    tab named `Outreach`.
-2. Open `chapter_outreach/chapter_outreach_email.gs` in this repo, copy it
+2. Open `ou_outreach/ou_outreach_email.gs` in this repo, copy it
    into Extensions → Apps Script on that Sheet.
 3. Set `RESPONSE_DEADLINE_TEXT` (and optionally `GUIDE_DRIVE_FILE_ID` for
    an attachment) at the top of the script.
 4. Run `sendOutreachEmails()` with `DRY_RUN = true` first and check the
-   logs, then set `DRY_RUN = false` and run again to send for real.
+   logs, then set `DRY_RUN = false` and run again to send for real. The
+   closure notice in the email goes only to Chapters.
 
 The script is idempotent (it stamps a "Sent At" column so re-runs don't
-double-send) and skips chapters with zero contactable officers — those
+double-send) and skips OUs with zero contactable officers — those
 need manual follow-up. See the comment block at the top of the `.gs` file
 for full setup details and Gmail sending-quota notes.
 

@@ -32,7 +32,7 @@ SERVER = "https://tblanalytics.ieee.org"
 SITE = "IEEE"
 VIEW_ID = "53aef8cf-e84c-445d-9368-4ff94acbc777"
 OU_TYPES = "Student Branch,Section Student Branch,Student Branch Chapter,Affinity"
-# Read by load_officers(), scope_volunteers.py, chapter_outreach/,
+# Read by load_officers(), scope_volunteers.py, ou_outreach/,
 # officer_terms/, officer_lookup/ and r9/generate_section_sheet.py.
 REQUIRED_COLUMNS = (
     "OU Type", "OU Name", "OU SPO ID", "OU Position", "OU Position Status",
