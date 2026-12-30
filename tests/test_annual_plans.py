@@ -1,21 +1,23 @@
-"""Annual Plan column: reducing the SBR download, the loader, and the dashboard.
+"""Annual Plans, the Rebates tab they feed, and the year close.
 Synthetic data only, no network.
 
 Run from the repo root: python3 -m unittest discover tests
 """
 import csv
 import io
-import json
 import sys
 import tempfile
 import unittest
+from datetime import date
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "automations"))
 
 import annual_plans_export as ape  # noqa: E402
+import close_year  # noqa: E402
 import generate_vitality_report as gvr  # noqa: E402
 
 CHAIR = "Electronically signed by Branch Chair, Ana Counselor on 25 Nov 2026 10:00 AM"
@@ -51,7 +53,7 @@ class ReducePlansTest(unittest.TestCase):
                 ape.reduce_plans(text, 2027)
 
 
-class DashboardColumnTest(unittest.TestCase):
+class RebatesTest(unittest.TestCase):
     def setUp(self):
         d = tempfile.TemporaryDirectory()
         self.addCleanup(d.cleanup)
@@ -61,37 +63,117 @@ class DashboardColumnTest(unittest.TestCase):
             "STB2": gvr.OU("Two", "STB2", "Student Branch", "U2", 20),
             "SBC1": gvr.OU("Ch", "SBC1", "Student Branch Chapter", "U1", 5),
         }
+        for ou in self.units.values():
+            ou.officers = {"Chair", "Counselor"}
+            ou.events_by_year = {2026: [4, 1], 2027: [9, 0]}
+        self.load_plans(2027)
+        year = mock.patch.object(gvr, "VITALITY_YEAR", 2027)  # the rebate its pages show
+        year.start()
+        self.addCleanup(year.stop)
 
-    def page(self) -> str:
-        t = self.tmp
-        gvr.build_dashboard(list(self.units.values()), t / "d.html", t / "e", t / "h", t / "s", t / "g", t / "p")
-        return (t / "d.html").read_text(encoding="utf-8")
-
-    def test_column_from_the_file(self):
-        before = {k: gvr.evaluate(ou) for k, ou in self.units.items()}
-        ape.write(ape.reduce_plans(download(("STB1", "2027", CHAIR)), 2027), self.tmp / "plans.csv")
+    def load_plans(self, year):
+        ape.write(ape.reduce_plans(download(("STB1", str(year), CHAIR)), year), self.tmp / "plans.csv")
         gvr.load_annual_plans(self.units, self.tmp / "plans.csv")
-        self.assertEqual([ou.annual_plan for ou in self.units.values()],
-                         ["Submitted, signed by Chair", "Not submitted", ""])
-        self.assertEqual(before, {k: gvr.evaluate(ou) for k, ou in self.units.items()})  # informational only
-        page = self.page()
-        self.assertIn('id="plan-toggle"', page)
-        self.assertEqual(page.count('<th class="plan-col">Annual Plan 2027</th>'), 1)  # branches only
-        self.assertEqual(page.count('<td class="plan-col">'), 2)
-        data = json.loads(page.split('<script id="export-data" type="application/json">', 1)[1].split("</script>", 1)[0])
-        self.assertEqual({r["id"]: r.get("pl") for r in data["ous"]},
-                         {"STB1": "Submitted, signed by Chair", "STB2": "Not submitted", "SBC1": None})
-        gvr.write_csv(list(self.units.values()), self.tmp / "r.csv")
-        with open(self.tmp / "r.csv", encoding="utf-8") as f:
-            self.assertEqual([(r["Annual Plan Year"], r["Annual Plan"]) for r in csv.DictReader(f)][1:],
-                             [("2027", "Not submitted"), ("", "")])
 
-    def test_no_file_no_column(self):
-        gvr.load_annual_plans(self.units, self.tmp / "missing.csv")
-        self.assertEqual({ou.annual_plan for ou in self.units.values()}, {""})
-        page = self.page()
-        self.assertNotIn('id="plan-toggle"', page)
-        self.assertNotIn('class="plan-col"', page)
+    def update(self, *day):
+        return gvr.update_rebates(list(self.units.values()), self.tmp, date(*day))
+
+    def test_open_rebate_year(self):
+        for day, year in (((2026, 10, 31), None), ((2026, 11, 1), 2027), ((2027, 3, 15), 2027), ((2027, 3, 16), None),
+                          ((2027, 11, 1), 2028)):
+            self.assertEqual(gvr.open_rebate_year(date(*day)), year)
+
+    def test_events_download_reaches_the_year_the_open_rebate_needs(self):
+        with mock.patch.object(gvr, "VITALITY_YEAR", 2027):
+            self.assertEqual([gvr.events_start_year(date(2027, m, 1)) for m in (1, 6, 11)], [2026, 2027, 2027])
+
+    def test_each_requirement_is_needed(self):
+        ok = (12, 4, True, True, "Submitted, not signed")
+        self.assertTrue(gvr.evaluate_rebate(*ok)["eligible"])
+        for i, bad in enumerate((11, 3, False, False, "Not submitted")):
+            result = gvr.evaluate_rebate(*ok[:i], bad, *ok[i + 1:])
+            self.assertEqual((result["requirements_met"], result["eligible"]), (3, False))
+
+    def test_december_members_january_events_then_frozen(self):
+        rows = self.update(2026, 12, 31)[2027]
+        self.assertEqual(set(rows), {"STB1", "STB2"})  # branches only
+        self.assertEqual((rows["STB1"]["Events"], rows["STB1"]["Eligible"], rows["STB2"]["Eligible"]), ("4", "Yes", "No"))
+        one = self.units["STB1"]
+        one.member_count, one.events_by_year = 2, {2026: [5, 0]}  # a late report arrives
+        row = self.update(2027, 1, 20)[2027]["STB1"]
+        self.assertEqual((row["Members"], row["Events"], row["Eligible"]), ("30", "5", "Yes"))
+        one.officers = set()
+        self.assertEqual(self.update(2027, 3, 16)[2027]["STB1"], row)
+
+    def test_failed_plans_fetch_keeps_the_saved_rows(self):
+        before = self.update(2026, 12, 30)
+        for ou in self.units.values():
+            ou.annual_plan = ou.annual_plan_year = ""
+        self.assertEqual(self.update(2026, 12, 31), before)
+
+    def test_next_rebate_is_saved_but_shown_only_in_its_own_year(self):
+        with mock.patch.object(gvr, "VITALITY_YEAR", 2026):
+            self.assertEqual(self.update(2026, 12, 31), {})
+        self.assertTrue((self.tmp / "rebates_2027.csv").exists())
+        self.assertEqual(set(self.update(2027, 1, 2)), {2027})
+
+    def test_quick_wins_list_branches_missing_one(self):
+        rebates = self.update(2026, 12, 31)  # STB1 eligible, STB2 only lacks the plan
+        t = self.tmp
+        gvr.build_dashboard(list(self.units.values()), t / "d.html", t / "e", t / "h", t / "s", t / "g", t / "p", rebates=rebates)
+        panel = (t / "d.html").read_text(encoding="utf-8").split('id="tab-rebate-wins-2027"')[1].split('id="tab-by-group"')[0]
+        self.assertIn('data-spoid="stb2"', panel)
+        self.assertNotIn('data-spoid="stb1"', panel)
+        self.assertIn("Submit the 2027 Annual Plan", panel)
+
+    def test_tab(self):
+        t = self.tmp
+        for rebates in (self.update(2026, 12, 31), {}):
+            gvr.build_dashboard(list(self.units.values()), t / "d.html", t / "e", t / "h", t / "s", t / "g", t / "p", rebates=rebates)
+            page = (t / "d.html").read_text(encoding="utf-8")
+            self.assertEqual("showTab('rebates-2027')" in page, bool(rebates))
+            self.assertEqual("Submitted, signed by Chair" in page, bool(rebates))
+            self.assertEqual('id="rebate-popup"' in page, bool(rebates))
+            self.assertNotIn("rebates-2028", page)
+
+    def test_tab_uses_the_stored_members_and_officers(self):
+        rebates = self.update(2026, 12, 31)
+        self.units["STB1"].member_count = 2
+        rebates[2027]["STB2"].update(Counselor="No")
+        t = self.tmp
+        gvr.build_dashboard(list(self.units.values()), t / "d.html", t / "e", t / "h", t / "s", t / "g", t / "p", rebates=rebates)
+        panel = (t / "d.html").read_text(encoding="utf-8").split('id="tab-rebates-2027"')[1].split('id="tab-rebate-wins-2027"')[0]
+        self.assertIn('data-members="30"', panel)
+        self.assertIn("Partial ▸", panel)
+        self.assertEqual(panel.count('class="chip"'), 12)  # six roles for each of the two branches
+
+
+class CloseYearTest(unittest.TestCase):
+    def test_archives_once_and_never_overwrites(self):
+        with tempfile.TemporaryDirectory() as d:
+            base = Path(d)
+            for source in close_year.PAGES:
+                path = base / source if "." in source else base / source / "index.html"
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(source)
+            for folder in close_year.RAW_DIRS:
+                (base / folder).mkdir(parents=True, exist_ok=True)
+                (base / folder / "raw.csv").write_text("x")
+            close_year.close_year(base, 2026)
+            self.assertEqual((base / "2026/index.html").read_text(), "vitality_dashboard.html")
+            self.assertEqual((base / "2026/beta_r9/index.html").read_text(), "r9/dashboards")
+            self.assertTrue((base / "archive/2026-close/r9/R9 Data/raw.csv").exists())
+            self.assertFalse((base / "2026/raw.csv").exists())  # personal data stays out of the published copy
+            (base / "vitality_dashboard.html").write_text("changed")
+            with self.assertRaises(SystemExit):
+                close_year.close_year(base, 2026)
+            self.assertEqual((base / "2026/index.html").read_text(), "vitality_dashboard.html")
+
+    def test_missing_page_archives_nothing(self):
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaises(SystemExit):
+                close_year.close_year(Path(d), 2026)
+            self.assertEqual(list(Path(d).iterdir()), [])
 
 
 if __name__ == "__main__":

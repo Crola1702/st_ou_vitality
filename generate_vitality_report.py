@@ -18,7 +18,7 @@ Assumptions:
   - An event counts toward every OU listed in its comma-separated "SPOID"
     field, not just the first one, since branches, chapters and affinity
     groups frequently co-host the same event.
-  - Only events dated on or after MIN_EVENT_YEAR count toward requirements;
+  - Only events dated in VITALITY_YEAR count toward requirements;
     earlier rows are dropped entirely (not even shown as unreported).
   - Cancelled events (Cancelled == "1") are dropped entirely.
   - Of the remaining events, only *reported* ones (every "Reported On" entry
@@ -41,7 +41,7 @@ import json
 import re
 import unicodedata
 from collections.abc import Callable
-from datetime import datetime, timezone, tzinfo
+from datetime import date, datetime, timezone, tzinfo
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -54,7 +54,9 @@ VOLUNTEER_FILE = BASE_DIR / "Volunteer List by OU.csv"
 # (automations/annual_plans_export.py). Root, r9/ and global/ all read it.
 ANNUAL_PLANS_FILE = BASE_DIR / "global" / "data" / "Annual Plans.csv"
 
-MIN_EVENT_YEAR = 2026
+# The year every dashboard measures. Bump it each January, after close_year.py
+# has archived the finished year.
+VITALITY_YEAR = 2026
 # Local time for the event year cutoff: Colombia, and close enough for the
 # rest of Region 9 (UTC-3 to UTC-6). The worldwide run passes UTC instead.
 EVENT_TIMEZONE = ZoneInfo("America/Bogota")
@@ -226,6 +228,7 @@ class OU:
         "region",
         "annual_plan_year",
         "annual_plan",
+        "events_by_year",
     )
 
     def __init__(
@@ -259,6 +262,8 @@ class OU:
         # Informational, Student Branches only; "" = no annual plan data.
         self.annual_plan_year = ""
         self.annual_plan = ""  # e.g. "Submitted, signed by Chair" / "Not submitted"
+        # year -> [reported, unreported]: the rebate looks at the previous year's events.
+        self.events_by_year: dict[int, list[int]] = {}
 
 
 def load_ou_universe(
@@ -371,8 +376,9 @@ def load_events(units: dict[str, OU], events_path: Path | None = None, tz: tzinf
     with open(events_path, encoding="utf-8-sig") as f:
         for row in csv.DictReader(f):
             event_date = parse_event_date(row.get("Event Date", ""))
-            if event_date is None or event_date.replace(tzinfo=timezone.utc).astimezone(tz).year < MIN_EVENT_YEAR:
+            if event_date is None:
                 continue
+            event_year = event_date.replace(tzinfo=timezone.utc).astimezone(tz).year
             if row.get("Cancelled", "").strip() == "1":
                 continue
 
@@ -385,6 +391,9 @@ def load_events(units: dict[str, OU], events_path: Path | None = None, tz: tzinf
             for spoid in spoids:
                 ou = units.get(spoid)
                 if ou is None:
+                    continue
+                ou.events_by_year.setdefault(event_year, [0, 0])[0 if is_reported else 1] += 1
+                if event_year != VITALITY_YEAR:
                     continue
                 if is_reported:
                     ou.events_general += 1
@@ -435,6 +444,103 @@ def evaluate(ou: OU) -> dict:
     }
 
 
+REBATE_FIRST_YEAR = 2027
+REBATE_FIELDNAMES = [
+    "SPO ID", "University", "Section", "Members", "Events", "Events Unreported", "Chair", "Counselor",
+    *OPTIONAL_OFFICERS, "Annual Plan", "Requirements Met", "Eligible", "Updated",
+]
+
+
+def open_rebate_year(today: date) -> int | None:
+    """The rebate year still being decided: it opens on 1 November of the
+    previous year and closes after 15 March. None between cycles."""
+    if today.month >= 11:
+        return today.year + 1
+    return today.year if (today.month, today.day) <= (3, 15) else None
+
+
+def events_start_year(today: date) -> int:
+    """First year of events to download: an open rebate needs the year before its own."""
+    rebate_year = open_rebate_year(today)
+    return min(VITALITY_YEAR, rebate_year - 1) if rebate_year else VITALITY_YEAR
+
+
+def evaluate_rebate(members: int, events: int, chair: bool, counselor: bool, annual_plan: str) -> dict:
+    """Student Branches only: 12 members, 4 reported events in the previous
+    year, Chair and Counselor, and a submitted Annual Plan."""
+    criteria = CRITERIA["Student Branch"]
+    met = {
+        "members": members >= criteria["min_members"],
+        "events": events >= criteria["min_events"],
+        "officers": chair and counselor,
+        "plan": annual_plan.startswith("Submitted"),
+    }
+    return {**met, "requirements_met": sum(met.values()), "eligible": all(met.values())}
+
+
+def rebate_row(ou: OU, year: int, members: int, updated: date) -> dict:
+    events, unreported = ou.events_by_year.get(year - 1, (0, 0))
+    chair, counselor = "Chair" in ou.officers, "Counselor" in ou.officers
+    result = evaluate_rebate(members, events, chair, counselor, ou.annual_plan)
+    return {
+        "SPO ID": ou.spoid, "University": ou.university, "Section": ou.section, "Members": members,
+        "Events": events, "Events Unreported": unreported,
+        "Chair": "Yes" if chair else "No", "Counselor": "Yes" if counselor else "No",
+        **{role: "Yes" if role in ou.officers else "No" for role in OPTIONAL_OFFICERS},
+        "Annual Plan": ou.annual_plan, "Requirements Met": f"{result['requirements_met']}/4",
+        "Eligible": "Yes" if result["eligible"] else "No", "Updated": updated.isoformat(),
+    }
+
+
+def write_rebates(path: Path, rows: list[dict]) -> None:
+    tmp = path.with_name(path.name + ".tmp")
+    with open(tmp, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=REBATE_FIELDNAMES)
+        writer.writeheader()
+        writer.writerows(rows)
+    tmp.replace(path)
+
+
+def update_rebates(units: list[OU], out_dir: Path, today: date | None = None) -> dict[int, dict[str, dict]]:
+    """Refresh out_dir/rebates_<year>.csv while that rebate is open, then read
+    back the one the dashboards show, VITALITY_YEAR's: {year: {spoid: row}},
+    empty without a file. In November and December the open rebate is the next
+    year's: saved (its members count as of 31 December) but not shown yet.
+    Once it closes, or when a run has no Annual Plan data for it, the file
+    stays as it was."""
+    today = today or date.today()
+    year = open_rebate_year(today)
+    branches = [ou for ou in units if ou.ou_type == "Student Branch"]
+    if year and year >= REBATE_FIRST_YEAR and any(ou.annual_plan_year == str(year) for ou in branches):
+        path = out_dir / f"rebates_{year}.csv"
+        stored = read_rebates(path)
+        if today.year == year and not stored:
+            print(f"WARNING: no {path.name} from before 1 January; using today's member counts instead of 31 December's.")
+        rows = []
+        for ou in branches:
+            # Members count as of 31 December, so January runs keep December's number.
+            members = int(stored[ou.spoid]["Members"]) if today.year == year and ou.spoid in stored else ou.member_count
+            rows.append(rebate_row(ou, year, members, today))
+        out_dir.mkdir(parents=True, exist_ok=True)
+        write_rebates(path, rows)
+    shown = read_rebates(out_dir / f"rebates_{VITALITY_YEAR}.csv")
+    return {VITALITY_YEAR: shown} if shown else {}
+
+
+def read_rebates(path: Path) -> dict[str, dict]:
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8", newline="") as f:
+        return {row["SPO ID"]: row for row in csv.DictReader(f)}
+
+
+def past_years_html(prefix: str = "", page: str = "index.html") -> str:
+    """Links to the years close_year.py archived; `prefix` leads to the site root."""
+    years = sorted((d.name for d in BASE_DIR.glob("20[0-9][0-9]") if d.is_dir()), reverse=True)
+    links = " ".join(f'<a href="{prefix}{y}/{page}">{y}</a>' for y in years)
+    return f'    <p class="subtitle">Past years: {links}</p>' if links else ""
+
+
 def write_csv(units: list[OU], path: Path) -> None:
     fieldnames = [
         "Unit Name",
@@ -460,8 +566,6 @@ def write_csv(units: list[OU], path: Path) -> None:
         "Officers Status",
         "Requirements Met",
         "Overall Vitality",
-        "Annual Plan Year",
-        "Annual Plan",
     ]
     with open(path, "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
@@ -495,8 +599,6 @@ def write_csv(units: list[OU], path: Path) -> None:
                     "Officers Status": result["officers_status"],
                     "Requirements Met": f"{result['requirements_met']}/3",
                     "Overall Vitality": "Met" if result["overall"] else "Not Met",
-                    "Annual Plan Year": ou.annual_plan_year,
-                    "Annual Plan": ou.annual_plan,
                 }
             )
 
@@ -558,11 +660,11 @@ def write_history(units: list[OU], path: Path) -> None:
     write_daily_snapshot(path, HISTORY_FIELDNAMES, rows)
 
 
-def load_history_trend(path: Path) -> dict:
+def load_history_trend(path: Path, year: int | None = None) -> dict:
     """Aggregate vitality_history.csv into % meeting full vitality per
     (date, OU type), for the Trends tab's line chart. Returns
     {"dates": [...], "series": {ou_type: [pct, ...]}}; empty if no history
-    file exists yet."""
+    file exists yet. `year` keeps only that year's dates."""
     ou_types = ["Student Branch", "Student Branch Chapter", "Affinity Group"]
     if not path.exists():
         return {"dates": [], "series": {t: [] for t in ou_types}}
@@ -571,6 +673,8 @@ def load_history_trend(path: Path) -> dict:
     with open(path, encoding="utf-8") as f:
         for row in csv.DictReader(f):
             date, ou_type = row["Date"], row["Unit Type"]
+            if year and not date.startswith(f"{year}-"):
+                continue
             bucket = counts.setdefault(date, {}).setdefault(ou_type, [0, 0])
             bucket[1] += 1
             if row["Overall Vitality"] == "Met":
@@ -985,6 +1089,7 @@ def build_dashboard(
     scope_label: str | None = None,
     generated_on: str | None = None,
     section_links: dict[str, str] | None = None,
+    rebates: dict[int, dict[str, dict]] | None = None,
 ) -> None:
     """Write the self-contained dashboard page. `title` is the page/H1
     title; `nav_html` is raw HTML inserted under the subtitle (multi-section
@@ -994,7 +1099,9 @@ def build_dashboard(
     `generated_on` is the date printed on exported reports (default: today;
     a rebuild from committed outputs passes the data's date).
     `section_links` maps a Section name to its own dashboard's href, for the
-    "Open Section dashboard" link next to the Section filter."""
+    "Open Section dashboard" link next to the Section filter. `rebates` is
+    update_rebates()'s result: a "Rebates <year>" and a "Rebate Quick Wins"
+    tab per year in it."""
     section_links = section_links or {}
     generated_at = datetime.now().astimezone().strftime("%Y-%m-%d %H:%M %Z")
     by_type: dict[str, list[OU]] = {"Student Branch": [], "Student Branch Chapter": [], "Affinity Group": []}
@@ -1076,21 +1183,28 @@ def build_dashboard(
     university_to_societies_json = script_json({k: sorted(v) for k, v in university_to_societies.items()})
     society_to_universities_json = script_json({k: sorted(v) for k, v in society_to_universities.items()})
 
-    def ou_row_attrs(ou: OU) -> str:
-        """What the dashboard's filters (and "Export current view") read."""
+    def ou_row_attrs(ou: OU, req: int | None = None, members: int | None = None) -> str:
+        """What the dashboard's filters (and "Export current view") read.
+        `req` (0-3) replaces the vitality level the Status filter goes by, and
+        `members` the current count that sorting goes by."""
+        members = ou.member_count if members is None else members
+        req = evaluate(ou)["requirements_met"] if req is None else req
         return (
             f'data-name="{html.escape(ou.name.lower())}" data-spoid="{html.escape(ou.spoid.lower())}" '
             f'data-university="{html.escape(ou.university.lower())}" data-society="{html.escape(ou.society.lower())}" '
-            f'data-members="{ou.member_count}" data-type="{TYPE_KEYS[ou.ou_type]}" '
-            f'data-req="{evaluate(ou)["requirements_met"]}" data-section="{html.escape(ou.section)}" '
+            f'data-members="{members}" data-type="{TYPE_KEYS[ou.ou_type]}" '
+            f'data-req="{req}" data-section="{html.escape(ou.section)}" '
             f'data-council="{html.escape(ou.council)}"'
         )
 
-    plan_year = next((ou.annual_plan_year for ou in units if ou.annual_plan_year), "")
-    plan_toggle = (
-        f'<label class="plan-toggle"><input type="checkbox" id="plan-toggle"> Show Annual Plan {html.escape(plan_year)}</label>'
-        if plan_year else ""
-    )
+    def officer_chips(officer_rows: list[tuple[str, bool, bool]]) -> str:
+        """The expanded Officers cell, from (role, filled, required) rows."""
+        chips = "".join(
+            f'<span class="chip">{stat_span(name, STATUS_GOOD if met else (STATUS_CRITICAL if required else STATUS_WARNING))}'
+            f'<span class="chip-tag">{"required" if required else "optional"}</span></span>'
+            for name, met, required in officer_rows
+        )
+        return f'<div class="detail-panel"><div class="chip-row">{chips}</div></div>'
 
     row_counter = 0
 
@@ -1103,9 +1217,7 @@ def build_dashboard(
         table_id = f"table-{member_summary_slug[ou_type]}"
 
         header_cols = ["Unit Name", "SPO ID", "Members", "Events", "Officers", "Requirements Met"]
-        # Hidden until the "Show Annual Plan" checkbox is ticked.
-        show_plan = bool(plan_year) and ou_type == "Student Branch"
-        ncol = len(header_cols) + show_plan
+        ncol = len(header_cols)
 
         rows_html = []
         # Most members first by default (stable, so ties keep name order): sorting
@@ -1130,11 +1242,6 @@ def build_dashboard(
             req_color = REQUIREMENTS_COLOR[result["requirements_met"]]
             req_cell = stat_span(f"{result['requirements_met']}/3 · {REQUIREMENTS_LABEL[result['requirements_met']]}", req_color)
 
-            plan_cell = ""
-            if show_plan:
-                plan_color = STATUS_WARNING if ou.annual_plan == "Not submitted" else STATUS_GOOD
-                plan_cell = f'<td class="plan-col">{stat_span(html.escape(ou.annual_plan), plan_color)}</td>'
-
             events_detail_bits = [f"Reported general events: <strong>{ou.events_general}</strong>"]
             if criteria["technical_only"]:
                 events_detail_bits.append(f"Reported technical events: <strong>{ou.events_technical}</strong> (required &ge; {criteria['min_events']})")
@@ -1153,11 +1260,6 @@ def build_dashboard(
 
             officer_rows = [("Chair", result["chair_met"], True), (role2, result["counselor_met"], True)]
             officer_rows += [(name, result["optional_met"][name], False) for name in OPTIONAL_OFFICERS]
-            officer_chips = "".join(
-                f'<span class="chip">{stat_span(name, STATUS_GOOD if met else (STATUS_CRITICAL if required else STATUS_WARNING))}'
-                f'<span class="chip-tag">{"required" if required else "optional"}</span></span>'
-                for name, met, required in officer_rows
-            )
 
             rows_html.append(
                 f"""<tr class="ou-row" {ou_row_attrs(ou)}>
@@ -1166,10 +1268,10 @@ def build_dashboard(
                   <td>{member_cell}</td>
                   <td class="clickable" onclick="toggleRow('{ev_id}')">{events_cell}</td>
                   <td class="clickable" onclick="toggleRow('{of_id}')">{officers_cell}</td>
-                  <td>{req_cell}</td>{plan_cell}
+                  <td>{req_cell}</td>
                 </tr>
                 <tr class="detail-row" id="{ev_id}" style="display:none"><td colspan="{ncol}"><div class="detail-panel">{events_detail}</div></td></tr>
-                <tr class="detail-row" id="{of_id}" style="display:none"><td colspan="{ncol}"><div class="detail-panel"><div class="chip-row">{officer_chips}</div></div></td></tr>"""
+                <tr class="detail-row" id="{of_id}" style="display:none"><td colspan="{ncol}">{officer_chips(officer_rows)}</td></tr>"""
             )
 
         header_html = "".join(
@@ -1178,8 +1280,6 @@ def build_dashboard(
             else f"<th>{html.escape(c)}</th>"
             for c in header_cols
         )
-        if show_plan:
-            header_html += f'<th class="plan-col">Annual Plan {html.escape(plan_year)}</th>'
 
         return f"""
         <section class="ou-section" data-type="{TYPE_KEYS[ou_type]}">
@@ -1254,7 +1354,119 @@ def build_dashboard(
 
     quick_wins_html, quick_wins_count = render_quick_wins(units)
 
-    trend_data = load_history_trend(history_path)
+    def render_rebates(year: int, rows: dict[str, dict]) -> tuple[str, int]:
+        """The "Rebates <year>" and "Rebate Quick Wins" tab panels, from the
+        rebates_<year>.csv rows, and how many quick wins there are."""
+        criteria = CRITERIA["Student Branch"]
+        body, wins, updated, eligible = [], [], "", 0
+        shown = [(ou, rows[ou.spoid]) for ou in by_type["Student Branch"] if ou.spoid in rows]
+        for ou, row in sorted(shown, key=lambda s: (-int(s[1]["Requirements Met"][0]), s[0].name)):
+            members, events, unreported = int(row["Members"]), int(row["Events"]), int(row["Events Unreported"])
+            chair, counselor = row["Chair"] == "Yes", row["Counselor"] == "Yes"
+            result = evaluate_rebate(members, events, chair, counselor, row["Annual Plan"])
+            updated = max(updated, row["Updated"])
+            eligible += result["eligible"]
+            officers_status = {0: "Not Met", 1: "Partial", 2: "Met"}[chair + counselor]
+            officer_rows = [("Chair", chair, True), ("Counselor", counselor, True)]
+            officer_rows += [(role, row[role] == "Yes", False) for role in OPTIONAL_OFFICERS]
+            detail_id = f"rebate-{year}-{len(body)}"
+            # The Status filter reads 3 as "all met" and 2 as "missing one".
+            level = max(0, result["requirements_met"] - 1)
+            note = f'<span class="sub-note">+{unreported} unreported</span>' if unreported else ""
+            color = {True: STATUS_GOOD, False: STATUS_CRITICAL}
+            verdict = "Eligible" if result["eligible"] else "Not yet"
+            if result["requirements_met"] == 3:
+                if not result["members"]:
+                    gap = criteria["min_members"] - members
+                    win = (gap, "Members", f"{gap} more member{'s' if gap != 1 else ''} ({members}/{criteria['min_members']})")
+                elif not result["events"]:
+                    gap = criteria["min_events"] - events
+                    win = (gap, "Events", f"{gap} more event{'s' if gap != 1 else ''} ({events}/{criteria['min_events']})"
+                           + (f", {unreported} waiting for the post-event report" if unreported else ""))
+                elif not result["officers"]:
+                    roles = [role for role, met, required in officer_rows if required and not met]
+                    win = (len(roles), "Officers", f"Needs {' & '.join(roles)} reported in vTools")
+                else:
+                    win = (1, "Annual Plan", f"Submit the {year} Annual Plan")
+                wins.append((*win, ou, members))
+            body.append(
+                f'''<tr class="ou-row" {ou_row_attrs(ou, level, members)}>
+                  <td class="name-cell">{html.escape(ou.name)}</td>
+                  <td class="mono">{html.escape(ou.spoid)}</td>
+                  <td>{stat_span(members, color[result["members"]])}</td>
+                  <td>{stat_span(events, color[result["events"]])}{note}</td>
+                  <td class="clickable" onclick="toggleRow('{detail_id}')">{stat_span(f"{officers_status} ▸", OFFICER_STATUS_COLOR[officers_status])}</td>
+                  <td>{stat_span(row["Annual Plan"], color[result["plan"]])}</td>
+                  <td>{stat_span(f"{result['requirements_met']}/4 · {verdict}", REQUIREMENTS_COLOR[level])}</td>
+                </tr>
+                <tr class="detail-row" id="{detail_id}" style="display:none"><td colspan="7">{officer_chips(officer_rows)}</td></tr>'''
+            )
+        wins.sort(key=lambda w: (w[0], w[3].name))
+        wins_rows = "".join(
+            f'''<tr class="ou-row" {ou_row_attrs(ou, 2, members)}>
+              <td class="name-cell">{html.escape(ou.name)}</td>
+              <td class="mono">{html.escape(ou.spoid)}</td>
+              <td>{stat_span(missing, STATUS_SERIOUS if missing == "Officers" else STATUS_WARNING)}</td>
+              <td>{html.escape(detail)}</td>
+            </tr>'''
+            for _gap, missing, detail, ou, members in wins
+        )
+        deadline_passed = date.today() > date(year, 3, 15)
+        wins_note = (
+            f"The deadline (15 March {year}) has passed: these Student Branches missed the {year} rebate by one requirement."
+            if deadline_passed else
+            f"Student Branches missing exactly one requirement for the {year} rebate, smallest gap first. Deadline: 15 March {year}."
+        )
+        panels = f'''
+    <div id="tab-rebates-{year}" class="tab-panel" hidden>
+      <h2>Rebates {year}: <span class="rebate-count">{eligible} of {len(shown)}</span> Student Branches eligible</h2>
+      <p class="req-note">Student Branches only. Needs &ge;{criteria["min_members"]} members on 31 December {year - 1},
+      &ge;{criteria["min_events"]} reported events held in {year - 1}, Chair and Counselor, and the {year} Annual Plan submitted.
+      Deadline: 15 March {year}. Data from {updated}. Follows the filters above.</p>
+      <div class="table-wrap">
+      <table id="table-rebates-{year}">
+        <thead><tr><th>Unit Name</th><th>SPO ID</th><th class="sortable" onclick="sortByMembers('table-rebates-{year}', this)" data-dir="asc">Members <span class="sort-arrow"></span></th><th>Events {year - 1}</th><th>Officers</th><th>Annual Plan {year}</th><th>Requirements Met</th></tr></thead>
+        <tbody>{"".join(body)}
+          <tr class="filtered-empty" hidden><td colspan="7" class="empty">No units match the current filters.</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <div id="tab-rebate-wins-{year}" class="tab-panel" hidden>
+      <p class="req-note">{wins_note}</p>
+      <div class="table-wrap">
+      <table id="table-rebate-wins-{year}">
+        <thead><tr><th>Unit Name</th><th>SPO ID</th><th>Missing</th><th>Detail</th></tr></thead>
+        <tbody>{wins_rows}
+          <tr class="filtered-empty"{" hidden" if wins else ""}><td colspan="4" class="empty">No Student Branches are one requirement away in this view.</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>'''
+        return panels, len(wins)
+
+    rebates = rebates or {}
+    rendered_rebates = {year: render_rebates(year, rebates[year]) for year in sorted(rebates)}
+    rebate_buttons = "".join(
+        f'''
+      <button class="tab-btn" data-tab="rebates-{year}" onclick="showTab('rebates-{year}')">Rebates {year}</button>
+      <button class="tab-btn" data-tab="rebate-wins-{year}" onclick="showTab('rebate-wins-{year}')">Rebate Quick Wins <span class="tab-badge">{n_wins}</span></button>'''
+        for year, (_panels, n_wins) in rendered_rebates.items()
+    )
+    rebate_panels = "".join(panels for panels, _n_wins in rendered_rebates.values())
+    # Shown for 20 seconds by dashboard.js, while the newest rebate is open.
+    rebate_popup = ""
+    if rebates:
+        year = max(rebates)
+        rebate_popup = f'''
+    <div class="notice" id="rebate-popup" data-year="{year}" role="status" hidden>
+      <button type="button" class="notice-close" aria-label="Close">&times;</button>
+      <strong>Do you want to see the {year} Rebates?</strong>
+      <p>They are not the same as vitality: Student Branches only, with {year - 1} members and events, current officers and the {year} Annual Plan.</p>
+      <button type="button" class="notice-open">See Rebates {year}</button>
+    </div>'''
+
+    trend_data = load_history_trend(history_path, VITALITY_YEAR)
     trend_json = script_json(trend_data)
     trend_series = [
         ("Student Branch", "Student Branch", "--series-1"),
@@ -1265,7 +1477,7 @@ def build_dashboard(
 
     n_dates = len(trend_data["dates"])
     trend_note = (
-        f"% of OUs meeting full vitality (3/3) over time, by type. Builds up as you re-run the script "
+        f"% of OUs meeting full vitality (3/3) during {VITALITY_YEAR}, by type. Builds up as you re-run the script "
         f"— currently {n_dates} date{'s' if n_dates != 1 else ''} recorded."
     )
     if not trend_data["dates"]:
@@ -1417,7 +1629,7 @@ def build_dashboard(
   <div class="container">
     <p class="byline"><a href="https://www.linkedin.com/in/cristobalarroyo/" target="_blank" rel="noopener">By Cristóbal Arroyo</a> <a href="https://github.com/Crola1702/st_ou_vitality" target="_blank" rel="noopener">See on GitHub</a> <span class="generated-at">Generated at {generated_at}</span></p>
     <h1>{html.escape(title)}</h1>
-    <p class="subtitle">Generated from local vTools exports. Events source: {html.escape(events_path.name)}.</p>
+    <p class="subtitle">Vitality {VITALITY_YEAR}. Generated from local vTools exports. Events source: {html.escape(events_path.name)}.</p>
 {nav_html}
 
     <details class="resources">
@@ -1454,10 +1666,10 @@ def build_dashboard(
         <option value="">All Societies</option>
         {society_options}
       </select>
-      <select id="status-filter" aria-label="Vitality">
-        <option value="">Any vitality</option>
-        <option value="met">Meeting full vitality</option>
-        <option value="notmet">Not meeting it</option>
+      <select id="status-filter" aria-label="Requirements">
+        <option value="">Any status</option>
+        <option value="met">Meeting all requirements</option>
+        <option value="notmet">Not meeting them all</option>
         <option value="one">Missing one requirement</option>
         <option value="two">Missing two or more</option>
       </select>
@@ -1466,7 +1678,6 @@ def build_dashboard(
         <label><input type="checkbox" value="chapter" checked> Chapters</label>
         <label><input type="checkbox" value="ag" checked> Affinity Groups</label>
       </span>
-      {plan_toggle}
       <button type="button" class="export-view-btn" id="export-view-btn">Export current view</button>
     </div>
 
@@ -1492,13 +1703,14 @@ def build_dashboard(
       </form>
     </dialog>
 
+{rebate_popup}
     <div class="member-summary">
       {member_summary_html}
     </div>
 
     <div class="tabs">
       <button class="tab-btn active" data-tab="overview" onclick="showTab('overview')">Overview</button>
-      <button class="tab-btn" data-tab="quick-wins" onclick="showTab('quick-wins')">Quick Wins <span class="tab-badge">{quick_wins_count}</span></button>
+      <button class="tab-btn" data-tab="quick-wins" onclick="showTab('quick-wins')">Quick Wins <span class="tab-badge">{quick_wins_count}</span></button>{rebate_buttons}
       <button class="tab-btn" data-tab="by-group" onclick="showTab('by-group')">By Group</button>
       <button class="tab-btn" data-tab="trends" onclick="showTab('trends')">Trends</button>
     </div>
@@ -1512,6 +1724,7 @@ def build_dashboard(
       {quick_wins_html}
     </div>
 
+{rebate_panels}
     <div id="tab-by-group" class="tab-panel" hidden>
       <p class="req-note">Share of units at full vitality (all 3 requirements), grouped by the chosen filter. Follows the filters above.</p>
       <label class="group-by">Group by <select id="group-by-select"></select></label>
@@ -1544,7 +1757,7 @@ def build_dashboard(
       {stat_span('Partial', STATUS_WARNING)} = only one present &nbsp;
       {stat_span('Not Met', STATUS_CRITICAL)} = neither present.
       In the detail panel, required officer chips (Chair, Counselor/Advisor) show red when missing; optional officer chips (Vice Chair, Secretary, Treasurer, Webmaster) show yellow when missing.
-      Event counts include events co-hosted with other OUs, from {MIN_EVENT_YEAR} onward, excluding cancelled events.
+      Event counts include events co-hosted with other OUs, held in {VITALITY_YEAR}, excluding cancelled events.
       Only <strong>reported</strong> events (post-event report submitted in vTools) count toward the Events requirement; unreported events appear as a "+N unreported" note and in the Events detail panel, but don't count until reported.
     </footer>
   </div>
@@ -1816,7 +2029,6 @@ def export_records(units: list[OU]) -> list[dict]:
             "e": r["event_count"], "em": c["min_events"], "eo": r["events_met"], "tech": c["technical_only"],
             "ch": r["chair_met"], "r2": r["role2"], "cn": r["counselor_met"],
             "rq": r["requirements_met"], "ok": r["overall"], "miss": missing_requirements(ou, r),
-            **({"pl": ou.annual_plan} if ou.annual_plan else {}),
         })
     return records
 
@@ -1882,6 +2094,8 @@ def main() -> None:
     build_dashboard(
         units, html_path, events_path, history_path, society_history_path, grade_history_path, PROMOTIONS_SUMMARY_FILE,
         scope_label="Colombia Section",  # the root pipeline is the Colombia Section's exports
+        nav_html=past_years_html(),
+        rebates=update_rebates(units, BASE_DIR),
     )
     build_university_report(units, university_report_path)
     build_society_report(units, society_report_path)

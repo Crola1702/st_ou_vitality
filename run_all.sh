@@ -47,13 +47,13 @@ fetch_volunteers() {
   OU_ANALYTICS_PAT_NAME="${OU_ANALYTICS_PAT_NAME:-}" OU_ANALYTICS_PAT="${OU_ANALYTICS_PAT:-}" \
     "$VENV_PY" automations/volunteers_api_export.py --out "$1"
 }
-# Submitted Student Branch Annual Plans, every Region. Optional data: on failure
-# drop the old file, so the dashboards leave the column out instead of showing
-# stale "Not submitted" cells, and carry on.
+# Submitted Student Branch Annual Plans, every Region. On failure drop the old
+# file, so the Rebates tab keeps its last saved data instead of reading stale
+# plans, and carry on.
 fetch_annual_plans() {
   if ! IEEE_EMAIL="${IEEE_EMAIL:-}" IEEE_PASSWORD="${IEEE_PASSWORD:-}" \
     "$VENV_PY" automations/annual_plans_export.py --out "global/data/Annual Plans.csv"; then
-    echo "WARNING: annual plans not fetched; the dashboards will not offer that column." >&2
+    echo "WARNING: annual plans not fetched; the Rebates tab keeps its last saved data." >&2
     rm -f "global/data/Annual Plans.csv"
   fi
 }
@@ -177,7 +177,7 @@ echo "== 3/5: Member Detail View =="
 "$VENV_PY" automations/tableau_export.py export-preset students_detail --out "Students Detailed View.csv" --headed
 
 echo "== 4/5: vTools Events (public feed, no login) =="
-python3 automations/vtools_feed_export.py --ou-universe --out "IEEE_vTools_Events_2026.csv"
+python3 automations/vtools_feed_export.py --ou-universe --out "IEEE_vTools_Events.csv"
 
 echo "== 5/5: Regenerating report, dashboard, and downstream tools =="
 python3 generate_vitality_report.py

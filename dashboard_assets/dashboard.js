@@ -8,8 +8,6 @@
   const sectionSelect = document.getElementById('section-filter');
   const statusSelect = document.getElementById('status-filter');
   const typeBoxes = Array.from(document.querySelectorAll('#type-filter input'));
-  // Only when the page has annual plan data; shows the Student Branch table's extra column.
-  const planToggle = document.getElementById('plan-toggle');
   const memberSlugByTable = { 'table-stb': 'stb', 'table-sbc': 'sbc', 'table-sba': 'sba' };
   const typeOfTable = { 'table-stb': 'branch', 'table-sbc': 'chapter', 'table-sba': 'ag' };
   const universityToSocieties = @@university_to_societies_json@@;
@@ -70,18 +68,19 @@
   }
 
   function applyFilters() {
-    document.body.classList.toggle('show-plan', !!(planToggle && planToggle.checked));
     const sums = { stb: 0, sbc: 0, sba: 0 };
     const counts = { branch: [0, 0], chapter: [0, 0], ag: [0, 0] };  // [met, total]
 
     document.querySelectorAll('table').forEach(table => {
       const slug = memberSlugByTable[table.id];
       let shown = 0;
+      let met = 0;
       table.querySelectorAll('.ou-row').forEach(row => {
         const match = rowMatches(row);
         row.style.display = match ? '' : 'none';
         if (match) {
           shown++;
+          if (row.dataset.req === '3') met++;
           if (slug) sums[slug] += parseInt(row.dataset.members, 10) || 0;
           if (typeOfTable[table.id]) {
             counts[row.dataset.type][1]++;
@@ -97,9 +96,12 @@
       });
       const empty = table.querySelector('.filtered-empty');
       if (empty) empty.hidden = shown > 0 || !table.querySelector('.ou-row');
-      if (table.id === 'table-quick-wins') {
-        const badge = document.querySelector('.tab-btn[data-tab="quick-wins"] .tab-badge');
+      if (table.id === 'table-quick-wins' || table.id.startsWith('table-rebate-wins-')) {
+        const badge = document.querySelector(`.tab-btn[data-tab="${table.id.slice('table-'.length)}"] .tab-badge`);
         if (badge) badge.textContent = shown;
+      }
+      if (table.id.startsWith('table-rebates-')) {
+        table.closest('.tab-panel').querySelector('.rebate-count').textContent = `${met} of ${shown}`;
       }
     });
 
@@ -136,7 +138,6 @@
     if (societySelect.value) params.set('society', societySelect.value);
     if (statusSelect.value) params.set('status', statusSelect.value);
     if (selectedTypes().length !== typeBoxes.length) params.set('types', selectedTypes().join(','));
-    if (planToggle && planToggle.checked) params.set('plan', '1');
     const qs = params.toString();
     history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
 
@@ -161,7 +162,6 @@
     if (params.has('university')) universitySelect.value = params.get('university');
     if (params.has('society')) societySelect.value = params.get('society');
     if (params.has('status')) statusSelect.value = params.get('status');
-    if (planToggle) planToggle.checked = params.get('plan') === '1';
     if (params.has('types')) {
       const want = params.get('types').split(',');
       if (typeBoxes.some(b => want.includes(b.value))) typeBoxes.forEach(b => { b.checked = want.includes(b.value); });
@@ -173,7 +173,6 @@
   societySelect.addEventListener('change', () => { refineFilterOptions(); applyFilters(); });
   [councilSelect, sectionSelect].forEach(sel => sel && sel.addEventListener('change', () => { refineFilterOptions(); applyFilters(); }));
   statusSelect.addEventListener('change', applyFilters);
-  if (planToggle) planToggle.addEventListener('change', applyFilters);
   typeBoxes.forEach(b => b.addEventListener('change', () => {
     if (!typeBoxes.some(x => x.checked)) b.checked = true;  // keep at least one type
     applyFilters();
@@ -269,6 +268,35 @@
     document.querySelectorAll('.tab-btn').forEach(b => { b.classList.toggle('active', b.dataset.tab === name); });
     if (name === 'by-group') renderGroupBars();
     if (name === 'trends') { renderTrendChart(); renderSocietyTrendChart(); renderGradeBarChart(); }
+  }
+
+  // "Do you want to see the rebates?" notification: leaves after 20 seconds
+  // (waiting while the pointer or focus is on it). Comes back on later visits
+  // until it is answered or closed, or the rebate's 15 March deadline passes;
+  // never on an archived year's pages (/2026/...).
+  const rebatePopup = document.getElementById('rebate-popup');
+  if (rebatePopup) {
+    const year = rebatePopup.dataset.year;
+    const key = `rebate-popup-${year}`;
+    let seen = false;
+    try { seen = !!localStorage.getItem(key); } catch (e) { /* storage blocked: just show it */ }
+    let timer;
+    const wait = () => { clearTimeout(timer); timer = setTimeout(() => { rebatePopup.hidden = true; }, 20000); };
+    const answer = () => {
+      clearTimeout(timer);
+      rebatePopup.hidden = true;
+      try { localStorage.setItem(key, '1'); } catch (e) { /* asks again next visit */ }
+    };
+    ['mouseenter', 'focusin'].forEach(type => rebatePopup.addEventListener(type, () => clearTimeout(timer)));
+    ['mouseleave', 'focusout'].forEach(type => rebatePopup.addEventListener(type, wait));
+    rebatePopup.querySelector('.notice-close').addEventListener('click', answer);
+    rebatePopup.querySelector('.notice-open').addEventListener('click', () => {
+      showTab(`rebates-${year}`);
+      document.querySelector('.tabs').scrollIntoView();
+      answer();
+    });
+    const closed = new Date() >= new Date(Number(year), 2, 16);
+    if (!seen && !closed && !/\/20\d\d\//.test(location.pathname)) { rebatePopup.hidden = false; wait(); }
   }
 
   const trendData = @@trend_json@@;

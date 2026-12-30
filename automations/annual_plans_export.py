@@ -20,10 +20,13 @@ import csv
 import io
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from generate_vitality_report import open_rebate_year  # noqa: E402
+
 URL = "https://sbr.vtools.ieee.org/tego_/plans/search"
-PLAN_YEAR = 2027  # reporting year the dashboards show; bump it yearly
 SOURCE_COLUMNS = ("School Code", "Reporting Year", "Status", "Last Updated", "Signatures")
 COLUMNS = ("SPO ID", "Reporting Year", "Status", "Last Updated", "Signed By")
 
@@ -90,8 +93,12 @@ def write(rows: list[dict], out: Path) -> None:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", type=Path, required=True, help="Output CSV path")
-    ap.add_argument("--year", type=int, default=PLAN_YEAR, help=f"Reporting year (default {PLAN_YEAR})")
+    ap.add_argument("--year", type=int, default=open_rebate_year(date.today()),
+                    help="Reporting year (default: the rebate year still open, 1 November to 15 March)")
     args = ap.parse_args()
+    if args.year is None:
+        print("No rebate is open today, so no annual plans to fetch.")
+        sys.exit(0)
     plans = reduce_plans(fetch(args.year), args.year)
     write(plans, args.out)
     print(f"Saved {len(plans)} annual plans for {args.year} to {args.out}")

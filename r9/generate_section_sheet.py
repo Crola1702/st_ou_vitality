@@ -18,7 +18,7 @@ Writes `r9/section_sheet.csv`: it holds officer emails (PII), so it is
 git-ignored. Import it into a new tab of the Google Sheet.
 
 Also writes `r9/branch_sheet.csv`: one row per R9 Student Branch with its
-requirements (members, 2026 events, Chair, Counselor, Vitality 2026 = full
+requirements (members, the year's events, Chair, Counselor, Vitality <year> = full
 vitality), uploaded beside the section sheet by `./run_all.sh --drive-folder`.
 """
 
@@ -35,6 +35,7 @@ sys.path.insert(0, str(REPO_DIR))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from generate_r9_vitality import volunteer_file  # noqa: E402
 from generate_vitality_report import (  # noqa: E402
+    VITALITY_YEAR,
     evaluate,
     find_events_file,
     load_events,
@@ -56,8 +57,8 @@ EMAIL_POSITIONS = ["Chair", "Student Activities", "Student Representative"]
 COLUMNS = ["OU Name", "Emails (Chair, SSAC, SSR)", "# Branches Met", "# Branches Total",
            "% Vitality", "Report Link", "Sent At"]
 # Same columns as the SAC Colombia branch tracking sheet, in English, with Section in place of the sub-section.
-BRANCH_COLUMNS = ["University", "SPOID", "Section", "Total Members", "2026 Events",
-                  "Chair", "Counselor", "Vitality 2026"]
+BRANCH_COLUMNS = ["University", "SPOID", "Section", "Total Members", f"{VITALITY_YEAR} Events",
+                  "Chair", "Counselor", f"Vitality {VITALITY_YEAR}"]
 
 
 def ou_emails(rows) -> dict[str, str]:
@@ -123,7 +124,7 @@ def build_rows(units, emails: dict[str, str], links: dict[str, str]) -> list[dic
 
 def build_branch_rows(units) -> list[dict]:
     """One row per Student Branch, sorted by Section then university.
-    Vitality 2026 = full vitality (the same evaluate() as every dashboard)."""
+    Vitality <year> = full vitality (the same evaluate() as every dashboard)."""
     branches = sorted((ou for ou in units if ou.ou_type == "Student Branch"),
                       key=lambda ou: (ou.section, ou.university, ou.spoid))
     rows = []
@@ -134,10 +135,10 @@ def build_branch_rows(units) -> list[dict]:
             "SPOID": ou.spoid,
             "Section": ou.section,
             "Total Members": ou.member_count,
-            "2026 Events": ou.events_general + ou.events_technical,
+            f"{VITALITY_YEAR} Events": ou.events_general + ou.events_technical,
             "Chair": "Yes" if status["chair_met"] else "No",
             "Counselor": "Yes" if status["counselor_met"] else "No",
-            "Vitality 2026": "Yes" if status["overall"] else "No",
+            f"Vitality {VITALITY_YEAR}": "Yes" if status["overall"] else "No",
         })
     return rows
 

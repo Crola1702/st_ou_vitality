@@ -83,8 +83,8 @@ class SectionSheetTest(unittest.TestCase):
         rows = sheet.build_branch_rows(units)
         self.assertEqual([r["SPOID"] for r in rows], ["1", "2"])
         self.assertEqual(list(rows[0]), sheet.BRANCH_COLUMNS)
-        self.assertEqual((rows[0]["2026 Events"], rows[0]["Chair"], rows[0]["Vitality 2026"]), (4, "Yes", "Yes"))
-        self.assertEqual((rows[1]["Counselor"], rows[1]["Vitality 2026"]), ("No", "No"))
+        self.assertEqual((rows[0][f"{sheet.VITALITY_YEAR} Events"], rows[0]["Chair"], rows[0][f"Vitality {sheet.VITALITY_YEAR}"]), (4, "Yes", "Yes"))
+        self.assertEqual((rows[1]["Counselor"], rows[1][f"Vitality {sheet.VITALITY_YEAR}"]), ("No", "No"))
 
 
 if __name__ == "__main__":

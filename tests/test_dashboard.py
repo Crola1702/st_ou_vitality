@@ -370,7 +370,7 @@ class SourceLoadersTest(unittest.TestCase):
         self.assertEqual(self.units["SBA1"].officers, {"Chair"})
 
     def test_events_reported_unreported_cancelled(self):
-        year = gvr.MIN_EVENT_YEAR
+        year = gvr.VITALITY_YEAR
         events = write(
             self.tmp / "IEEE_Events.csv",
             "Event Date,SPOID,Reported On,Event Category,Cancelled\n"
@@ -378,6 +378,7 @@ class SourceLoadersTest(unittest.TestCase):
             f"{year}-02-01 10:00:00 UTC,STB1,N/A,Technical,0\n"
             f"{year}-02-01 10:00:00 UTC,STB1,2026-02-02,Technical,1\n"
             f"{year - 1}-02-01 10:00:00 UTC,STB1,2026-02-02,Technical,0\n"
+            f"{year + 1}-02-01 10:00:00 UTC,STB1,2026-02-02,Technical,0\n"
             f"{year}-02-01 10:00:00 UTC,STB1,,Technical,0\n"  # empty Reported On: unreported
             # 31 Dec 20:00 in Bogotá is already next year in UTC: still last year here.
             f"{year}-01-01 01:00:00 UTC,STB1,2026-02-02,Technical,0\n"
@@ -387,6 +388,7 @@ class SourceLoadersTest(unittest.TestCase):
         stb = self.units["STB1"]
         self.assertEqual((stb.events_general, stb.events_technical), (1, 1))
         self.assertEqual(stb.events_unreported_general, 2)
+        self.assertEqual(stb.events_by_year, {year: [1, 2], year - 1: [2, 0], year + 1: [1, 0]})
         self.assertEqual(self.units["SBC1"].events_general, 1)
         self.assertEqual(gvr.find_events_file(self.tmp), events)
 

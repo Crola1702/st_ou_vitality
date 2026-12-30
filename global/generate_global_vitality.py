@@ -35,6 +35,8 @@ from generate_vitality_report import (  # noqa: E402
     load_events,
     load_officers,
     load_ou_universe,
+    past_years_html,
+    update_rebates,
 )
 from generate_r9_vitality import (  # noqa: E402
     Scope,
@@ -106,7 +108,7 @@ def build_index(regions: list[tuple[Scope, list[Scope]]], units: list[OU], path:
         'what you need and use "Export current view" for PDFs, a CSV or print.'
     )
     jump = "".join(f'<a class="btn" href="#{html.escape(r.slug)}">{html.escape(r.label)}</a>' for r, _ in regions)
-    body = f'    <div class="actions" style="margin-bottom:28px">{jump}</div>' + "".join(
+    body = past_years_html("../", "beta_global/index.html") + f'    <div class="actions" style="margin-bottom:28px">{jump}</div>' + "".join(
         render_region(region, sections, council_links=True) for region, sections in regions
     )
     path.write_text(render_index_page("IEEE Student OU Vitality: Worldwide", subtitle, body), encoding="utf-8")
@@ -123,6 +125,7 @@ def main() -> None:
     units = sorted(units_map.values(), key=lambda o: (o.ou_type, o.name))
     regions = build_region_scopes(units)
     region_scopes = [region for region, _ in regions]
+    rebates = update_rebates(units, OUT_DIR)
 
     for region, sections in regions:
         write_scope(
@@ -130,6 +133,7 @@ def main() -> None:
             nav_html([("../index.html", "← All regions")], region_scopes, region, "Region"),
             # a Section's directory sits inside its Region's
             {s.label: f'{s.slug.rsplit("/", 1)[-1]}/index.html' for s in sections},
+            rebates,
         )
         for section in sections:
             write_scope(
@@ -138,6 +142,7 @@ def main() -> None:
                     [("../../index.html", "← All regions"), ("../index.html", region.label)],
                     sections, section, "Section",
                 ),
+                rebates=rebates,
             )
 
     build_index(regions, units, OUT_DIR / "index.html")

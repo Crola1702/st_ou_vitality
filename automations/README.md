@@ -76,17 +76,18 @@ python automations/tableau_export.py export-preset students_detail --out "Studen
 # 5: vTools Events (adjust meeting_after / section_spoid for your section/year)
 python automations/vtools_export.py export \
   --search-url "https://events.vtools.ieee.org/events/search/advanced?sub=true&store_values=true&search=&category_id=&subcategory_id=&meeting%5Bregion_spoid%5D=R9&meeting%5Bsection_spoid%5D=R90705&meeting%5Bou_spoid%5D=&society=&meeting_after=01+Jan+2026+12%3A00+AM&meeting_before=&geo_distance=&geo_search=&order=start_time&per_page=30" \
-  --out "IEEE_vTools_Events_2026.csv"
+  --out "IEEE_vTools_Events.csv"
 
 # 5 (alternative, no login or browser): the public vTools Events feed.
 # --ou-universe limits it to the OUs in the member-count exports (~20 s);
-# without it, all of Region 9 from 2026-01-01 (~4 min). Override with --span,
+# without it, all of Region 9 (~4 min). Starts on 1 January of VITALITY_YEAR, or
+# of the year before while a rebate still needs it. Override with --span,
 # or pass explicit --spoids A,B.
-python3 automations/vtools_feed_export.py --ou-universe --out "IEEE_vTools_Events_2026.csv"
+python3 automations/vtools_feed_export.py --ou-universe --out "IEEE_vTools_Events.csv"
 
-# 6: Student Branch Annual Plans (optional column), every Region in one file.
-# Signs in with IEEE_EMAIL/IEEE_PASSWORD, or by hand in the window. Bump
-# PLAN_YEAR in the script each year, or pass --year.
+# 6: Student Branch Annual Plans (Rebates tab), every Region in one file.
+# Signs in with IEEE_EMAIL/IEEE_PASSWORD, or by hand in the window.
+# Fetches the rebate year still open (1 November to 15 March), or pass --year.
 python automations/annual_plans_export.py --out "global/data/Annual Plans.csv"
 ```
 

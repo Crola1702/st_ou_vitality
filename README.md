@@ -23,7 +23,7 @@ Vice Chair, Secretary, Treasurer and Webmaster are tracked as optional
 officer roles (shown in yellow when missing, rather than red).
 
 Only **reported** events (a post-event report submitted in vTools) count
-toward the Events requirement, dated in `MIN_EVENT_YEAR` (2026) or later,
+toward the Events requirement, held in `VITALITY_YEAR` (2026),
 excluding cancelled events. Events that are scheduled/hosted but not yet
 reported are tallied separately and shown as an informational "+N
 unreported" note — they don't count until reported.
@@ -73,11 +73,33 @@ what you export:
   dashboard** link next to the filter opens that Section's own, lighter
   page with the other filters carried over.
 
-**Show Annual Plan** adds a column to the Student Branch table with whether
-each branch submitted its Annual Plan for the reporting year, and who signed
-it. It is informational (it never counts toward vitality), and while it is on,
-the CSV and Excel exports include it; the PDFs don't. The checkbox only
-appears when `global/data/Annual Plans.csv` exists (`./run_all.sh` fetches it).
+**Rebates <year>** is a tab with the Student Branches that qualify for that
+year's rebate: at least 12 members on 31 December of the previous year, at
+least 4 reported events held in the previous year, Chair and Counselor, and the
+year's Annual Plan submitted. It is separate from vitality and is not part of
+"Export current view". From 1 November to 15 March each run refreshes
+`rebates_<year>.csv` (no personal data), so events reported late still count;
+from January on, the member counts stay at December's last run. The tab shows
+the rebate of the dashboard's own `VITALITY_YEAR`, so in November and December
+the next one is saved but not shown yet. After 15 March the tab keeps showing
+the last saved file. A run without that year's Annual Plans
+(`global/data/Annual Plans.csv`, fetched by `./run_all.sh`) also leaves the
+saved file as it was. Until 15 March a 20-second notification offers the tab
+on each visit, until the visitor opens or closes it.
+
+**Rebate Quick Wins** lists the Student Branches one requirement away from that
+rebate. The first rebate shown is 2027's; 2026 pages have no rebates tabs.
+
+### Closing a year
+
+1. On 31 December run `./run_all.sh` and `./run_all.sh --global` (before 19:00
+   in Colombia: the worldwide run goes by UTC).
+2. `python3 close_year.py` copies the published pages into `<year>/`, served at
+   `/<year>/` and linked from the current pages, and the raw exports into the
+   git-ignored `archive/<year>-close/`. It never overwrites a closed year.
+3. Commit `<year>/` and the `rebates_<year + 1>.csv` files (repo root,
+   `r9/dashboards/`, `global/dashboards/`), then set `VITALITY_YEAR` in
+   `generate_vitality_report.py` to the new year and run both commands again.
 
 The tables, the tiles at the top and the member counts all follow the
 filters. Tables list the OUs with the most members first; clicking the
@@ -171,14 +193,15 @@ by hand, those files stay git-ignored (see their sections below).
    Then export/download the results. Must include: `OU Name`,
    `OU SPO ID`, `OU Position`, `OU Position Status`.
 
-3. **Any `*Events*.csv` file** (e.g. `IEEE_vTools_Events_2026.csv`)
+3. **Any `*Events*.csv` file** (e.g. `IEEE_vTools_Events.csv`)
 
    Go to https://events.vtools.ieee.org/events/search, click
    **Advanced Search**, and set:
    - Region: `R9 - Latin America - Region`
    - Section: `R90705 - Colombia Section` (or your own section)
    - Event Date & Time → **After**: `31 Dec 2025 12:00 PM` (i.e. the day
-     before `MIN_EVENT_YEAR` starts — leave **Before** empty)
+     before `VITALITY_YEAR` starts, or a year earlier until 15 March, since
+     the open rebate needs the previous year's events — leave **Before** empty)
    - Leave `Virtual?`, `Reported?`, `Registration Open?` and `Draft?`
      unchecked, so the export includes both reported **and** unreported
      events — the script needs both to compute the "unreported" detail.

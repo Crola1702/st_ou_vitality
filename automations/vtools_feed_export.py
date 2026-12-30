@@ -6,7 +6,7 @@ Fetches vTools Events from the public Events feed API (no login) and writes
 a CSV with the columns generate_vitality_report.load_events() reads, in the
 format of the advanced-search download that vtools_export.py produces.
 
-    python3 automations/vtools_feed_export.py --out IEEE_vTools_Events_2026.csv
+    python3 automations/vtools_feed_export.py --out IEEE_vTools_Events.csv
 
 Differences from the advanced-search download that this script bridges:
   - dates come as "14 Oct 2026 06:30 PM UTC"  -> "2026-10-14 18:30:00 UTC"
@@ -34,8 +34,11 @@ import sys
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from generate_vitality_report import events_start_year, load_ou_universe  # noqa: E402
 
 FEED = "https://events.vtools.ieee.org/feeds/v8/c/R9_desc.csv"
 # Unscoped Events List API. The per-region feeds are no substitute: only some
@@ -104,7 +107,8 @@ def to_row(r: dict) -> dict:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--out", required=True)
-    ap.add_argument("--span", default="2026-01-01~now")
+    ap.add_argument("--span", default=f"{events_start_year(date.today())}-01-01~now",
+                    help="default: since 1 January of VITALITY_YEAR, or of the year an open rebate looks at")
     scope = ap.add_mutually_exclusive_group()
     scope.add_argument("--spoids", help="comma-separated SPOIDs; events they host or co-host")
     scope.add_argument("--ou-universe", action="store_true",
@@ -114,8 +118,6 @@ def main() -> None:
 
     spoids = args.spoids.split(",") if args.spoids else []
     if args.ou_universe:
-        sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-        from generate_vitality_report import load_ou_universe
         spoids = sorted(load_ou_universe())
     if spoids:
         spoids = drop_unknown_spoids(spoids)

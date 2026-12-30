@@ -43,6 +43,8 @@ from generate_vitality_report import (  # noqa: E402
     load_events,
     load_officers,
     load_ou_universe,
+    past_years_html,
+    update_rebates,
     write_csv,
     write_history,
 )
@@ -311,12 +313,14 @@ def build_section_index(scopes: list[Scope], path: Path) -> None:
         f"(about {len(region.units):,} OUs, a heavier page). On any dashboard, filter what you need "
         'and use "Export current view" for PDFs, a CSV or print.'
     )
-    page = render_index_page("IEEE Region 9 Student OU Vitality", subtitle, render_region(region, scopes[1:]))
+    page = render_index_page("IEEE Region 9 Student OU Vitality", subtitle,
+                             past_years_html("../", "beta_r9/index.html") + render_region(region, scopes[1:]))
     path.write_text(page, encoding="utf-8")
 
 
 def write_scope(
-    scope: Scope, scope_dir: Path, events_path: Path, nav_html: str, section_links: dict[str, str] | None = None
+    scope: Scope, scope_dir: Path, events_path: Path, nav_html: str, section_links: dict[str, str] | None = None,
+    rebates: dict[int, dict[str, dict]] | None = None,
 ) -> None:
     """Everything one scope directory holds: CSV, history, dashboard and both
     printable reports. Shared with global/generate_global_vitality.py."""
@@ -337,6 +341,7 @@ def write_scope(
         nav_html=nav_html,
         scope_label=scope.label,
         section_links=section_links,
+        rebates=rebates,
     )
     build_university_report(scope.units, scope_dir / "university_report.html")
     build_society_report(scope.units, scope_dir / "society_report.html")
@@ -358,10 +363,11 @@ def main() -> None:
     scopes = build_scopes(units)
     OUT_DIR.mkdir(exist_ok=True)
 
+    rebates = update_rebates(units, OUT_DIR)
     section_links = {s.label: f"../{s.slug}/index.html" for s in scopes[1:]}
     for scope in scopes:
         write_scope(scope, OUT_DIR / scope.slug, events_path, nav_html_for(scopes, scope),
-                    section_links if scope is scopes[0] else None)
+                    section_links if scope is scopes[0] else None, rebates)
 
     build_section_index(scopes, OUT_DIR / "index.html")
     print(f"Wrote {len(scopes)} dashboards and the section index under {OUT_DIR}")

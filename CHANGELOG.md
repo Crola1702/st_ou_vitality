@@ -4,6 +4,33 @@ Notable changes to this project. Format loosely follows
 [Keep a Changelog](https://keepachangelog.com/), dated by day rather than by
 version since this project doesn't cut releases.
 
+## 2026-12-29
+
+### Added
+
+- **Rebates <year>** tab (Colombia, Region 9 and worldwide dashboards): which
+  Student Branches qualify for the rebate, from 31 December members, the
+  previous year's reported events, Chair and Counselor, and the submitted
+  Annual Plan. It refreshes until 15 March and then stays as it was;
+  `rebates_<year>.csv` holds the data. Each dashboard shows only the rebate of
+  its own vitality year; the next one is saved from 1 November and shown once
+  `VITALITY_YEAR` moves on. Until the deadline, a notification
+  offers the tab for 20 seconds and explains how it differs from vitality.
+- **Rebate Quick Wins** tab: the Student Branches one requirement away from the
+  rebate, and what each one needs.
+- `close_year.py` archives a finished year: the published pages go to
+  `<year>/`, served at `/<year>/` on GitHub and GitLab Pages and linked from
+  the current pages.
+
+### Changed
+
+- Vitality counts only events held in `VITALITY_YEAR` (it used to be that year
+  or later), and the OU Vitality trend shows only that year.
+- The Annual Plan moved to the Rebates tab: the "Show Annual Plan" checkbox,
+  its export column and the `Annual Plan Year` and `Annual Plan` columns of
+  `vitality_report.csv` are gone.
+- The events file is now `IEEE_vTools_Events.csv`, without the year.
+
 ## 2026-12-21
 
 ### Added

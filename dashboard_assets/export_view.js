@@ -312,19 +312,16 @@
   });
   window.addEventListener('afterprint', () => document.body.classList.remove('printing-export'));
 
-  // Header + one array per OU, shared by the CSV and .xlsx downloads. The
-  // Annual Plan column follows the page's checkbox, like the on-screen table.
+  // Header + one array per OU, shared by the CSV and .xlsx downloads.
   function tableRows(opts) {
     const grouped = opts.group !== 'none';
-    const withPlan = document.body.classList.contains('show-plan');
     const cols = [...(grouped ? [GROUP[opts.group]] : []), 'Unit Name', 'SPO ID', 'Unit Type', 'University', 'Society', 'Section', 'Council',
       'Member Count', 'Members Required', 'Events (Reported)', 'Events Required', 'Chair', 'Counselor / Advisor',
-      'Requirements Met', 'Overall Vitality', 'Missing',
-      ...(withPlan ? [document.querySelector('th.plan-col').textContent] : [])];
+      'Requirements Met', 'Overall Vitality', 'Missing'];
     const rows = [cols];
     makeGroups(viewRecords(), opts).forEach(g => g.ous.forEach(o => {
       rows.push([...(grouped ? [g.title] : []), o.n, o.id, TYPE_NAME[o.t], o.u, o.s, o.se, o.co, o.m, o.mm, o.e, o.em,
-        o.ch ? 'Yes' : 'No', o.cn ? 'Yes' : 'No', `${o.rq}/3`, o.ok ? 'Met' : 'Not Met', o.miss.join('; '), ...(withPlan ? [o.pl || ''] : [])]);
+        o.ch ? 'Yes' : 'No', o.cn ? 'Yes' : 'No', `${o.rq}/3`, o.ok ? 'Met' : 'Not Met', o.miss.join('; ')]);
     }));
     return rows;
   }

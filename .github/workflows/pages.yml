@@ -9,6 +9,7 @@ on:
       - society_report.html
       - r9/dashboards/**
       - global/dashboards/**
+      - '20[0-9][0-9]/**'
       - .github/workflows/pages.yml
   workflow_dispatch:
 
@@ -52,6 +53,10 @@ jobs:
           if [ -d global/dashboards ]; then
             cp -r global/dashboards _site/beta_global
           fi
+          # Finished years archived by close_year.py, under /<year>/.
+          for year in 20[0-9][0-9]; do
+            if [ -d "$year" ]; then cp -r "$year" _site/; fi
+          done
 
       - uses: actions/upload-pages-artifact@v3
         with:
