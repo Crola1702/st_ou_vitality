@@ -1,25 +1,25 @@
-Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality,Annual Plan Year,Annual Plan
-Djillali Liabes University,STB60105451,Student Branch,Djillali Liabes University,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met,2027,Not submitted
-ENS des Technologies de l'Info et de la Poste,STB60245850,Student Branch,ENS des Technologies de l'Info et de la Poste,,12,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met,2027,Not submitted
-Ecole Nationale Polytechnique,STB11554,Student Branch,Ecole Nationale Polytechnique,,29,12,Yes,25,,1,4,Yes,Yes,No,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met,2027,Not submitted
-Higher School of Renewable Energies,STB60231375,Student Branch,Higher School of Renewable Energies,,40,12,Yes,2,,1,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met,2027,Not submitted
-Mentouri University Constantine,STB11131,Student Branch,Mentouri University Constantine,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met,2027,Not submitted
-Natl Higher Sch of Autonomous Sys Tech,STB60238166,Student Branch,Natl Higher Sch of Autonomous Sys Tech,,22,12,Yes,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met,2027,Not submitted
-University Abu Bekr Belkaid,STB60099216,Student Branch,University Abu Bekr Belkaid,,2,12,No,2,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met,2027,Not submitted
-University of Boumerdes,STB16261,Student Branch,University of Boumerdes,,36,12,Yes,15,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met,2027,Not submitted
-University of Djelfa,STB60105838,Student Branch,University of Djelfa,,5,12,No,1,,0,4,No,Yes,Yes,,Yes,Yes,No,No,Met,1/3,Not Met,2027,Not submitted
-University of Laghouat,STB60209208,Student Branch,University of Laghouat,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met,2027,Not submitted
-University of M'Sila,STB60213666,Student Branch,University of M'Sila,,26,12,Yes,27,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met,2027,"Submitted, signed by Chair and Counselor"
-University of Sciences and Technology of Oran,STB2534533,Student Branch,University of Sciences and Technology of Oran,,45,12,Yes,8,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met,2027,Not submitted
-"Ecole Nationale Polytechnique,AES10",SBC11554,Student Branch Chapter,Ecole Nationale Polytechnique,AES10,18,6,Yes,18,12,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met,,
-"Higher School of Renewable Energies,C16",SBC60231375A,Student Branch Chapter,Higher School of Renewable Energies,C16,16,6,Yes,0,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met,,
-"Higher School of Renewable Energies,IE13",SBC60231375,Student Branch Chapter,Higher School of Renewable Energies,IE13,13,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met,,
-"University of Boumerdes,AES10",SBC16261B,Student Branch Chapter,University of Boumerdes,AES10,20,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met,,
-"University of Boumerdes,IA34",SBC16261,Student Branch Chapter,University of Boumerdes,IA34,10,6,Yes,1,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met,,
-"University of Boumerdes,IE13",SBC16261A,Student Branch Chapter,University of Boumerdes,IE13,10,6,Yes,1,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met,,
-"University of Djelfa,IA34",SBC60105838B,Student Branch Chapter,University of Djelfa,IA34,3,6,No,1,1,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met,,
-"University of Djelfa,IE13",SBC60105838,Student Branch Chapter,University of Djelfa,IE13,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met,,
-"University of Djelfa,SSC37",SBC60105838A,Student Branch Chapter,University of Djelfa,SSC37,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met,,
-"University of Laghouat,GRS29",SBC60209208,Student Branch Chapter,University of Laghouat,GRS29,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met,,
-"University of M'Sila,IE13",SBC60213666,Student Branch Chapter,University of M'Sila,IE13,12,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met,,
-"University of Sciences and Tech of Oran,AES10",SBC2534533,Student Branch Chapter,University of Sciences and Technology of Oran,AES10,17,6,Yes,4,3,0,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met,,
+Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality
+Djillali Liabes University,STB60105451,Student Branch,Djillali Liabes University,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
+ENS des Technologies de l'Info et de la Poste,STB60245850,Student Branch,ENS des Technologies de l'Info et de la Poste,,13,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Ecole Nationale Polytechnique,STB11554,Student Branch,Ecole Nationale Polytechnique,,29,12,Yes,27,,1,4,Yes,Yes,No,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
+Higher School of Renewable Energies,STB60231375,Student Branch,Higher School of Renewable Energies,,40,12,Yes,2,,1,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Mentouri University Constantine,STB11131,Student Branch,Mentouri University Constantine,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
+Natl Higher Sch of Autonomous Sys Tech,STB60238166,Student Branch,Natl Higher Sch of Autonomous Sys Tech,,22,12,Yes,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+University Abu Bekr Belkaid,STB60099216,Student Branch,University Abu Bekr Belkaid,,2,12,No,3,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
+University of Boumerdes,STB16261,Student Branch,University of Boumerdes,,36,12,Yes,15,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+University of Djelfa,STB60105838,Student Branch,University of Djelfa,,5,12,No,1,,0,4,No,Yes,Yes,,No,No,No,No,Met,1/3,Not Met
+University of Laghouat,STB60209208,Student Branch,University of Laghouat,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
+University of M'Sila,STB60213666,Student Branch,University of M'Sila,,26,12,Yes,30,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+University of Sciences and Technology of Oran,STB2534533,Student Branch,University of Sciences and Technology of Oran,,45,12,Yes,11,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Ecole Nationale Polytechnique,AES10",SBC11554,Student Branch Chapter,Ecole Nationale Polytechnique,AES10,18,6,Yes,19,13,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Higher School of Renewable Energies,C16",SBC60231375A,Student Branch Chapter,Higher School of Renewable Energies,C16,16,6,Yes,0,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Higher School of Renewable Energies,IE13",SBC60231375,Student Branch Chapter,Higher School of Renewable Energies,IE13,13,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"University of Boumerdes,AES10",SBC16261B,Student Branch Chapter,University of Boumerdes,AES10,20,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"University of Boumerdes,IA34",SBC16261,Student Branch Chapter,University of Boumerdes,IA34,10,6,Yes,1,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"University of Boumerdes,IE13",SBC16261A,Student Branch Chapter,University of Boumerdes,IE13,10,6,Yes,1,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"University of Djelfa,IA34",SBC60105838B,Student Branch Chapter,University of Djelfa,IA34,3,6,No,1,1,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
+"University of Djelfa,IE13",SBC60105838,Student Branch Chapter,University of Djelfa,IE13,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"University of Djelfa,SSC37",SBC60105838A,Student Branch Chapter,University of Djelfa,SSC37,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"University of Laghouat,GRS29",SBC60209208,Student Branch Chapter,University of Laghouat,GRS29,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"University of M'Sila,IE13",SBC60213666,Student Branch Chapter,University of M'Sila,IE13,13,6,Yes,1,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
+"University of Sciences and Tech of Oran,AES10",SBC2534533,Student Branch Chapter,University of Sciences and Technology of Oran,AES10,17,6,Yes,4,3,0,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met

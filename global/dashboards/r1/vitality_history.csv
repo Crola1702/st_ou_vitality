@@ -520,3 +520,176 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-21,SBC06631,Student Branch Chapter,Western New England College,RL07,0,0,No,No,Partial,Not Met
 2026-12-21,SBC02321,Student Branch Chapter,Worcester Polytechnic Inst(WPI),RA24,22,2,Yes,No,Met,Not Met
 2026-12-21,SBC02321A,Student Branch Chapter,Worcester Polytechnic Inst(WPI),SSC37,15,3,Yes,Yes,Met,Met
+2026-12-30,SBA00441,Affinity Group,Columbia Univ,WIE,4,0,No,No,Partial,Not Met
+2026-12-30,SBA64871,Affinity Group,Olin College of Engineering,WIE,1,0,No,No,Not Met,Not Met
+2026-12-30,SBA01241,Affinity Group,New Jersey Institute of Technology,WIE,7,2,Yes,No,Met,Not Met
+2026-12-30,SBA03892,Affinity Group,New York City College Of Tech,WIE,20,1,Yes,No,Partial,Not Met
+2026-12-30,SBA02321,Affinity Group,Worcester Polytechnic Inst(WPI),WIE,7,1,Yes,No,Not Met,Not Met
+2026-12-30,STB28751,Student Branch,Alfred University,,2,1,No,Yes,Not Met,Not Met
+2026-12-30,STB10471,Student Branch,Benjamin Franklin Institute of Technology,,0,0,No,No,Partial,Not Met
+2026-12-30,STB62321,Student Branch,Borough of Manhattan Comm College,,1,0,No,No,Not Met,Not Met
+2026-12-30,STB04071,Student Branch,Boston Univ,,139,1,Yes,No,Not Met,Not Met
+2026-12-30,STB00161,Student Branch,Bridgeport Univ Of,,1,0,No,No,Partial,Not Met
+2026-12-30,STB02942,Student Branch,Broome Community College,,1,0,No,No,Partial,Not Met
+2026-12-30,STB00211,Student Branch,Brown University,,38,1,Yes,No,Partial,Not Met
+2026-12-30,STB00241,Student Branch,Buffalo Univ At Suny/Ab,,11,0,No,No,Partial,Not Met
+2026-12-30,STB10071,Student Branch,Central Connecticut State University,,6,0,No,No,Partial,Not Met
+2026-12-30,STB28661,Student Branch,Champlain College,,5,0,No,No,Not Met,Not Met
+2026-12-30,STB60217809,Student Branch,Clark University,,4,0,No,No,Not Met,Not Met
+2026-12-30,STB00391,Student Branch,Clarkson University,,38,3,Yes,Yes,Met,Met
+2026-12-30,STB00441,Student Branch,Columbia Univ,,132,3,Yes,Yes,Met,Met
+2026-12-30,STB00461,Student Branch,Cooper Union,,20,1,Yes,No,Not Met,Not Met
+2026-12-30,STB00471,Student Branch,Cornell University,,185,2,Yes,Yes,Partial,Not Met
+2026-12-30,STB12852,Student Branch,County College of Morris,,0,0,No,No,Not Met,Not Met
+2026-12-30,STB10801,Student Branch,Cuny-College Of Staten Island,,0,0,No,No,Partial,Not Met
+2026-12-30,STB15129,Student Branch,Curry College,,13,1,Yes,No,Partial,Not Met
+2026-12-30,STB00481,Student Branch,Dartmouth College,,59,2,Yes,Yes,Partial,Not Met
+2026-12-30,STB16072,Student Branch,Devry University-North Brunswick,,1,0,No,No,Not Met,Not Met
+2026-12-30,STB05111,Student Branch,Excelsior College,,5,0,No,No,Partial,Not Met
+2026-12-30,STB16331,Student Branch,Fairfield University,,22,1,Yes,No,Partial,Not Met
+2026-12-30,STB00591,Student Branch,Fairleigh Dickinson University,,22,1,Yes,No,Partial,Not Met
+2026-12-30,STB11982,Student Branch,Farmingdale State College,,14,1,Yes,No,Partial,Not Met
+2026-12-30,STB64871,Student Branch,Olin College of Engineering,,14,1,Yes,No,Not Met,Not Met
+2026-12-30,STB00671,Student Branch,Harvard Univ,,81,1,Yes,No,Not Met,Not Met
+2026-12-30,STB00681,Student Branch,Hofstra Univ,,23,2,Yes,No,Met,Not Met
+2026-12-30,STB05542,Student Branch,Hudson Valley Community College,,2,0,No,No,Not Met,Not Met
+2026-12-30,STB10451,Student Branch,Long Island University-Brooklyn Campus,,11,0,No,No,Partial,Not Met
+2026-12-30,STB00981,Student Branch,Manhattan College,,36,2,Yes,No,Met,Not Met
+2026-12-30,STB18621,Student Branch,Marist College,,2,0,No,No,Partial,Not Met
+2026-12-30,STB01031,Student Branch,Massachusetts Institute of Technology,,303,2,Yes,No,Met,Not Met
+2026-12-30,STB02761,Student Branch,Merrimack College,,0,1,No,No,Met,Not Met
+2026-12-30,STB03451,Student Branch,Monmouth Univ,,7,0,No,No,Not Met,Not Met
+2026-12-30,STB21201,Student Branch,Montclair State Univ,,33,3,Yes,Yes,Met,Met
+2026-12-30,STB66191,Student Branch,Nashua Community College,,18,3,Yes,Yes,Met,Met
+2026-12-30,STB11502,Student Branch,New Hampshire Technical Inst,,0,1,No,Yes,Partial,Not Met
+2026-12-30,STB63271,Student Branch,New Hampshire Univ Of-Manchester,,0,1,No,Yes,Not Met,Not Met
+2026-12-30,STB01241,Student Branch,New Jersey Institute of Technology,,197,1,Yes,No,Partial,Not Met
+2026-12-30,STB03892,Student Branch,New York City College Of Tech,,40,2,Yes,Yes,Partial,Not Met
+2026-12-30,STB04341,Student Branch,New York Institute of Tech-Manhattan,,14,1,Yes,No,Not Met,Not Met
+2026-12-30,STB28831,Student Branch,New York Inst of Tech-Old Westbury,,10,1,No,No,Met,Not Met
+2026-12-30,STB2514883,Student Branch,New York State Univ Of College At Oswego,,17,2,Yes,No,Met,Not Met
+2026-12-30,STB10108,Student Branch,New York State Univ Of-Albany,,38,1,Yes,No,Not Met,Not Met
+2026-12-30,STB06441,Student Branch,New York State Univ Of-Stony Brook,,108,3,Yes,Yes,Met,Met
+2026-12-30,STB00201,Student Branch,New York University Tandon School of Eng,,44,1,Yes,No,Not Met,Not Met
+2026-12-30,STB01351,Student Branch,Northeastern University,,257,2,Yes,No,Met,Not Met
+2026-12-30,STB01371,Student Branch,Norwich Univ,,5,0,No,No,Partial,Not Met
+2026-12-30,STB15127,Student Branch,Pace University,,6,0,No,No,Not Met,Not Met
+2026-12-30,STB01551,Student Branch,Princeton Univ,,76,1,Yes,No,Partial,Not Met
+2026-12-30,STB03121,Student Branch,Queens College of CUNY,,0,0,No,No,Not Met,Not Met
+2026-12-30,STB01611,Student Branch,Rensselaer Polytechnic Institute,,118,3,Yes,Yes,Met,Met
+2026-12-30,STB20351,Student Branch,Rochester Institute of Technology,,94,2,Yes,Yes,Partial,Not Met
+2026-12-30,STB17491,Student Branch,Roger Williams University,,2,0,No,No,Partial,Not Met
+2026-12-30,STB01681,Student Branch,Rutgers University,,237,1,Yes,No,Partial,Not Met
+2026-12-30,STB98521,Student Branch,SUNY Buffalo State University,,31,2,Yes,No,Met,Not Met
+2026-12-30,STB22250829,Student Branch,SUNY Polytechnic ( formerly: SUNY IT),,16,3,Yes,Yes,Met,Met
+2026-12-30,STB11485,Student Branch,Sacred Heart University,,4,0,No,No,Partial,Not Met
+2026-12-30,STB2503293,Student Branch,Seton Hall Univ,,7,0,No,No,Not Met,Not Met
+2026-12-30,STB35071,Student Branch,Southern Maine Univ Of,,5,0,No,No,Partial,Not Met
+2026-12-30,STB60053906,Student Branch,Southern New Hampshire University,,32,3,Yes,Yes,Met,Met
+2026-12-30,STB21001,Student Branch,State Univ Of New York At New Paltz,,8,0,No,No,Not Met,Not Met
+2026-12-30,STB14411,Student Branch,State Univ of New York At Binghamton,,49,2,Yes,No,Met,Not Met
+2026-12-30,STB05162,Student Branch,State University of New York-Canton,,20,2,Yes,No,Met,Not Met
+2026-12-30,STB06711,Student Branch,State University of New York-Maritime College,,2,0,No,No,Not Met,Not Met
+2026-12-30,STB01881,Student Branch,Stevens Institute of Tech,,83,1,Yes,No,Partial,Not Met
+2026-12-30,STB12051,Student Branch,Suffolk Univ,,2,0,No,No,Not Met,Not Met
+2026-12-30,STB03912,Student Branch,Suny-Alfred State College,,0,1,No,Yes,Not Met,Not Met
+2026-12-30,STB01901,Student Branch,Syracuse University,,33,2,Yes,No,Met,Not Met
+2026-12-30,STB01602,Student Branch,Technical Career Institutes (TCI),,0,0,No,No,Not Met,Not Met
+2026-12-30,STB01291,Student Branch,The City College of New York,,96,3,Yes,Yes,Met,Met
+2026-12-30,STB79011,Student Branch,The College of New Jersey,,84,2,Yes,No,Met,Not Met
+2026-12-30,STB60227843,Student Branch,The Roux Institute at Northeastern University,,9,1,No,No,Met,Not Met
+2026-12-30,STB05721,Student Branch,Trinity College,,6,1,No,No,Met,Not Met
+2026-12-30,STB02031,Student Branch,Tufts University,,54,1,Yes,No,Partial,Not Met
+2026-12-30,STB06131,Student Branch,U S Coast Guard Academy,,18,1,Yes,No,Not Met,Not Met
+2026-12-30,STB04451,Student Branch,U S Military Academy West Point,,19,1,Yes,No,Partial,Not Met
+2026-12-30,STB02061,Student Branch,Union College,,9,0,No,No,Not Met,Not Met
+2026-12-30,STB03461,Student Branch,Univ Of Massachusetts Dartmouth,,27,1,Yes,No,Partial,Not Met
+2026-12-30,STB01041,Student Branch,Univ of Massachusetts-Amherst,,123,1,Yes,No,Not Met,Not Met
+2026-12-30,STB01261,Student Branch,Univ of New Hampshire,,15,1,Yes,No,Not Met,Not Met
+2026-12-30,STB01621,Student Branch,Univ of Rhode Island,,39,1,Yes,No,Partial,Not Met
+2026-12-30,STB00451,Student Branch,University of Connecticut,,72,1,Yes,No,Not Met,Not Met
+2026-12-30,STB03731,Student Branch,University of Hartford,,12,1,Yes,No,Not Met,Not Met
+2026-12-30,STB00961,Student Branch,University of Maine,,36,2,Yes,No,Met,Not Met
+2026-12-30,STB00941,Student Branch,University of Massachusetts-Lowell,,80,1,Yes,No,Not Met,Not Met
+2026-12-30,STB03821,Student Branch,University of New Haven,,10,0,No,No,Partial,Not Met
+2026-12-30,STB01641,Student Branch,University of Rochester,,70,3,Yes,Yes,Met,Met
+2026-12-30,STB02161,Student Branch,University of Vermont,,33,2,Yes,Yes,Partial,Not Met
+2026-12-30,STB02922,Student Branch,Vaughn College of Aeronautics & Tech,,4,0,No,No,Partial,Not Met
+2026-12-30,STB06982,Student Branch,Vermont Technical College,,1,0,No,No,Not Met,Not Met
+2026-12-30,STB02262,Student Branch,Wentworth Inst of Tech,,32,2,Yes,No,Met,Not Met
+2026-12-30,STB06631,Student Branch,Western New England College,,5,0,No,No,Not Met,Not Met
+2026-12-30,STB02321,Student Branch,Worcester Polytechnic Inst(WPI),,140,2,Yes,No,Met,Not Met
+2026-12-30,STB02351,Student Branch,Yale University,,59,1,Yes,No,Not Met,Not Met
+2026-12-30,SBC10471,Student Branch Chapter,Benjamin Franklin Institute of Technology,PE31,0,0,No,No,Partial,Not Met
+2026-12-30,SBC04071,Student Branch Chapter,Boston Univ,C16,7,1,Yes,No,Not Met,Not Met
+2026-12-30,SBC04071A,Student Branch Chapter,Boston Univ,EMB18,3,0,No,No,Not Met,Not Met
+2026-12-30,SBC04071B,Student Branch Chapter,Boston Univ,PHO36,9,2,Yes,No,Met,Not Met
+2026-12-30,SBC00161,Student Branch Chapter,Bridgeport Univ Of,C16,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC00241,Student Branch Chapter,Buffalo Univ At Suny/Ab,C16,1,0,No,No,Not Met,Not Met
+2026-12-30,SBC00241B,Student Branch Chapter,Buffalo Univ At Suny/Ab,PE31,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC00241A,Student Branch Chapter,Buffalo Univ At Suny/Ab,RA24,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC10071A,Student Branch Chapter,Central Connecticut State University,RA24,0,0,No,No,Partial,Not Met
+2026-12-30,SBC10071B,Student Branch Chapter,Central Connecticut State University,AP03,1,1,No,No,Met,Not Met
+2026-12-30,SBC00391,Student Branch Chapter,Clarkson University,PE31,10,1,Yes,No,Partial,Not Met
+2026-12-30,SBC00441,Student Branch Chapter,Columbia Univ,C16,8,1,Yes,No,Not Met,Not Met
+2026-12-30,SBC00441B,Student Branch Chapter,Columbia Univ,EMB18,4,0,No,No,Partial,Not Met
+2026-12-30,SBC00461,Student Branch Chapter,Cooper Union,C16,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC00471A,Student Branch Chapter,Cornell University,MTT17,14,2,Yes,No,Met,Not Met
+2026-12-30,SBC00471,Student Branch Chapter,Cornell University,SSC37,7,1,Yes,No,Not Met,Not Met
+2026-12-30,SBC00481,Student Branch Chapter,Dartmouth College,EMB18,0,2,No,Yes,Met,Not Met
+2026-12-30,SBC00591,Student Branch Chapter,Fairleigh Dickinson University,SYSC45/AP03/CIS11,9,2,Yes,No,Met,Not Met
+2026-12-30,SBC00681A,Student Branch Chapter,Hofstra Univ,C16,1,0,No,No,Not Met,Not Met
+2026-12-30,SBC10451A,Student Branch Chapter,Long Island University-Brooklyn Campus,SMC28/C16,8,2,Yes,Yes,Partial,Not Met
+2026-12-30,SBC0103C,Student Branch Chapter,Massachusetts Institute of Technology,C16,9,1,Yes,No,Not Met,Not Met
+2026-12-30,SBC0103D,Student Branch Chapter,Massachusetts Institute of Technology,PEL35,6,1,Yes,No,Partial,Not Met
+2026-12-30,SBC0103B,Student Branch Chapter,Massachusetts Institute of Technology,PHO36,2,0,No,No,Not Met,Not Met
+2026-12-30,SBC0103A,Student Branch Chapter,Massachusetts Institute of Technology,SP01,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC02761A,Student Branch Chapter,Merrimack College,PE31,0,0,No,No,Partial,Not Met
+2026-12-30,SBC21201,Student Branch Chapter,Montclair State Univ,AP03,21,3,Yes,Yes,Met,Met
+2026-12-30,SBC01241,Student Branch Chapter,New Jersey Institute of Technology,C16,8,1,Yes,No,Partial,Not Met
+2026-12-30,SBC01241A,Student Branch Chapter,New Jersey Institute of Technology,EMB18,5,0,No,No,Partial,Not Met
+2026-12-30,SBC01241C,Student Branch Chapter,New Jersey Institute of Technology,GRS29,1,0,No,No,Not Met,Not Met
+2026-12-30,SBC01241B,Student Branch Chapter,New Jersey Institute of Technology,RA24,7,1,Yes,No,Not Met,Not Met
+2026-12-30,SBC01241D,Student Branch Chapter,New Jersey Institute of Technology,AP03,96,3,Yes,Yes,Met,Met
+2026-12-30,SBC03892,Student Branch Chapter,New York City College Of Tech,RA24,18,1,Yes,No,Partial,Not Met
+2026-12-30,SBC00201,Student Branch Chapter,New York University Tandon School of Eng,C16,4,0,No,No,Not Met,Not Met
+2026-12-30,SBC0135A,Student Branch Chapter,Northeastern University,AP03/ED15/MAG33/MTT17,15,1,Yes,No,Not Met,Not Met
+2026-12-30,SBC01351,Student Branch Chapter,Northeastern University,PE31,5,1,No,No,Met,Not Met
+2026-12-30,SBC01371,Student Branch Chapter,Norwich Univ,C16,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC0161A,Student Branch Chapter,Rensselaer Polytechnic Institute,C16,8,1,Yes,No,Not Met,Not Met
+2026-12-30,SBC0161G,Student Branch Chapter,Rensselaer Polytechnic Institute,PE31,3,1,No,No,Met,Not Met
+2026-12-30,SBC0161D,Student Branch Chapter,Rensselaer Polytechnic Institute,RA24,1,0,No,No,Not Met,Not Met
+2026-12-30,SBC0161F,Student Branch Chapter,Rensselaer Polytechnic Institute,SMC28,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC0161B,Student Branch Chapter,Rensselaer Polytechnic Institute,COM19,4,0,No,No,Not Met,Not Met
+2026-12-30,SBC0161E,Student Branch Chapter,Rensselaer Polytechnic Institute,CS23,3,0,No,No,Not Met,Not Met
+2026-12-30,SBC0161H,Student Branch Chapter,Rensselaer Polytechnic Institute,EP21/ED15,16,2,Yes,Yes,Partial,Not Met
+2026-12-30,SBC0161C,Student Branch Chapter,Rensselaer Polytechnic Institute,SP01,5,0,No,No,Partial,Not Met
+2026-12-30,SBC20351,Student Branch Chapter,Rochester Institute of Technology,C16,10,1,Yes,No,Not Met,Not Met
+2026-12-30,SBC01681A,Student Branch Chapter,Rutgers University,AP03,51,2,Yes,No,Met,Not Met
+2026-12-30,SBC98521,Student Branch Chapter,SUNY Buffalo State University,PE31,16,3,Yes,Yes,Met,Met
+2026-12-30,SBC14411,Student Branch Chapter,State Univ of New York At Binghamton,C16,1,0,No,No,Not Met,Not Met
+2026-12-30,SBC14411B,Student Branch Chapter,State Univ of New York At Binghamton,EP21,3,0,No,No,Partial,Not Met
+2026-12-30,SBC14411A,Student Branch Chapter,State Univ of New York At Binghamton,PE31,7,3,Yes,Yes,Met,Met
+2026-12-30,SBC01881,Student Branch Chapter,Stevens Institute of Tech,AP03,3,1,No,No,Met,Not Met
+2026-12-30,SBC12051A,Student Branch Chapter,Suffolk Univ,"ersity, PE31",0,0,No,No,Partial,Not Met
+2026-12-30,SBC01901,Student Branch Chapter,Syracuse University,C16,1,0,No,No,Not Met,Not Met
+2026-12-30,SBC01602,Student Branch Chapter,Technical Career Institutes (TCI),C16,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC01291,Student Branch Chapter,The City College of New York,Com19,3,0,No,No,Not Met,Not Met
+2026-12-30,SBC01291A,Student Branch Chapter,The City College of New York,"IA34,PE31,PEL35",11,3,Yes,Yes,Met,Met
+2026-12-30,SBC05721,Student Branch Chapter,Trinity College,RA24,0,0,No,No,Partial,Not Met
+2026-12-30,SBC02031A,Student Branch Chapter,Tufts University,PE31,2,0,No,No,Not Met,Not Met
+2026-12-30,SBC04451,Student Branch Chapter,U S Military Academy West Point,C16,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC03461,Student Branch Chapter,Univ Of Massachusetts Dartmouth,C16,2,0,No,No,Not Met,Not Met
+2026-12-30,SBC01041,Student Branch Chapter,Univ of Massachusetts-Amherst,C16,11,1,Yes,No,Not Met,Not Met
+2026-12-30,SBC01041A,Student Branch Chapter,Univ of Massachusetts-Amherst,PE31,3,0,No,No,Not Met,Not Met
+2026-12-30,SBC01621A,Student Branch Chapter,Univ of Rhode Island,EMB18,6,1,Yes,No,Not Met,Not Met
+2026-12-30,SBC00451D,Student Branch Chapter,University of Connecticut,CS23,4,0,No,No,Not Met,Not Met
+2026-12-30,SBC00451B,Student Branch Chapter,University of Connecticut,"PEL35,PE31",9,1,Yes,No,Partial,Not Met
+2026-12-30,SBC00961A,Student Branch Chapter,University of Maine,PE31,4,0,No,No,Not Met,Not Met
+2026-12-30,SBC00941,Student Branch Chapter,University of Massachusetts-Lowell,C16,3,0,No,No,Not Met,Not Met
+2026-12-30,SBC00941A,Student Branch Chapter,University of Massachusetts-Lowell,PE31,2,0,No,No,Not Met,Not Met
+2026-12-30,SBC02922,Student Branch Chapter,Vaughn College of Aeronautics & Tech,C16,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC02262,Student Branch Chapter,Wentworth Inst of Tech,PE31,2,1,No,No,Met,Not Met
+2026-12-30,SBC06631,Student Branch Chapter,Western New England College,RL07,0,0,No,No,Partial,Not Met
+2026-12-30,SBC02321,Student Branch Chapter,Worcester Polytechnic Inst(WPI),RA24,22,2,Yes,No,Met,Not Met
+2026-12-30,SBC02321A,Student Branch Chapter,Worcester Polytechnic Inst(WPI),SSC37,15,3,Yes,Yes,Met,Met

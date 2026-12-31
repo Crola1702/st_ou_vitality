@@ -1,7 +1,7 @@
-Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality,Annual Plan Year,Annual Plan
-Shandong University,STB05151,Student Branch,Shandong University,,337,12,Yes,0,,0,4,No,Yes,Yes,,Yes,No,No,No,Met,2/3,Not Met,2027,Not submitted
-University of Jinan,STB03227,Student Branch,University of Jinan,,10,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met,2027,Not submitted
-"Shandong University,ED15",SBC05151D,Student Branch Chapter,Shandong University,ED15,9,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met,,
-"Shandong University,IA34",SBC05151A,Student Branch Chapter,Shandong University,IA34,5,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met,,
-"Shandong University,PE31",SBC05151B,Student Branch Chapter,Shandong University,PE31,123,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met,,
-"Shandong University,PEL35",SBC05151C,Student Branch Chapter,Shandong University,PEL35,27,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met,,
+Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality
+Shandong University,STB05151,Student Branch,Shandong University,,338,12,Yes,0,,0,4,No,Yes,Yes,,Yes,No,No,No,Met,2/3,Not Met
+University of Jinan,STB03227,Student Branch,University of Jinan,,10,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
+"Shandong University,ED15",SBC05151D,Student Branch Chapter,Shandong University,ED15,9,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"Shandong University,IA34",SBC05151A,Student Branch Chapter,Shandong University,IA34,5,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
+"Shandong University,PE31",SBC05151B,Student Branch Chapter,Shandong University,PE31,123,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Shandong University,PEL35",SBC05151C,Student Branch Chapter,Shandong University,PEL35,27,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met

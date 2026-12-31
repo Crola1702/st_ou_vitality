@@ -99,14 +99,25 @@
   .filter-row { align-items: center; }
   .type-filter { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 0.88rem; color: var(--text-primary); }
   .type-filter label { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
-  .plan-toggle { display: inline-flex; align-items: center; gap: 5px; font-size: 0.88rem; color: var(--text-primary); cursor: pointer; }
-  body:not(.show-plan) .plan-col { display: none; }
   .export-view-btn {
     margin-left: auto; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--text-primary);
     background: var(--text-primary); color: var(--page-plane); font: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer;
   }
   .export-view-btn:hover { opacity: 0.88; }
   @media (max-width: 720px) { .export-view-btn { margin-left: 0; } }
+
+  .notice {
+    position: fixed; right: 20px; bottom: 20px; z-index: 10; width: min(360px, calc(100vw - 40px)); padding: 16px 18px;
+    border: 1px solid var(--border); border-radius: 12px; background: var(--surface-1); color: var(--text-primary);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35); font-size: 0.9rem; line-height: 1.4;
+  }
+  .notice[hidden] { display: none; }
+  .notice strong { display: block; padding-right: 24px; }
+  .notice p { margin: 6px 0 12px; color: var(--text-secondary); font-size: 0.85rem; }
+  .notice button { font: inherit; color: var(--text-primary); cursor: pointer; }
+  .notice-open { padding: 7px 14px; border: 1px solid var(--text-primary); border-radius: 8px; background: none; font-weight: 600; }
+  .notice-close { position: absolute; top: 8px; right: 10px; padding: 2px 8px; border: 0; background: none; }
+  @media print { .notice { display: none; } }
 
   /* "Export current view" dialog: themed like the rest of the dashboard. */
   .export-dialog {
@@ -343,9 +354,9 @@
 <body>
 <div class="viz-root">
   <div class="container">
-    <p class="byline"><a href="https://www.linkedin.com/in/cristobalarroyo/" target="_blank" rel="noopener">By Cristóbal Arroyo</a> <a href="https://github.com/Crola1702/st_ou_vitality" target="_blank" rel="noopener">See on GitHub</a> <span class="generated-at">Generated at 2026-12-21 09:33 -05</span></p>
+    <p class="byline"><a href="https://www.linkedin.com/in/cristobalarroyo/" target="_blank" rel="noopener">By Cristóbal Arroyo</a> <a href="https://github.com/Crola1702/st_ou_vitality" target="_blank" rel="noopener">See on GitHub</a> <span class="generated-at">Generated at 2026-12-30 19:28 -05</span></p>
     <h1>IEEE Student OU Vitality: Las Vegas Section</h1>
-    <p class="subtitle">Generated from local vTools exports. Events source: IEEE_vTools_Events_All.csv.</p>
+    <p class="subtitle">Vitality 2026. Generated from local vTools exports. Events source: IEEE_vTools_Events_All.csv.</p>
     <div class="scope-nav"><a href="../../index.html">← All regions</a> <a href="../index.html">Western USA - Region 6</a> <select id="scope-select" aria-label="Section" onchange="location.href=this.value"><option value="../alaska-section/index.html">Alaska Section</option><option value="../albuquerque-section/index.html">Albuquerque Section</option><option value="../boise-section/index.html">Boise Section</option><option value="../central-coast-section/index.html">Central Coast Section</option><option value="../central-montana-section/index.html">Central Montana Section</option><option value="../central-washington-section/index.html">Central Washington Section</option><option value="../china-lake-bakersfield-section/index.html">China Lake-Bakersfield Section</option><option value="../coastal-los-angeles-section/index.html">Coastal Los Angeles Section</option><option value="../eastern-idaho-section/index.html">Eastern Idaho Section</option><option value="../foothill-section/index.html">Foothill Section</option><option value="../fort-huachuca-section/index.html">Fort Huachuca Section</option><option value="../hawaii-section/index.html">Hawaii Section</option><option value="../las-vegas-section/index.html" selected>Las Vegas Section</option><option value="../metropolitan-los-angeles-section/index.html">Metropolitan Los Angeles Section</option><option value="../northern-nevada-section/index.html">Northern Nevada Section</option><option value="../oakland-east-bay-section/index.html">Oakland-East Bay Section</option><option value="../orange-county-section/index.html">Orange County Section</option><option value="../oregon-section/index.html">Oregon Section</option><option value="../palouse-section/index.html">Palouse Section</option><option value="../phoenix-section/index.html">Phoenix Section</option><option value="../richland-section/index.html">Richland Section</option><option value="../sacramento-valley-section/index.html">Sacramento Valley Section</option><option value="../san-diego-section/index.html">San Diego Section</option><option value="../san-fernando-valley-section/index.html">San Fernando Valley Section</option><option value="../san-francisco-section/index.html">San Francisco Section</option><option value="../santa-clara-valley-section/index.html">Santa Clara Valley Section</option><option value="../seattle-section/index.html">Seattle Section</option><option value="../spokane-section/index.html">Spokane Section</option><option value="../tucson-section/index.html">Tucson Section</option><option value="../utah-section/index.html">Utah Section</option><option value="../western-montana-section/index.html">Western Montana Section</option></select></div>
 
     <details class="resources">
@@ -401,10 +412,10 @@
         <option value="">All Societies</option>
         
       </select>
-      <select id="status-filter" aria-label="Vitality">
-        <option value="">Any vitality</option>
-        <option value="met">Meeting full vitality</option>
-        <option value="notmet">Not meeting it</option>
+      <select id="status-filter" aria-label="Requirements">
+        <option value="">Any status</option>
+        <option value="met">Meeting all requirements</option>
+        <option value="notmet">Not meeting them all</option>
         <option value="one">Missing one requirement</option>
         <option value="two">Missing two or more</option>
       </select>
@@ -413,7 +424,6 @@
         <label><input type="checkbox" value="chapter" checked> Chapters</label>
         <label><input type="checkbox" value="ag" checked> Affinity Groups</label>
       </span>
-      <label class="plan-toggle"><input type="checkbox" id="plan-toggle"> Show Annual Plan 2027</label>
       <button type="button" class="export-view-btn" id="export-view-btn">Export current view</button>
     </div>
 
@@ -439,10 +449,11 @@
       </form>
     </dialog>
 
+
     <div class="member-summary">
       <div class="tile" id="members-stb">
           <div class="tile-label">Student Branch Members</div>
-          <div class="tile-value" data-sum="35">35</div>
+          <div class="tile-value" data-sum="38">38</div>
         </div>
 <div class="tile" id="members-sbc">
           <div class="tile-label">Student Branch Chapter Members</div>
@@ -467,19 +478,19 @@
           <h2>Student Branch <span class="req-note">(≥12 members, ≥4 events; Chair &amp; Counselor required)</span></h2>
           <div class="table-wrap">
           <table id="table-stb">
-            <thead><tr><th>Unit Name</th><th>SPO ID</th><th class="sortable" onclick="sortByMembers('table-stb', this)" data-dir="desc">Members <span class="sort-arrow">▼</span></th><th>Events</th><th>Officers</th><th>Requirements Met</th><th class="plan-col">Annual Plan 2027</th></tr></thead>
+            <thead><tr><th>Unit Name</th><th>SPO ID</th><th class="sortable" onclick="sortByMembers('table-stb', this)" data-dir="desc">Members <span class="sort-arrow">▼</span></th><th>Events</th><th>Officers</th><th>Requirements Met</th></tr></thead>
             <tbody>
-              <tr class="ou-row" data-name="university of nevada-las vegas" data-spoid="stb24041" data-university="university of nevada-las vegas" data-society="" data-members="35" data-type="branch" data-req="2" data-section="Las Vegas Section" data-council="Region 6 - No Council">
+              <tr class="ou-row" data-name="university of nevada-las vegas" data-spoid="stb24041" data-university="university of nevada-las vegas" data-society="" data-members="38" data-type="branch" data-req="2" data-section="Las Vegas Section" data-council="Region 6 - No Council">
                   <td class="name-cell">University of Nevada-Las Vegas</td>
                   <td class="mono">STB24041</td>
-                  <td><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>35</span></td>
+                  <td><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>38</span></td>
                   <td class="clickable" onclick="toggleRow('ev-1')"><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>3 ▸</span></td>
                   <td class="clickable" onclick="toggleRow('of-1')"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Met ▸</span></td>
-                  <td><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>2/3 · Partial</span></td><td class="plan-col"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Not submitted</span></td>
+                  <td><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>2/3 · Partial</span></td>
                 </tr>
-                <tr class="detail-row" id="ev-1" style="display:none"><td colspan="7"><div class="detail-panel">Reported general events: <strong>3</strong> &nbsp;&middot;&nbsp; Reported technical events (informational): <strong>0</strong> &nbsp;&middot;&nbsp; Required: &ge; 4 reported events, any category</div></td></tr>
-                <tr class="detail-row" id="of-1" style="display:none"><td colspan="7"><div class="detail-panel"><div class="chip-row"><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Chair</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Counselor</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Vice Chair</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Secretary</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Treasurer</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Webmaster</span><span class="chip-tag">optional</span></span></div></div></td></tr>
-              <tr class="filtered-empty" hidden><td colspan="7" class="empty">No units match the current filters.</td></tr>
+                <tr class="detail-row" id="ev-1" style="display:none"><td colspan="6"><div class="detail-panel">Reported general events: <strong>3</strong> &nbsp;&middot;&nbsp; Reported technical events (informational): <strong>0</strong> &nbsp;&middot;&nbsp; Required: &ge; 4 reported events, any category</div></td></tr>
+                <tr class="detail-row" id="of-1" style="display:none"><td colspan="6"><div class="detail-panel"><div class="chip-row"><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Chair</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Counselor</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Vice Chair</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Secretary</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Treasurer</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Webmaster</span><span class="chip-tag">optional</span></span></div></div></td></tr>
+              <tr class="filtered-empty" hidden><td colspan="6" class="empty">No units match the current filters.</td></tr>
             </tbody>
           </table>
           </div>
@@ -519,7 +530,7 @@
         <div class="table-wrap">
         <table id="table-quick-wins">
           <thead><tr><th>Unit Name</th><th>Type</th><th>SPO ID</th><th>Missing</th><th>Detail</th></tr></thead>
-          <tbody><tr class="ou-row" data-name="university of nevada-las vegas" data-spoid="stb24041" data-university="university of nevada-las vegas" data-society="" data-members="35" data-type="branch" data-req="2" data-section="Las Vegas Section" data-council="Region 6 - No Council">
+          <tbody><tr class="ou-row" data-name="university of nevada-las vegas" data-spoid="stb24041" data-university="university of nevada-las vegas" data-society="" data-members="38" data-type="branch" data-req="2" data-section="Las Vegas Section" data-council="Region 6 - No Council">
               <td class="name-cell">University of Nevada-Las Vegas</td>
               <td>Student Branch</td>
               <td class="mono">STB24041</td>
@@ -530,6 +541,7 @@
         </div>
         
     </div>
+
 
     <div id="tab-by-group" class="tab-panel" hidden>
       <p class="req-note">Share of units at full vitality (all 3 requirements), grouped by the chosen filter. Follows the filters above.</p>
@@ -544,7 +556,7 @@
       <p class="empty">No history yet — place Member Detail View.csv in the project directory and re-run the script on a later date to start building this trend.</p>
 
       <h3 class="trend-heading">OU Vitality</h3>
-      <p class="req-note">% of OUs meeting full vitality (3/3) over time, by type. Builds up as you re-run the script — currently 3 dates recorded.</p>
+      <p class="req-note">% of OUs meeting full vitality (3/3) during 2026, by type. Builds up as you re-run the script — currently 4 dates recorded.</p>
       
         <div class="trend-card">
           <div class="trend-legend"><span class="legend-item"><span class="legend-swatch" style="background:var(--series-1)"></span>Student Branch</span><span class="legend-item"><span class="legend-swatch" style="background:var(--series-2)"></span>Chapter</span><span class="legend-item"><span class="legend-swatch" style="background:var(--series-3)"></span>Affinity Group</span></div>
@@ -571,7 +583,7 @@
       <span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Partial</span> = only one present &nbsp;
       <span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Not Met</span> = neither present.
       In the detail panel, required officer chips (Chair, Counselor/Advisor) show red when missing; optional officer chips (Vice Chair, Secretary, Treasurer, Webmaster) show yellow when missing.
-      Event counts include events co-hosted with other OUs, from 2026 onward, excluding cancelled events.
+      Event counts include events co-hosted with other OUs, held in 2026, excluding cancelled events.
       Only <strong>reported</strong> events (post-event report submitted in vTools) count toward the Events requirement; unreported events appear as a "+N unreported" note and in the Events detail panel, but don't count until reported.
     </footer>
   </div>
@@ -587,8 +599,6 @@
   const sectionSelect = document.getElementById('section-filter');
   const statusSelect = document.getElementById('status-filter');
   const typeBoxes = Array.from(document.querySelectorAll('#type-filter input'));
-  // Only when the page has annual plan data; shows the Student Branch table's extra column.
-  const planToggle = document.getElementById('plan-toggle');
   const memberSlugByTable = { 'table-stb': 'stb', 'table-sbc': 'sbc', 'table-sba': 'sba' };
   const typeOfTable = { 'table-stb': 'branch', 'table-sbc': 'chapter', 'table-sba': 'ag' };
   const universityToSocieties = {};
@@ -649,18 +659,19 @@
   }
 
   function applyFilters() {
-    document.body.classList.toggle('show-plan', !!(planToggle && planToggle.checked));
     const sums = { stb: 0, sbc: 0, sba: 0 };
     const counts = { branch: [0, 0], chapter: [0, 0], ag: [0, 0] };  // [met, total]
 
     document.querySelectorAll('table').forEach(table => {
       const slug = memberSlugByTable[table.id];
       let shown = 0;
+      let met = 0;
       table.querySelectorAll('.ou-row').forEach(row => {
         const match = rowMatches(row);
         row.style.display = match ? '' : 'none';
         if (match) {
           shown++;
+          if (row.dataset.req === '3') met++;
           if (slug) sums[slug] += parseInt(row.dataset.members, 10) || 0;
           if (typeOfTable[table.id]) {
             counts[row.dataset.type][1]++;
@@ -676,9 +687,12 @@
       });
       const empty = table.querySelector('.filtered-empty');
       if (empty) empty.hidden = shown > 0 || !table.querySelector('.ou-row');
-      if (table.id === 'table-quick-wins') {
-        const badge = document.querySelector('.tab-btn[data-tab="quick-wins"] .tab-badge');
+      if (table.id === 'table-quick-wins' || table.id.startsWith('table-rebate-wins-')) {
+        const badge = document.querySelector(`.tab-btn[data-tab="${table.id.slice('table-'.length)}"] .tab-badge`);
         if (badge) badge.textContent = shown;
+      }
+      if (table.id.startsWith('table-rebates-')) {
+        table.closest('.tab-panel').querySelector('.rebate-count').textContent = `${met} of ${shown}`;
       }
     });
 
@@ -715,7 +729,6 @@
     if (societySelect.value) params.set('society', societySelect.value);
     if (statusSelect.value) params.set('status', statusSelect.value);
     if (selectedTypes().length !== typeBoxes.length) params.set('types', selectedTypes().join(','));
-    if (planToggle && planToggle.checked) params.set('plan', '1');
     const qs = params.toString();
     history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
 
@@ -740,7 +753,6 @@
     if (params.has('university')) universitySelect.value = params.get('university');
     if (params.has('society')) societySelect.value = params.get('society');
     if (params.has('status')) statusSelect.value = params.get('status');
-    if (planToggle) planToggle.checked = params.get('plan') === '1';
     if (params.has('types')) {
       const want = params.get('types').split(',');
       if (typeBoxes.some(b => want.includes(b.value))) typeBoxes.forEach(b => { b.checked = want.includes(b.value); });
@@ -752,7 +764,6 @@
   societySelect.addEventListener('change', () => { refineFilterOptions(); applyFilters(); });
   [councilSelect, sectionSelect].forEach(sel => sel && sel.addEventListener('change', () => { refineFilterOptions(); applyFilters(); }));
   statusSelect.addEventListener('change', applyFilters);
-  if (planToggle) planToggle.addEventListener('change', applyFilters);
   typeBoxes.forEach(b => b.addEventListener('change', () => {
     if (!typeBoxes.some(x => x.checked)) b.checked = true;  // keep at least one type
     applyFilters();
@@ -850,7 +861,36 @@
     if (name === 'trends') { renderTrendChart(); renderSocietyTrendChart(); renderGradeBarChart(); }
   }
 
-  const trendData = {"dates": ["2026-11-13", "2026-11-27", "2026-12-21"], "series": {"Student Branch": [0.0, 0.0, 0.0], "Student Branch Chapter": [null, null, null], "Affinity Group": [null, null, null]}};
+  // "Do you want to see the rebates?" notification: leaves after 20 seconds
+  // (waiting while the pointer or focus is on it). Comes back on later visits
+  // until it is answered or closed, or the rebate's 15 March deadline passes;
+  // never on an archived year's pages (/2026/...).
+  const rebatePopup = document.getElementById('rebate-popup');
+  if (rebatePopup) {
+    const year = rebatePopup.dataset.year;
+    const key = `rebate-popup-${year}`;
+    let seen = false;
+    try { seen = !!localStorage.getItem(key); } catch (e) { /* storage blocked: just show it */ }
+    let timer;
+    const wait = () => { clearTimeout(timer); timer = setTimeout(() => { rebatePopup.hidden = true; }, 20000); };
+    const answer = () => {
+      clearTimeout(timer);
+      rebatePopup.hidden = true;
+      try { localStorage.setItem(key, '1'); } catch (e) { /* asks again next visit */ }
+    };
+    ['mouseenter', 'focusin'].forEach(type => rebatePopup.addEventListener(type, () => clearTimeout(timer)));
+    ['mouseleave', 'focusout'].forEach(type => rebatePopup.addEventListener(type, wait));
+    rebatePopup.querySelector('.notice-close').addEventListener('click', answer);
+    rebatePopup.querySelector('.notice-open').addEventListener('click', () => {
+      showTab(`rebates-${year}`);
+      document.querySelector('.tabs').scrollIntoView();
+      answer();
+    });
+    const closed = new Date() >= new Date(Number(year), 2, 16);
+    if (!seen && !closed && !/\/20\d\d\//.test(location.pathname)) { rebatePopup.hidden = false; wait(); }
+  }
+
+  const trendData = {"dates": ["2026-11-13", "2026-11-27", "2026-12-21", "2026-12-30"], "series": {"Student Branch": [0.0, 0.0, 0.0, 0.0], "Student Branch Chapter": [null, null, null, null], "Affinity Group": [null, null, null, null]}};
   const trendSeriesDefs = [["Student Branch", "var(--series-1)", "Student Branch"], ["Student Branch Chapter", "var(--series-2)", "Chapter"], ["Affinity Group", "var(--series-3)", "Affinity Group"]];
   const societyTrendData = {"dates": [], "series": {}, "labels": {}, "default_codes": []};
   const societyAllDefs = [];
@@ -1280,7 +1320,7 @@
   }
 </script>
 <!-- "Export current view": the visible rows, in their on-screen order, as PDFs / CSV / print. -->
-<script id="export-data" type="application/json">{"scope":"Las Vegas Section","generated":"2026-12-21","colors":{"3":"#0ca30c","2":"#fab219","1":"#ec835a","0":"#d03b3b"},"ous":[{"n":"University of Nevada-Las Vegas","id":"STB24041","t":"branch","u":"University of Nevada-Las Vegas","s":"","sd":"","se":"Las Vegas Section","co":"Region 6 - No Council","m":35,"mm":12,"mo":true,"e":3,"em":4,"eo":false,"tech":false,"ch":true,"r2":"Counselor","cn":true,"rq":2,"ok":false,"miss":["Reported events 3/4"],"pl":"Not submitted"}]}</script>
+<script id="export-data" type="application/json">{"scope":"Las Vegas Section","generated":"2026-12-30","colors":{"3":"#0ca30c","2":"#fab219","1":"#ec835a","0":"#d03b3b"},"ous":[{"n":"University of Nevada-Las Vegas","id":"STB24041","t":"branch","u":"University of Nevada-Las Vegas","s":"","sd":"","se":"Las Vegas Section","co":"Region 6 - No Council","m":38,"mm":12,"mo":true,"e":3,"em":4,"eo":false,"tech":false,"ch":true,"r2":"Counselor","cn":true,"rq":2,"ok":false,"miss":["Reported events 3/4"]}]}</script>
 <div id="export-pages" class="export-pages" aria-hidden="true"></div>
 <script>
 // Batch PDF export for the dashboard's "Export current view". Inlined by
@@ -2056,19 +2096,16 @@
   });
   window.addEventListener('afterprint', () => document.body.classList.remove('printing-export'));
 
-  // Header + one array per OU, shared by the CSV and .xlsx downloads. The
-  // Annual Plan column follows the page's checkbox, like the on-screen table.
+  // Header + one array per OU, shared by the CSV and .xlsx downloads.
   function tableRows(opts) {
     const grouped = opts.group !== 'none';
-    const withPlan = document.body.classList.contains('show-plan');
     const cols = [...(grouped ? [GROUP[opts.group]] : []), 'Unit Name', 'SPO ID', 'Unit Type', 'University', 'Society', 'Section', 'Council',
       'Member Count', 'Members Required', 'Events (Reported)', 'Events Required', 'Chair', 'Counselor / Advisor',
-      'Requirements Met', 'Overall Vitality', 'Missing',
-      ...(withPlan ? [document.querySelector('th.plan-col').textContent] : [])];
+      'Requirements Met', 'Overall Vitality', 'Missing'];
     const rows = [cols];
     makeGroups(viewRecords(), opts).forEach(g => g.ous.forEach(o => {
       rows.push([...(grouped ? [g.title] : []), o.n, o.id, TYPE_NAME[o.t], o.u, o.s, o.se, o.co, o.m, o.mm, o.e, o.em,
-        o.ch ? 'Yes' : 'No', o.cn ? 'Yes' : 'No', `${o.rq}/3`, o.ok ? 'Met' : 'Not Met', o.miss.join('; '), ...(withPlan ? [o.pl || ''] : [])]);
+        o.ch ? 'Yes' : 'No', o.cn ? 'Yes' : 'No', `${o.rq}/3`, o.ok ? 'Met' : 'Not Met', o.miss.join('; ')]);
     }));
     return rows;
   }

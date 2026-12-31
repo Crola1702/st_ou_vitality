@@ -142,3 +142,50 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-21,SBC00251A,Student Branch Chapter,Saint Joseph University School of Engineering,C16,4,1,No,Yes,Not Met,Not Met
 2026-12-21,SBC17831A,Student Branch Chapter,University of Balamand,C16,5,2,No,Yes,Met,Not Met
 2026-12-21,SBC17831,Student Branch Chapter,University of Balamand,PE31,1,1,No,Yes,Partial,Not Met
+2026-12-30,SBA05101S,Affinity Group,American University of Beirut,SIGHT,0,0,No,No,Not Met,Not Met
+2026-12-30,SBA05101,Affinity Group,American University of Beirut,WIE,273,2,Yes,Yes,Not Met,Not Met
+2026-12-30,SBA60219658,Affinity Group,American University of Technology,WIE,12,2,Yes,No,Met,Not Met
+2026-12-30,SBA16581S,Affinity Group,Beirut Arab University,SB SIGHT,2,1,No,No,Met,Not Met
+2026-12-30,SBA16581,Affinity Group,Beirut Arab University,WIE,39,3,Yes,Yes,Met,Met
+2026-12-30,SBA60231,Affinity Group,Lebanese American University,WIE,36,3,Yes,Yes,Met,Met
+2026-12-30,SBA61091,Affinity Group,Notre Dame University-Lebanon,WIE,3,0,No,No,Not Met,Not Met
+2026-12-30,SBA06091,Affinity Group,Rafik Hariri University,WIE,27,2,Yes,Yes,Not Met,Not Met
+2026-12-30,SBA17831,Affinity Group,University of Balamand,WIE,4,0,No,No,Not Met,Not Met
+2026-12-30,STB60114049,Student Branch,Al Maaref University,,29,3,Yes,Yes,Met,Met
+2026-12-30,STB05101,Student Branch,American University of Beirut,,297,3,Yes,Yes,Met,Met
+2026-12-30,STB07191,Student Branch,American University of Science and Technology,,283,3,Yes,Yes,Met,Met
+2026-12-30,STB60219658,Student Branch,American University of Technology,,39,3,Yes,Yes,Met,Met
+2026-12-30,STB10149,Student Branch,Antonine University,,59,3,Yes,Yes,Met,Met
+2026-12-30,STB60034401,Student Branch,Arab Open University - Lebanon,,0,0,No,No,Not Met,Not Met
+2026-12-30,STB19001,Student Branch,"Arts, Sciences and Technology Univ. in Lebanon",,2,0,No,No,Not Met,Not Met
+2026-12-30,STB16581,Student Branch,Beirut Arab University,,220,3,Yes,Yes,Met,Met
+2026-12-30,STB14007,Student Branch,Beirut Arab University - Tripoli,,74,3,Yes,Yes,Met,Met
+2026-12-30,STB20128,Student Branch,City University,,65,3,Yes,Yes,Met,Met
+2026-12-30,STB16941,Student Branch,Holy Spirit University of Kaslik,,116,3,Yes,Yes,Met,Met
+2026-12-30,STB18521,Student Branch,Islamic University of Lebanon,,67,2,Yes,No,Met,Not Met
+2026-12-30,STB60231,Student Branch,Lebanese American University,,120,3,Yes,Yes,Met,Met
+2026-12-30,STB17891,Student Branch,Lebanese International University,,36,2,Yes,No,Met,Not Met
+2026-12-30,STB64288,Student Branch,Lebanese University - Faculty of Sciences,,27,3,Yes,Yes,Met,Met
+2026-12-30,STB17911,Student Branch,Lebanese University - Tripoli,,64,3,Yes,Yes,Met,Met
+2026-12-30,STB13851,Student Branch,Lebanese University Faculty of Engineering-Hadath,,16,2,Yes,No,Met,Not Met
+2026-12-30,STB05361,Student Branch,Lebanese University Faculty of Engineering-Roumieh,,30,3,Yes,Yes,Met,Met
+2026-12-30,STB60235669,Student Branch,Lebanese University-Faculty of Technology,,17,2,Yes,No,Met,Not Met
+2026-12-30,STB61091,Student Branch,Notre Dame University-Lebanon,,28,2,Yes,No,Met,Not Met
+2026-12-30,STB60209966,Student Branch,Phoenicia University,,23,2,Yes,Yes,Partial,Not Met
+2026-12-30,STB06091,Student Branch,Rafik Hariri University,,53,3,Yes,Yes,Met,Met
+2026-12-30,STB00251,Student Branch,Saint Joseph University School of Engineering,,60,3,Yes,Yes,Met,Met
+2026-12-30,STB17831,Student Branch,University of Balamand,,84,3,Yes,Yes,Met,Met
+2026-12-30,STB60217957,Student Branch,University La Sagessee,,85,3,Yes,Yes,Met,Met
+2026-12-30,SBC05101B,Student Branch Chapter,American University of Beirut,EMB18,2,0,No,No,Not Met,Not Met
+2026-12-30,SBC05101A,Student Branch Chapter,American University of Beirut,RA24,0,0,No,No,Partial,Not Met
+2026-12-30,SBC071911,Student Branch Chapter,American University of Science and Technology,EMB018,4,0,No,No,Not Met,Not Met
+2026-12-30,SBC16941A,Student Branch Chapter,Holy Spirit University of Kaslik,EMB18,33,1,Yes,No,Partial,Not Met
+2026-12-30,SBC16941,Student Branch Chapter,Holy Spirit University of Kaslik,PE31,29,3,Yes,Yes,Met,Met
+2026-12-30,SBC16941B,Student Branch Chapter,Holy Spirit University of Kaslik,COM19,24,3,Yes,Yes,Met,Met
+2026-12-30,SBC13851,Student Branch Chapter,Lebanese University Faculty of Engineering-Hadath,COM19,0,0,No,No,Partial,Not Met
+2026-12-30,SBC60209966,Student Branch Chapter,Phoenicia University,C16,12,2,Yes,No,Met,Not Met
+2026-12-30,SBC06091,Student Branch Chapter,Rafik Hariri University,EMB18,35,2,Yes,Yes,Not Met,Not Met
+2026-12-30,SBC06091A,Student Branch Chapter,Rafik Hariri University,CIS11,6,3,Yes,Yes,Met,Met
+2026-12-30,SBC00251A,Student Branch Chapter,Saint Joseph University School of Engineering,C16,4,1,No,Yes,Not Met,Not Met
+2026-12-30,SBC17831A,Student Branch Chapter,University of Balamand,C16,5,2,No,Yes,Met,Not Met
+2026-12-30,SBC17831,Student Branch Chapter,University of Balamand,PE31,1,1,No,Yes,Partial,Not Met

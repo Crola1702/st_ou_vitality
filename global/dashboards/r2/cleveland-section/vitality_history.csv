@@ -11,3 +11,7 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-21,STB00321,Student Branch,Case Western Reserve University,,91,1,Yes,No,Partial,Not Met
 2026-12-21,STB00601,Student Branch,Cleveland State University,,37,1,Yes,No,Partial,Not Met
 2026-12-21,SBC00321,Student Branch Chapter,Case Western Reserve University,C16,6,1,Yes,No,Not Met,Not Met
+2026-12-30,SBA00601,Affinity Group,Cleveland State University,WIE,5,1,No,Yes,Partial,Not Met
+2026-12-30,STB00321,Student Branch,Case Western Reserve University,,91,2,Yes,No,Met,Not Met
+2026-12-30,STB00601,Student Branch,Cleveland State University,,37,1,Yes,No,Partial,Not Met
+2026-12-30,SBC00321,Student Branch Chapter,Case Western Reserve University,C16,6,1,Yes,No,Not Met,Not Met

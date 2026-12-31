@@ -1,16 +1,17 @@
-Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality,Annual Plan Year,Annual Plan
-Abilene Christian Univ,STB2523143,Student Branch,Abilene Christian Univ,,14,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met,2027,Not submitted
-Tarleton State Univ,STB61711,Student Branch,Tarleton State Univ,,13,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met,2027,Not submitted
-Texas Christian Univ,STB03341,Student Branch,Texas Christian Univ,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met,2027,Not submitted
-University of North Texas,STB12641,Student Branch,University of North Texas,,180,12,Yes,19,,2,4,Yes,No,Yes,,No,No,Yes,No,Partial,2/3,Not Met,2027,Not submitted
-University of Texas-Arlington,STB03841,Student Branch,University of Texas-Arlington,,288,12,Yes,42,,7,4,Yes,Yes,Yes,,No,Yes,Yes,Yes,Met,3/3,Met,2027,"Submitted, signed by Counselor"
-"Texas Christian Univ,C16",SBC03341,Student Branch Chapter,Texas Christian Univ,C16,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met,,
-"University of North Texas,C16",SBC12641B,Student Branch Chapter,University of North Texas,C16,17,6,Yes,16,2,2,2,Yes,No,,Yes,No,No,No,No,Partial,2/3,Not Met,,
-"University of North Texas,EMB18",SBC12641C,Student Branch Chapter,University of North Texas,EMB18,8,6,Yes,15,2,2,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met,,
-"University of North Texas,RA24",SBC12641,Student Branch Chapter,University of North Texas,RA24,10,6,Yes,16,2,2,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met,,
-"University of North Texas,SP01",SBC12641A,Student Branch Chapter,University of North Texas,SP01,5,6,No,16,2,2,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met,,
-"University of Texas-Arlington,C16",SBC03841,Student Branch Chapter,University of Texas-Arlington,C16,20,6,Yes,4,2,2,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met,,
-"University of Texas-Arlington,EMB18",SBC03841D,Student Branch Chapter,University of Texas-Arlington,EMB18,24,6,Yes,11,5,6,2,Yes,Yes,,Yes,Yes,No,Yes,Yes,Met,3/3,Met,,
-"University of Texas-Arlington,GRS29",SBC03841B,Student Branch Chapter,University of Texas-Arlington,GRS29,49,6,Yes,14,2,2,2,Yes,No,,Yes,No,No,No,No,Partial,2/3,Not Met,,
-"University of Texas-Arlington,IA34",SBC03841A,Student Branch Chapter,University of Texas-Arlington,IA34,3,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met,,
-"University of Texas-Arlington,PE31",SBC03841C,Student Branch Chapter,University of Texas-Arlington,PE31,58,6,Yes,38,2,8,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met,,
+Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality
+Abilene Christian Univ,STB2523143,Student Branch,Abilene Christian Univ,,14,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
+Tarleton State Univ,STB61711,Student Branch,Tarleton State Univ,,13,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
+Texas Christian Univ,STB03341,Student Branch,Texas Christian Univ,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
+University of North Texas,STB12641,Student Branch,University of North Texas,,180,12,Yes,19,,2,4,Yes,No,Yes,,No,No,Yes,No,Partial,2/3,Not Met
+University of Texas-Arlington,STB03841,Student Branch,University of Texas-Arlington,,287,12,Yes,42,,7,4,Yes,Yes,Yes,,No,Yes,Yes,Yes,Met,3/3,Met
+"Texas Christian Univ,C16",SBC03341,Student Branch Chapter,Texas Christian Univ,C16,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"University of North Texas,C16",SBC12641B,Student Branch Chapter,University of North Texas,C16,17,6,Yes,16,2,2,2,Yes,No,,Yes,No,No,No,No,Partial,2/3,Not Met
+"University of North Texas,EMB18",SBC12641C,Student Branch Chapter,University of North Texas,EMB18,8,6,Yes,15,2,2,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
+"University of North Texas,RA24",SBC12641,Student Branch Chapter,University of North Texas,RA24,10,6,Yes,16,2,2,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
+"University of North Texas,SP01",SBC12641A,Student Branch Chapter,University of North Texas,SP01,5,6,No,16,2,2,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"University of Texas-Arlington,C16",SBC03841,Student Branch Chapter,University of Texas-Arlington,C16,20,6,Yes,4,2,2,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
+"University of Texas-Arlington,EMB18",SBC03841D,Student Branch Chapter,University of Texas-Arlington,EMB18,24,6,Yes,11,5,6,2,Yes,Yes,,Yes,Yes,No,Yes,Yes,Met,3/3,Met
+"University of Texas-Arlington,GRS29",SBC03841B,Student Branch Chapter,University of Texas-Arlington,GRS29,49,6,Yes,14,2,2,2,Yes,No,,Yes,No,No,No,No,Partial,2/3,Not Met
+"University of Texas-Arlington,IA34",SBC03841A,Student Branch Chapter,University of Texas-Arlington,IA34,3,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
+"University of Texas-Arlington,PE31",SBC03841C,Student Branch Chapter,University of Texas-Arlington,PE31,58,6,Yes,38,2,8,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"University of Texas-Arlington,SMC28",SBC03841E,Student Branch Chapter,University of Texas-Arlington,SMC28,5,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met

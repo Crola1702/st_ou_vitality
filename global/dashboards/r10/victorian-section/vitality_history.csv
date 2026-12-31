@@ -68,3 +68,26 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-21,SBC03061A,Student Branch Chapter,Royal Melbourne Institute of Technology,IA34,5,1,No,No,Met,Not Met
 2026-12-21,SBC06001,Student Branch Chapter,University of Melbourne,IA34,2,0,No,No,Not Met,Not Met
 2026-12-21,SBC05961,Student Branch Chapter,University of Tasmania,IA34,5,2,No,Yes,Met,Not Met
+2026-12-30,SBA08611,Affinity Group,La Trobe University,WIE,0,0,No,No,Not Met,Not Met
+2026-12-30,SBA06371,Affinity Group,Monash University,WIE,1,0,No,No,Not Met,Not Met
+2026-12-30,SBA03061,Affinity Group,Royal Melbourne Institute of Technology,WIE,4,0,No,No,Partial,Not Met
+2026-12-30,SBA06001,Affinity Group,University of Melbourne,WIE,8,3,Yes,Yes,Met,Met
+2026-12-30,STB15171,Student Branch,Deakin University,,63,3,Yes,Yes,Met,Met
+2026-12-30,STB10177,Student Branch,Federation University Australia,,13,3,Yes,Yes,Met,Met
+2026-12-30,STB08611,Student Branch,La Trobe University,,25,3,Yes,Yes,Met,Met
+2026-12-30,STB06371,Student Branch,Monash University,,98,2,Yes,Yes,Partial,Not Met
+2026-12-30,STB03061,Student Branch,Royal Melbourne Institute of Technology,,71,2,Yes,No,Met,Not Met
+2026-12-30,STB11111,Student Branch,Swinburne University of Technology,,26,3,Yes,Yes,Met,Met
+2026-12-30,STB06001,Student Branch,University of Melbourne,,90,3,Yes,Yes,Met,Met
+2026-12-30,STB05961,Student Branch,University of Tasmania,,9,2,No,Yes,Met,Not Met
+2026-12-30,STB01461,Student Branch,Victoria University,,3,0,No,No,Partial,Not Met
+2026-12-30,SBC15171A,Student Branch Chapter,Deakin University,IA34,9,1,Yes,No,Partial,Not Met
+2026-12-30,SBC08611,Student Branch Chapter,La Trobe University,C16,4,0,No,No,Not Met,Not Met
+2026-12-30,SBC08611A,Student Branch Chapter,La Trobe University,IA34,3,0,No,No,Not Met,Not Met
+2026-12-30,SBC08611B,Student Branch Chapter,La Trobe University,IE13,7,2,Yes,Yes,Partial,Not Met
+2026-12-30,SBC06371B,Student Branch Chapter,Monash University,GRS29,8,3,Yes,Yes,Met,Met
+2026-12-30,SBC06371A,Student Branch Chapter,Monash University,PE31,13,1,Yes,No,Partial,Not Met
+2026-12-30,SBC03061B,Student Branch Chapter,Royal Melbourne Institute of Technology,COM19,1,1,No,No,Met,Not Met
+2026-12-30,SBC03061A,Student Branch Chapter,Royal Melbourne Institute of Technology,IA34,5,1,No,No,Met,Not Met
+2026-12-30,SBC06001,Student Branch Chapter,University of Melbourne,IA34,2,0,No,No,Not Met,Not Met
+2026-12-30,SBC05961,Student Branch Chapter,University of Tasmania,IA34,5,2,No,Yes,Met,Not Met

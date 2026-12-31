@@ -154,3 +154,54 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-21,SBC02881A,Student Branch Chapter,University of Lille,SSC37,1,0,No,No,Partial,Not Met
 2026-12-21,SBC64381A,Student Branch Chapter,University of Picardie Jules Verne,IA34,0,0,No,No,Not Met,Not Met
 2026-12-21,SBC40247902,Student Branch Chapter,University of Rennes,AP03/MTT17,12,3,Yes,Yes,Met,Met
+2026-12-30,SBA64264,Affinity Group,Universite Paris-Saclay,WIE,15,3,Yes,Yes,Met,Met
+2026-12-30,SBA02881,Affinity Group,University of Lille,WIE,2,1,No,Yes,Partial,Not Met
+2026-12-30,SBA40247902,Affinity Group,University of Rennes,WIE,9,3,Yes,Yes,Met,Met
+2026-12-30,STB64630,Student Branch,Ecole Polytechnique,,40,3,Yes,Yes,Met,Met
+2026-12-30,STB66001,Student Branch,Eurecom Institut,,7,0,No,No,Partial,Not Met
+2026-12-30,STB09711,Student Branch,Grenoble Alpes University,,46,2,Yes,No,Met,Not Met
+2026-12-30,STB62561,Student Branch,IMT-Atlantique,,23,1,Yes,No,Not Met,Not Met
+2026-12-30,STB60108042,Student Branch,INSA Centre Val de Loire,,11,1,No,No,Met,Not Met
+2026-12-30,STB10034,Student Branch,Inst Superieur de l'aeronautique et de l'Espace,,13,2,Yes,No,Met,Not Met
+2026-12-30,STB65921,Student Branch,Institut Mines Telecom - Telecom SudParis,,4,0,No,No,Not Met,Not Met
+2026-12-30,STB06661,Student Branch,Institut Superieur d'Electronique de Paris,,7,0,No,No,Partial,Not Met
+2026-12-30,STB11699,Student Branch,Jean Monnet University,,5,1,No,No,Met,Not Met
+2026-12-30,STB05391,Student Branch,Sorbonne University,,36,1,Yes,No,Not Met,Not Met
+2026-12-30,STB08231,Student Branch,Institut Mines Telecom - Telecom Paris,,16,1,Yes,No,Partial,Not Met
+2026-12-30,STB12551,Student Branch,University of Technology of Belfort-Montbeliard,,4,0,No,No,Not Met,Not Met
+2026-12-30,STB64264,Student Branch,Universite Paris-Saclay,,92,3,Yes,Yes,Met,Met
+2026-12-30,STB17521,Student Branch,Universite de Limoges,,5,0,No,No,Partial,Not Met
+2026-12-30,STB15361,Student Branch,University of Bordeaux,,44,3,Yes,Yes,Met,Met
+2026-12-30,STB18341,Student Branch,University of Franche-Comte,,3,1,No,No,Met,Not Met
+2026-12-30,STB02881,Student Branch,University of Lille,,17,2,Yes,No,Met,Not Met
+2026-12-30,STB60094858,Student Branch,University of Lorraine,,36,3,Yes,Yes,Met,Met
+2026-12-30,STB64381,Student Branch,University of Picardie Jules Verne,,5,0,No,No,Not Met,Not Met
+2026-12-30,STB08421,Student Branch,University of Reims Champagne-Ardenne,,2,0,No,No,Not Met,Not Met
+2026-12-30,STB40247902,Student Branch,University of Rennes,,28,3,Yes,Yes,Met,Met
+2026-12-30,STB40298158,Student Branch,University of Technology of Troyes,,5,0,No,No,Not Met,Not Met
+2026-12-30,STB99741,Student Branch,University of Toulouse,,8,0,No,No,Partial,Not Met
+2026-12-30,SBC09711A,Student Branch Chapter,Grenoble Alpes University,CAS04,3,1,No,No,Met,Not Met
+2026-12-30,SBC09711,Student Branch Chapter,Grenoble Alpes University,MTT17,6,2,Yes,No,Met,Not Met
+2026-12-30,SBC10034A,Student Branch Chapter,Inst Superieur de l'aeronautique et de l'Espace,AES10,1,0,No,No,Not Met,Not Met
+2026-12-30,SBC10034B,Student Branch Chapter,Inst Superieur de l'aeronautique et de l'Espace,IA34,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC10034,Student Branch Chapter,Inst Superieur de l'aeronautique et de l'Espace,NPS05,1,0,No,No,Partial,Not Met
+2026-12-30,SBC11699,Student Branch Chapter,Jean Monnet University,NPS05,3,0,No,No,Partial,Not Met
+2026-12-30,SBC12551A,Student Branch Chapter,University of Technology of Belfort-Montbeliard,IA34,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC64264,Student Branch Chapter,Universite Paris-Saclay,COM19,12,3,Yes,Yes,Met,Met
+2026-12-30,SBC64264A,Student Branch Chapter,Universite Paris-Saclay,PE31,9,2,Yes,No,Met,Not Met
+2026-12-30,SBC15361H,Student Branch Chapter,University of Bordeaux,AES10,4,1,No,Yes,Partial,Not Met
+2026-12-30,SBC15361B,Student Branch Chapter,University of Bordeaux,AP03,13,2,Yes,Yes,Partial,Not Met
+2026-12-30,SBC15361C,Student Branch Chapter,University of Bordeaux,CAS04,11,2,Yes,Yes,Partial,Not Met
+2026-12-30,SBC15361I,Student Branch Chapter,University of Bordeaux,CS23,4,1,No,Yes,Not Met,Not Met
+2026-12-30,SBC15361F,Student Branch Chapter,University of Bordeaux,EMB18,0,1,No,Yes,Not Met,Not Met
+2026-12-30,SBC15361D,Student Branch Chapter,University of Bordeaux,IM09,4,2,No,Yes,Met,Not Met
+2026-12-30,SBC15361A,Student Branch Chapter,University of Bordeaux,MTT17,13,2,Yes,Yes,Partial,Not Met
+2026-12-30,SBC15361G,Student Branch Chapter,University of Bordeaux,SP01,4,2,No,Yes,Met,Not Met
+2026-12-30,SBC15361E,Student Branch Chapter,University of Bordeaux,SSC37,11,2,Yes,Yes,Partial,Not Met
+2026-12-30,SBC18341B,Student Branch Chapter,University of Franche-Comte,RA24,1,0,No,No,Not Met,Not Met
+2026-12-30,SBC18341A,Student Branch Chapter,University of Franche-Comte,UFFC20,0,0,No,No,Partial,Not Met
+2026-12-30,SBC02881,Student Branch Chapter,University of Lille,CAS04,1,0,No,No,Partial,Not Met
+2026-12-30,SBC02881B,Student Branch Chapter,University of Lille,CIS11,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC02881A,Student Branch Chapter,University of Lille,SSC37,1,0,No,No,Partial,Not Met
+2026-12-30,SBC64381A,Student Branch Chapter,University of Picardie Jules Verne,IA34,0,0,No,No,Not Met,Not Met
+2026-12-30,SBC40247902,Student Branch Chapter,University of Rennes,AP03/MTT17,12,3,Yes,Yes,Met,Met

@@ -26,3 +26,12 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-21,SBC00991D,Student Branch Chapter,University of Manitoba,GRS29,10,3,Yes,Yes,Met,Met
 2026-12-21,SBC00991B,Student Branch Chapter,University of Manitoba,IA34,1,0,No,No,Partial,Not Met
 2026-12-21,SBC00991C,Student Branch Chapter,University of Manitoba,IA34/PEL35/PE31,9,1,Yes,No,Partial,Not Met
+2026-12-30,SBA05982,Affinity Group,RRC Polytech,WIE,0,0,No,No,Not Met,Not Met
+2026-12-30,STB92001,Student Branch,Lakehead University,,42,1,Yes,No,Partial,Not Met
+2026-12-30,STB05982,Student Branch,RRC Polytech,,4,0,No,No,Not Met,Not Met
+2026-12-30,STB00991,Student Branch,University of Manitoba,,126,2,Yes,No,Met,Not Met
+2026-12-30,SBC00991,Student Branch Chapter,University of Manitoba,C16,2,0,No,No,Not Met,Not Met
+2026-12-30,SBC00991A,Student Branch Chapter,University of Manitoba,EMB18,2,0,No,No,Not Met,Not Met
+2026-12-30,SBC00991D,Student Branch Chapter,University of Manitoba,GRS29,10,3,Yes,Yes,Met,Met
+2026-12-30,SBC00991B,Student Branch Chapter,University of Manitoba,IA34,1,0,No,No,Partial,Not Met
+2026-12-30,SBC00991C,Student Branch Chapter,University of Manitoba,IA34/PEL35/PE31,10,1,Yes,No,Partial,Not Met
