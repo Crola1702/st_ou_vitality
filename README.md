@@ -79,12 +79,15 @@ least 4 reported events held in the previous year, Chair and Counselor, and the
 year's Annual Plan submitted. It is separate from vitality and is not part of
 "Export current view". From 1 November to 15 March each run refreshes
 `rebates_<year>.csv` (no personal data), so events reported late still count;
-from January on, the member counts stay at December's last run. The tab shows
+from January on, the member counts stay at December's last run, so run it on 31
+December (`./run_all.sh` and `./run_all.sh --global`). Without a file saved
+before 1 January there is no tab for that year. Student Branches created from 1
+January on don't apply for that year's rebate and are not listed. The tab shows
 the rebate of the dashboard's own `VITALITY_YEAR`, so in November and December
 the next one is saved but not shown yet. After 15 March the tab keeps showing
-the last saved file. A run without that year's Annual Plans
-(`global/data/Annual Plans.csv`, fetched by `./run_all.sh`) also leaves the
-saved file as it was. Until 15 March a 20-second notification offers the tab
+the last saved file. Without that year's Annual Plans
+(`global/data/Annual Plans.csv`, fetched by `./run_all.sh`), runs until 31
+December still save the member counts, and later ones leave the file as it was. Until 15 March a 20-second notification offers the tab
 on each visit, until the visitor opens or closes it.
 
 **Rebate Quick Wins** lists the Student Branches one requirement away from that
@@ -364,22 +367,10 @@ Chair/Counselor emails (Chapters and Affinity Groups), which specific requiremen
 missing, and a ready-to-use deduped recipient list. **This file contains
 personal data and is git-ignored — never commit it.**
 
-To actually send the revitalization email:
-
-1. Import `ou_outreach/ou_outreach.csv` into a Google Sheet, on a
-   tab named `Outreach`.
-2. Open `ou_outreach/ou_outreach_email.gs` in this repo, copy it
-   into Extensions → Apps Script on that Sheet.
-3. Set `RESPONSE_DEADLINE_TEXT` (and optionally `GUIDE_DRIVE_FILE_ID` for
-   an attachment) at the top of the script.
-4. Run `sendOutreachEmails()` with `DRY_RUN = true` first and check the
-   logs, then set `DRY_RUN = false` and run again to send for real. The
-   closure notice in the email goes only to Chapters.
-
-The script is idempotent (it stamps a "Sent At" column so re-runs don't
-double-send) and skips OUs with zero contactable officers — those
-need manual follow-up. See the comment block at the top of the `.gs` file
-for full setup details and Gmail sending-quota notes.
+The Apps Script that sends the email from a Google Sheet was handed off and
+is no longer kept in this repo. It reads this CSV from a tab named `Outreach`,
+so keep the column names stable. OUs with zero contactable officers need manual
+follow-up.
 
 ## Officer succession & term limits
 

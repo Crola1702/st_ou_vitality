@@ -12,6 +12,7 @@ generate_vitality_report.py.
 """
 from __future__ import annotations
 
+import re
 import shutil
 import sys
 from datetime import datetime
@@ -48,6 +49,11 @@ def close_year(base: Path, year: int) -> None:
     for source, name in PAGES.items():
         copy = shutil.copytree if (base / source).is_dir() else shutil.copy2
         copy(base / source, site_tmp / name)
+    # The copies sit one folder deeper, so their links to earlier years need one more "../".
+    for page in ("index.html", "beta_r9/index.html", "beta_global/index.html"):
+        path = site_tmp / page
+        text = path.read_text(encoding="utf-8")
+        path.write_text(re.sub(r"Past years: .*", lambda m: m[0].replace('href="', 'href="../'), text), encoding="utf-8")
     for folder in RAW_DIRS:
         (raw_tmp / folder).mkdir(parents=True, exist_ok=True)
         for file in (base / folder).glob("*.csv"):

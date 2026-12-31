@@ -105,11 +105,32 @@ class RebatesTest(unittest.TestCase):
         one.officers = set()
         self.assertEqual(self.update(2027, 3, 16)[2027]["STB1"], row)
 
-    def test_failed_plans_fetch_keeps_the_saved_rows(self):
-        before = self.update(2026, 12, 30)
+    def test_failed_plans_fetch_still_saves_december_members(self):
+        self.update(2026, 12, 30)
         for ou in self.units.values():
             ou.annual_plan = ou.annual_plan_year = ""
-        self.assertEqual(self.update(2026, 12, 31), before)
+        self.units["STB1"].member_count = 13
+        saved = self.update(2026, 12, 31)
+        row = saved[2027]["STB1"]
+        self.assertEqual((row["Members"], row["Annual Plan"][:9], row["Eligible"]), ("13", "Submitted", "Yes"))
+        self.assertEqual(self.update(2027, 1, 2), saved)  # from January the file stays as it was
+
+    def test_branch_missing_from_a_january_run_keeps_december_members(self):
+        self.update(2026, 12, 31)
+        one = self.units.pop("STB1")
+        self.assertEqual(self.update(2027, 1, 10)[2027]["STB1"]["Members"], "30")
+        one.member_count = 9
+        self.units["STB1"] = one
+        self.assertEqual(self.update(2027, 1, 11)[2027]["STB1"]["Members"], "30")
+
+    def test_branches_created_from_january_do_not_apply(self):
+        self.update(2026, 12, 31)
+        self.units["STB3"] = gvr.OU("New", "STB3", "Student Branch", "U3", 40)
+        self.assertEqual(set(self.update(2027, 1, 1)[2027]), {"STB1", "STB2"})
+
+    def test_without_a_december_file_nothing_is_guessed(self):
+        self.assertEqual(self.update(2027, 1, 1), {})
+        self.assertFalse((self.tmp / "rebates_2027.csv").exists())
 
     def test_next_rebate_is_saved_but_shown_only_in_its_own_year(self):
         with mock.patch.object(gvr, "VITALITY_YEAR", 2026):
@@ -168,6 +189,26 @@ class CloseYearTest(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 close_year.close_year(base, 2026)
             self.assertEqual((base / "2026/index.html").read_text(), "vitality_dashboard.html")
+
+    def test_past_years_links_work_from_inside_the_archive(self):
+        with tempfile.TemporaryDirectory() as d:
+            base = Path(d)
+            (base / "2026").mkdir()
+            for source, prefix, page in (("vitality_dashboard.html", "", "index.html"),
+                                         ("r9/dashboards/index.html", "../", "beta_r9/index.html"),
+                                         ("global/dashboards/index.html", "../", "beta_global/index.html")):
+                (base / source).parent.mkdir(parents=True, exist_ok=True)
+                with mock.patch.object(gvr, "BASE_DIR", base):
+                    (base / source).write_text(gvr.past_years_html(prefix, page) + '\n<a href="x.csv">x</a>')
+            for source in ("vitality_report.csv", "university_report.html", "society_report.html"):
+                (base / source).write_text("")
+            close_year.close_year(base, 2027)
+            for page in ("index.html", "beta_r9/index.html", "beta_global/index.html"):
+                archived = base / "2027" / page
+                text = archived.read_text()
+                href = text.split('href="')[1].split('"')[0]
+                self.assertEqual((archived.parent / href).resolve(), (base / "2026" / page).resolve())
+                self.assertIn('href="x.csv"', text)
 
     def test_missing_page_archives_nothing(self):
         with tempfile.TemporaryDirectory() as d:

@@ -12,7 +12,9 @@ version since this project doesn't cut releases.
   Student Branches qualify for the rebate, from 31 December members, the
   previous year's reported events, Chair and Counselor, and the submitted
   Annual Plan. It refreshes until 15 March and then stays as it was;
-  `rebates_<year>.csv` holds the data. Each dashboard shows only the rebate of
+  `rebates_<year>.csv` holds the data. Members are never updated after 31
+  December, and Student Branches created from 1 January on don't apply for
+  that year. Each dashboard shows only the rebate of
   its own vitality year; the next one is saved from 1 November and shown once
   `VITALITY_YEAR` moves on. Until the deadline, a notification
   offers the tab for 20 seconds and explains how it differs from vitality.
@@ -35,9 +37,8 @@ version since this project doesn't cut releases.
   Chapters), each checked against its own thresholds. The list is
   `ou_outreach.csv`, with `OU Name`, `OU Type`, `OU SPO ID`, `Events` and
   `Officer Contacts` columns replacing the `Chapter ...` ones.
-- The outreach email names the OU and its type, keeps the closure notice for
-  Chapters only, and refuses to send while the response deadline is not set,
-  a column is missing or an OU type is unknown.
+- The Apps Script that sends the outreach email was handed off and is no longer
+  kept in this repo.
 
 ## 2026-12-21
 

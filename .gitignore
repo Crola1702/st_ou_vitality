@@ -15,6 +15,8 @@ global/data/
 
 # Generated outreach lists contain officer names/emails — also PII, never commit.
 ou_outreach/ou_outreach.csv
+# Handed off; only a local copy may remain.
+ou_outreach/ou_outreach_email.gs
 # Old name of the file above; clones may still hold a copy.
 chapter_outreach/
 officer_terms/officer_terms.csv

@@ -478,16 +478,16 @@ def evaluate_rebate(members: int, events: int, chair: bool, counselor: bool, ann
     return {**met, "requirements_met": sum(met.values()), "eligible": all(met.values())}
 
 
-def rebate_row(ou: OU, year: int, members: int, updated: date) -> dict:
+def rebate_row(ou: OU, year: int, members: int, annual_plan: str, updated: date) -> dict:
     events, unreported = ou.events_by_year.get(year - 1, (0, 0))
     chair, counselor = "Chair" in ou.officers, "Counselor" in ou.officers
-    result = evaluate_rebate(members, events, chair, counselor, ou.annual_plan)
+    result = evaluate_rebate(members, events, chair, counselor, annual_plan)
     return {
         "SPO ID": ou.spoid, "University": ou.university, "Section": ou.section, "Members": members,
         "Events": events, "Events Unreported": unreported,
         "Chair": "Yes" if chair else "No", "Counselor": "Yes" if counselor else "No",
         **{role: "Yes" if role in ou.officers else "No" for role in OPTIONAL_OFFICERS},
-        "Annual Plan": ou.annual_plan, "Requirements Met": f"{result['requirements_met']}/4",
+        "Annual Plan": annual_plan, "Requirements Met": f"{result['requirements_met']}/4",
         "Eligible": "Yes" if result["eligible"] else "No", "Updated": updated.isoformat(),
     }
 
@@ -505,24 +505,33 @@ def update_rebates(units: list[OU], out_dir: Path, today: date | None = None) ->
     """Refresh out_dir/rebates_<year>.csv while that rebate is open, then read
     back the one the dashboards show, VITALITY_YEAR's: {year: {spoid: row}},
     empty without a file. In November and December the open rebate is the next
-    year's: saved (its members count as of 31 December) but not shown yet.
-    Once it closes, or when a run has no Annual Plan data for it, the file
-    stays as it was."""
+    year's: saved but not shown yet.
+
+    Members count as of 31 December: every run until then refreshes them, even
+    without Annual Plan data, and none does afterwards. A branch first seen
+    from 1 January on doesn't apply for that year. Branches missing from a run
+    keep their row. Once the rebate closes, or in a January to March run
+    without Annual Plan data, the file stays as it was."""
     today = today or date.today()
     year = open_rebate_year(today)
     branches = [ou for ou in units if ou.ou_type == "Student Branch"]
-    if year and year >= REBATE_FIRST_YEAR and any(ou.annual_plan_year == str(year) for ou in branches):
+    has_plans = any(ou.annual_plan_year == str(year) for ou in branches)
+    if year and year >= REBATE_FIRST_YEAR and (has_plans or today.year < year):
         path = out_dir / f"rebates_{year}.csv"
         stored = read_rebates(path)
-        if today.year == year and not stored:
-            print(f"WARNING: no {path.name} from before 1 January; using today's member counts instead of 31 December's.")
-        rows = []
+        rows = dict(stored)
         for ou in branches:
-            # Members count as of 31 December, so January runs keep December's number.
-            members = int(stored[ou.spoid]["Members"]) if today.year == year and ou.spoid in stored else ou.member_count
-            rows.append(rebate_row(ou, year, members, today))
-        out_dir.mkdir(parents=True, exist_ok=True)
-        write_rebates(path, rows)
+            saved = stored.get(ou.spoid)
+            if today.year == year and not saved:
+                continue  # created after 31 December
+            members = int(saved["Members"]) if today.year == year else ou.member_count
+            plan = ou.annual_plan if has_plans else (saved or {}).get("Annual Plan", "")
+            rows[ou.spoid] = rebate_row(ou, year, members, plan, today)
+        if rows:
+            out_dir.mkdir(parents=True, exist_ok=True)
+            write_rebates(path, list(rows.values()))
+        elif branches:
+            print(f"WARNING: {path} was not saved before 1 January, so 31 December's members are unknown: no Rebates {year} tab.")
     shown = read_rebates(out_dir / f"rebates_{VITALITY_YEAR}.csv")
     return {VITALITY_YEAR: shown} if shown else {}
 

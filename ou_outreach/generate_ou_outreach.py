@@ -13,8 +13,8 @@ For every such OU, collects:
     STB/SBC to join on)
 
 and writes `ou_outreach.csv`, meant to be imported into a Google Sheet
-and consumed by the Apps Script in `ou_outreach_email.gs`, which sends
-the revitalization email to each OU's recipient list.
+and consumed by the Apps Script that sends the revitalization email to
+each OU's recipient list (handed off, no longer kept in this repo).
 
 This file contains personal data (names, emails) and MUST stay
 git-ignored (see .gitignore).
