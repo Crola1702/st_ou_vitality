@@ -1,5 +1,5 @@
 Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality
-"Dedan Kimathi University of Technology,WIE",SBA60210474,Affinity Group,Dedan Kimathi University of Technology,WIE,38,6,Yes,15,,5,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Dedan Kimathi University of Technology,WIE",SBA60210474,Affinity Group,Dedan Kimathi University of Technology,WIE,39,6,Yes,15,,5,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 Jomo Kenyatta Univ of Agriculture & Tech SIGHT,SBA10128S,Affinity Group,Jomo Kenyatta University of Agriculture & Tech,SIGHT,32,6,Yes,4,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Jomo Kenyatta Univ of Agriculture & Tech,WIE",SBA10128,Affinity Group,Jomo Kenyatta University of Agriculture & Tech,WIE,20,6,Yes,8,,1,2,Yes,Yes,,No,Yes,No,No,No,Partial,2/3,Not Met
 Kenyatta University SB SIGHT,SBA11560S,Affinity Group,Kenyatta University,SB SIGHT,42,6,Yes,6,,2,2,Yes,Yes,,No,No,Yes,No,No,Partial,2/3,Not Met
@@ -18,7 +18,7 @@ University of Eldoret SB SIGHT,SBA60104095S,Affinity Group,University of Eldoret
 "University of Eldoret,WIE",SBA60104095,Affinity Group,University of Eldoret,WIE,17,6,Yes,2,,1,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "University of Nairobi,WIE",SBA10110,Affinity Group,University of Nairobi,WIE,13,6,Yes,1,,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 Co-operative University of Kenya,STB60225827,Student Branch,Co-operative University of Kenya,,30,12,Yes,13,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Dedan Kimathi University of Technology,STB60210474,Student Branch,Dedan Kimathi University of Technology,,110,12,Yes,36,,14,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Dedan Kimathi University of Technology,STB60210474,Student Branch,Dedan Kimathi University of Technology,,111,12,Yes,36,,14,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Jomo Kenyatta Univ of Agriculture & Tech,STB10128,Student Branch,Jomo Kenyatta University of Agriculture & Tech,,72,12,Yes,16,,4,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Kenyatta University,STB11560,Student Branch,Kenyatta University,,136,12,Yes,10,,11,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Masinde Muliro University of Science & Technology,STB10163,Student Branch,Masinde Muliro University of Science & Technology,,17,12,Yes,10,,4,4,Yes,Yes,No,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
@@ -35,12 +35,12 @@ United States International University Africa,STB45894110,Student Branch,United 
 University of Eldoret,STB60104095,Student Branch,University of Eldoret,,23,12,Yes,4,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 University of Nairobi,STB10110,Student Branch,University of Nairobi,,69,12,Yes,0,,3,4,No,Yes,Yes,,Yes,No,No,Yes,Met,2/3,Not Met
 "Co-operative University of Kenya,IE13",SBC60225827,Student Branch Chapter,Co-operative University of Kenya,IE13,0,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
-"Dedan Kimathi University of Tech,PH036",SBC60210474A,Student Branch Chapter,Dedan Kimathi University of Technology,PH036,3,6,No,8,1,2,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,0/3,Not Met
-"Dedan Kimathi University of Technology,AP03",SBC60210474C,Student Branch Chapter,Dedan Kimathi University of Technology,AP03,46,6,Yes,24,6,5,2,Yes,Yes,,No,Yes,Yes,No,Yes,Partial,2/3,Not Met
-"Dedan Kimathi University of Technology,C16",SBC60210474E,Student Branch Chapter,Dedan Kimathi University of Technology,C16,29,6,Yes,12,3,6,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
+"Dedan Kimathi University of Tech,PH036",SBC60210474A,Student Branch Chapter,Dedan Kimathi University of Technology,PH036,4,6,No,8,1,2,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,0/3,Not Met
+"Dedan Kimathi University of Technology,AP03",SBC60210474C,Student Branch Chapter,Dedan Kimathi University of Technology,AP03,47,6,Yes,24,6,5,2,Yes,Yes,,No,Yes,Yes,No,Yes,Partial,2/3,Not Met
+"Dedan Kimathi University of Technology,C16",SBC60210474E,Student Branch Chapter,Dedan Kimathi University of Technology,C16,30,6,Yes,12,3,6,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "Dedan Kimathi University of Technology,CAS04",SBC60210474B,Student Branch Chapter,Dedan Kimathi University of Technology,CAS04,18,6,Yes,14,6,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Dedan Kimathi University of Technology,PE31",SBC60210474,Student Branch Chapter,Dedan Kimathi University of Technology,PE31,15,6,Yes,39,23,6,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Dedan Kimathi University of Technology,RA24",SBC60210474D,Student Branch Chapter,Dedan Kimathi University of Technology,RA24,21,6,Yes,11,3,6,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
+"Dedan Kimathi University of Technology,RA24",SBC60210474D,Student Branch Chapter,Dedan Kimathi University of Technology,RA24,22,6,Yes,11,3,6,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "Dedan Kimathi University of Technology,SP01",SBC60210474F,Student Branch Chapter,Dedan Kimathi University of Technology,SP01,11,6,Yes,13,4,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Jomo Kenyatta Univ of Agriculture & Tech,C16",SBC10128B,Student Branch Chapter,Jomo Kenyatta University of Agriculture & Tech,C16,12,6,Yes,9,4,1,2,Yes,Yes,,Yes,Yes,No,No,Yes,Met,3/3,Met
 "Jomo Kenyatta Univ of Agriculture & Tech,CAS04",SBC10128C,Student Branch Chapter,Jomo Kenyatta University of Agriculture & Tech,CAS04,13,6,Yes,5,2,0,2,Yes,Yes,,No,Yes,No,No,No,Partial,2/3,Not Met
@@ -60,7 +60,7 @@ University of Nairobi,STB10110,Student Branch,University of Nairobi,,69,12,Yes,0
 "Kenyatta University,PE31",SBC11560B,Student Branch Chapter,Kenyatta University,PE31,19,6,Yes,33,22,1,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
 "Kenyatta University,PHO36",SBC11560,Student Branch Chapter,Kenyatta University,PHO36,3,6,No,1,1,2,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
 "Kenyatta University,RA24",SBC11560L,Student Branch Chapter,Kenyatta University,RA24,12,6,Yes,2,1,3,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Kenyatta University,SEN39",SBC11560F,Student Branch Chapter,Kenyatta University,SEN39,1,6,No,1,1,0,2,No,Yes,,Yes,No,No,No,Yes,Met,1/3,Not Met
+"Kenyatta University,SEN39",SBC11560F,Student Branch Chapter,Kenyatta University,SEN39,53,6,Yes,1,1,0,2,No,Yes,,Yes,No,No,No,Yes,Met,2/3,Not Met
 "Kenyatta University,SP01",SBC11560M,Student Branch Chapter,Kenyatta University,SP01,2,6,No,3,3,1,2,Yes,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Masinde Muliro University of Science & Tech,COM19",SBC10163,Student Branch Chapter,Masinde Muliro University of Science & Technology,COM19,8,6,Yes,1,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Meru University of Science and Technology,CAS04",SBC60226496,Student Branch Chapter,Meru University of Science and Technology,CAS04,4,6,No,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
@@ -71,7 +71,7 @@ University of Nairobi,STB10110,Student Branch,University of Nairobi,,69,12,Yes,0
 "Multimedia University of Kenya,IA34",SBC60052951D,Student Branch Chapter,Multimedia University of Kenya,IA34,11,6,Yes,28,25,0,2,Yes,Yes,,No,Yes,Yes,No,Yes,Partial,2/3,Not Met
 "Multimedia University of Kenya,PE31",SBC60052951,Student Branch Chapter,Multimedia University of Kenya,PE31,5,6,No,43,28,1,2,Yes,No,,No,No,No,No,Yes,Not Met,1/3,Not Met
 "Multimedia University of Kenya,PHO36",SBC60052951B,Student Branch Chapter,Multimedia University of Kenya,PHO36,2,6,No,11,4,0,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Multimedia University of Kenya,SEN39",SBC60052951C,Student Branch Chapter,Multimedia University of Kenya,SEN39,3,6,No,13,11,1,2,Yes,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"Multimedia University of Kenya,SEN39",SBC60052951C,Student Branch Chapter,Multimedia University of Kenya,SEN39,14,6,Yes,13,11,1,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "South Eastern Kenya University,AP03",SBC60221106,Student Branch Chapter,South Eastern Kenya University,AP03,53,6,Yes,9,5,4,2,Yes,Yes,,Yes,Yes,No,Yes,Yes,Met,3/3,Met
 "South Eastern Kenya University,EMB18",SBC60221106B,Student Branch Chapter,South Eastern Kenya University,EMB18,26,6,Yes,7,4,4,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "South Eastern Kenya University,EP21",SBC60221106D,Student Branch Chapter,South Eastern Kenya University,EP21,10,6,Yes,11,5,5,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met

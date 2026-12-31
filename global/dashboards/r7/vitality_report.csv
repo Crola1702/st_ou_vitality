@@ -9,7 +9,7 @@ Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Memb
 "Mohawk College of Applied Arts and Technology,WIE",SBA03132,Affinity Group,Mohawk College of Applied Arts and Technology,WIE,0,6,No,0,,1,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Queen's University,WIE",SBA01591,Affinity Group,Queen's University,WIE,10,6,Yes,1,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "RRC Polytech, WIE",SBA05982,Affinity Group,RRC Polytech,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Simon Fraser University, WIE",SBA70031,Affinity Group,Simon Fraser University,WIE,5,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Simon Fraser University, WIE",SBA70031,Affinity Group,Simon Fraser University,WIE,6,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "University of Alberta, WIE",SBA00071,Affinity Group,University of Alberta,WIE,9,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "University of British Columbia,WIE",SBA00181,Affinity Group,University of British Columbia,WIE,10,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "University of Calgary, WIE",SBA06241,Affinity Group,University of Calgary,WIE,11,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
@@ -28,7 +28,7 @@ Concordia University,STB01791,Student Branch,Concordia University,,108,12,Yes,14
 Concordia University of Edmonton,STB07651,Student Branch,Concordia University of Edmonton,,1,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Conestoga College Inst of Tech & Advanced Learning,STB11452,Student Branch,Conestoga College Inst of Tech & Advanced Learning,,3,12,No,4,,0,4,Yes,No,Yes,,No,Yes,No,Yes,Partial,1/3,Not Met
 Dalhousie University,STB02581,Student Branch,Dalhousie University,,63,12,Yes,7,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
-Ecole De Technologie Superieure,STB08671,Student Branch,Ecole De Technologie Superieure,,64,12,Yes,13,,1,4,Yes,Yes,No,,Yes,Yes,No,Yes,Partial,2/3,Not Met
+Ecole De Technologie Superieure,STB08671,Student Branch,Ecole De Technologie Superieure,,64,12,Yes,13,,1,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
 Fanshawe College,STB10262,Student Branch,Fanshawe College,,15,12,Yes,8,,0,4,Yes,Yes,Yes,,No,No,No,No,Met,3/3,Met
 George Brown Polytechnic,STB29592,Student Branch,George Brown Polytechnic,,21,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Humber Polytechnic,STB01721,Student Branch,Humber Polytechnic,,28,12,Yes,0,,0,4,No,Yes,Yes,,Yes,No,No,No,Met,2/3,Not Met
@@ -51,7 +51,7 @@ Royal Military College Of Canada,STB01661,Student Branch,Royal Military College 
 Saskatchewan Polytechnic,STB09202,Student Branch,Saskatchewan Polytechnic,,5,12,No,12,,2,4,Yes,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Seneca Polytechnic,STB09232,Student Branch,Seneca Polytechnic,,7,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Sherbrooke Univ De,STB03661,Student Branch,Sherbrooke Univ De,,23,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
-Simon Fraser University,STB70031,Student Branch,Simon Fraser University,,60,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
+Simon Fraser University,STB70031,Student Branch,Simon Fraser University,,62,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 St. Clair College,STB04382,Student Branch,St. Clair College,,3,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Thompson Rivers University,STB60099029,Student Branch,Thompson Rivers University,,22,12,Yes,15,,0,4,Yes,Yes,Yes,,No,No,Yes,Yes,Met,3/3,Met
 Toronto Metropolitan University,STB01691,Student Branch,Toronto Metropolitan University,,65,12,Yes,7,,0,4,Yes,Yes,No,,Yes,No,Yes,No,Partial,2/3,Not Met
@@ -61,7 +61,7 @@ University of Alberta,STB00071,Student Branch,University of Alberta,,169,12,Yes,
 University of British Columbia,STB00181,Student Branch,University of British Columbia,,192,12,Yes,20,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 University of British Columbia - Okanagan,STB05251,Student Branch,University of British Columbia - Okanagan,,36,12,Yes,19,,2,4,Yes,Yes,Yes,,Yes,No,Yes,No,Met,3/3,Met
 University of Calgary,STB06241,Student Branch,University of Calgary,,122,12,Yes,4,,0,4,Yes,Yes,No,,Yes,No,No,No,Partial,2/3,Not Met
-University of Guelph,STB60311,Student Branch,University of Guelph,,38,12,Yes,1,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
+University of Guelph,STB60311,Student Branch,University of Guelph,,39,12,Yes,1,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 University of Manitoba,STB00991,Student Branch,University of Manitoba,,126,12,Yes,3,,4,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
 University of New Brunswick,STB01251,Student Branch,University of New Brunswick,,29,12,Yes,0,,2,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 University of Ontario Institute of Technology,STB65021,Student Branch,University of Ontario Institute of Technology,,60,12,Yes,4,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -70,7 +70,7 @@ University of Quebec at Montreal,STB23081,Student Branch,University of Quebec at
 University of Quebec in Trois-Rivieres,STB85301,Student Branch,University of Quebec in Trois-Rivieres,,30,12,Yes,4,,0,4,Yes,Yes,No,,Yes,Yes,Yes,No,Partial,2/3,Not Met
 University of Regina,STB08581,Student Branch,University of Regina,,19,12,Yes,14,,2,4,Yes,Yes,Yes,,No,No,Yes,No,Met,3/3,Met
 University of Saskatchewan,STB01771,Student Branch,University of Saskatchewan,,83,12,Yes,6,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
-University of Toronto,STB02021,Student Branch,University of Toronto,,279,12,Yes,7,,4,4,Yes,Yes,Yes,,No,No,No,No,Met,3/3,Met
+University of Toronto,STB02021,Student Branch,University of Toronto,,281,12,Yes,7,,4,4,Yes,Yes,Yes,,No,No,No,No,Met,3/3,Met
 University of Victoria,STB98681,Student Branch,University of Victoria,,75,12,Yes,7,,0,4,Yes,Yes,Yes,,Yes,No,No,No,Met,3/3,Met
 University of Waterloo,STB03501,Student Branch,University of Waterloo,,182,12,Yes,0,,0,4,No,No,Yes,,No,No,No,Yes,Partial,1/3,Not Met
 University of Windsor,STB05331,Student Branch,University of Windsor,,42,12,Yes,4,,1,4,Yes,Yes,No,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
@@ -87,7 +87,7 @@ York University,STB18641,Student Branch,York University,,76,12,Yes,0,,1,4,No,Yes
 "Dalhousie University,UFFC20",SBC02581C,Student Branch Chapter,Dalhousie University,UFFC20,6,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Ecole De Technologie Superieure,MTT17",SBC08671A,Student Branch Chapter,Ecole De Technologie Superieure,MTT17,8,6,Yes,10,6,0,2,Yes,Yes,,Yes,No,Yes,Yes,No,Met,3/3,Met
 "Ecole De Technologie Superieure,PE31",SBC08671,Student Branch Chapter,Ecole De Technologie Superieure,PE31,1,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
-"Institut Natl de la Recherche Scient, NANO42",SBC19011,Student Branch Chapter,Institut Natl de la Recherche Scientifique,NANO42,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Institut Natl de la Recherche Scient, NANO42",SBC19011,Student Branch Chapter,Institut Natl de la Recherche Scientifique,NANO42,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Institut Natl de la Recherche Scientifique,MTT17",SBC19011B,Student Branch Chapter,Institut Natl de la Recherche Scientifique,MTT17,7,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Institut Natl de la Recherche Scientifique,PHO36",SBC19011A,Student Branch Chapter,Institut Natl de la Recherche Scientifique,PHO36,9,6,Yes,10,7,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Lakehead University-Barrie Hub,IA34",SBC60221728,Student Branch Chapter,Lakehead University - Barrie Hub,IA34,7,6,Yes,1,1,1,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
@@ -96,12 +96,12 @@ York University,STB18641,Student Branch,York University,,76,12,Yes,0,,1,4,No,Yes
 "McGill University,PE31",SBC01051A,Student Branch Chapter,McGill University,PE31,14,6,Yes,2,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "McMaster Univ, C16",SBC01061,Student Branch Chapter,McMaster University,C16,7,6,Yes,1,1,1,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "McMaster Univ, EMB18",SBC01061B,Student Branch Chapter,McMaster University,EMB18,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"McMaster Univ, PE31",SBC01061A,Student Branch Chapter,McMaster University,PE31,3,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
+"McMaster Univ, PE31",SBC01061A,Student Branch Chapter,McMaster University,PE31,4,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Niagara College, C16",SBC11472,Student Branch Chapter,Niagara College,C16,0,6,No,7,0,1,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Polytechnique Montreal,C16",SBC0368A,Student Branch Chapter,Polytechnique Montreal,C16,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Polytechnique Montreal,MTT17",SBC03681,Student Branch Chapter,Polytechnique Montreal,MTT17,2,6,No,2,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
 "Queen's University,C16",SBC01591,Student Branch Chapter,Queen's University,C16,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Simon Fraser University, SMC28",SBC70031,Student Branch Chapter,Simon Fraser University,SMC28,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
+"Simon Fraser University, SMC28",SBC70031,Student Branch Chapter,Simon Fraser University,SMC28,1,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Toronto Metropolitan University,C16",SBC01691,Student Branch Chapter,Toronto Metropolitan University,C16,5,6,No,1,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Toronto Metropolitan University,CIS11",SBC01691E,Student Branch Chapter,Toronto Metropolitan University,CIS11,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Toronto Metropolitan University,PE31",SBC01691B,Student Branch Chapter,Toronto Metropolitan University,PE31,3,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
@@ -114,7 +114,7 @@ York University,STB18641,Student Branch,York University,,76,12,Yes,0,,1,4,No,Yes
 "University of British Columbia,ED15",SBC00181A,Student Branch Chapter,University of British Columbia,ED15,4,6,No,3,1,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
 "University of British Columbia,EMB18",SBC00181B,Student Branch Chapter,University of British Columbia,EMB18,10,6,Yes,2,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "University of British Columbia,PE31",SBC00181C,Student Branch Chapter,University of British Columbia,PE31,15,6,Yes,3,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"University of Calgary, EMB18",SBC06241E,Student Branch Chapter,University of Calgary,EMB18,7,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
+"University of Calgary, EMB18",SBC06241E,Student Branch Chapter,University of Calgary,EMB18,7,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "University of Calgary, IA34/PE31",SBC06241A,Student Branch Chapter,University of Calgary,IA34/PE31,25,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "University of Calgary, MTT17",SBC06241B,Student Branch Chapter,University of Calgary,MTT17,6,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "University of Calgary, RA24/C16",SBC06241D,Student Branch Chapter,University of Calgary,RA24/C16,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -126,14 +126,14 @@ York University,STB18641,Student Branch,York University,,76,12,Yes,0,,1,4,No,Yes
 "University of New Brunswick,IA34",SBC01251A,Student Branch Chapter,University of New Brunswick,IA34,4,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "University of New Brunswick,PEL35",SBC01251B,Student Branch Chapter,University of New Brunswick,PEL35,3,6,No,0,0,0,2,No,Yes,,Yes,Yes,No,Yes,Yes,Met,1/3,Not Met
 "University of Ottawa,PHO36",SBC01471A,Student Branch Chapter,University of Ottawa,PHO36,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"University of Saskatchewan,NANO42",SBC01771,Student Branch Chapter,University of Saskatchewan,NANO42,0,6,No,0,0,0,2,No,Yes,,No,No,No,No,Yes,Partial,0/3,Not Met
+"University of Saskatchewan,NANO42",SBC01771,Student Branch Chapter,University of Saskatchewan,NANO42,2,6,No,0,0,0,2,No,Yes,,No,No,No,No,Yes,Partial,0/3,Not Met
 "University of Saskatchewan,PE31",SBC01771A,Student Branch Chapter,University of Saskatchewan,PE31,3,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "University of Toronto,AP03",SBC02021,Student Branch Chapter,University of Toronto,AP03,8,6,Yes,5,5,0,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
 "University of Toronto,SSC37",SBC02021A,Student Branch Chapter,University of Toronto,SSC37,16,6,Yes,13,12,1,2,Yes,Yes,,Yes,Yes,No,No,No,Met,3/3,Met
 "University of Victoria,IE13",SBC98681,Student Branch Chapter,University of Victoria,IE13,7,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "University of Waterloo, AES10",SBC03501A,Student Branch Chapter,University of Waterloo,AES10,2,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "University of Waterloo, C16/COM19/CS23/IT12",SBC03501,Student Branch Chapter,University of Waterloo,C16/COM19/CS23/IT12,25,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"University of Waterloo, EP21",SBC03501B,Student Branch Chapter,University of Waterloo,EP21,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"University of Waterloo, EP21",SBC03501B,Student Branch Chapter,University of Waterloo,EP21,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "University of Waterloo,AP03",SBC03501E,Student Branch Chapter,University of Waterloo,AP03,10,6,Yes,13,3,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "University of Waterloo,EMC27",SBC03501F,Student Branch Chapter,University of Waterloo,EMC27,7,6,Yes,13,3,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "University of Waterloo,MTT17",SBC03501D,Student Branch Chapter,University of Waterloo,MTT17,15,6,Yes,13,3,0,2,Yes,Yes,,Yes,Yes,No,Yes,Yes,Met,3/3,Met

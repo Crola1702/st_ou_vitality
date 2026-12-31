@@ -1,6 +1,6 @@
 Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality
-"Acropolis Inst of Tech and Research,WIE",SBA04301,Affinity Group,Acropolis Institute of Technology and Research,WIE,156,6,Yes,5,,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-Acropolis Institute of Tech and Research SB SIGHT,SBA04301S,Affinity Group,Acropolis Institute of Technology and Research,SIGHT,287,6,Yes,23,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Acropolis Inst of Tech and Research,WIE",SBA04301,Affinity Group,Acropolis Institute of Technology and Research,WIE,158,6,Yes,5,,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+Acropolis Institute of Tech and Research SB SIGHT,SBA04301S,Affinity Group,Acropolis Institute of Technology and Research,SIGHT,289,6,Yes,23,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Bhilai Institute Of Technology - Durg,WIE",SBA14891,Affinity Group,Bhilai Institute Of Technology - Durg,WIE,13,6,Yes,3,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 Bhilai Institute of Tech.-Durg SB SIGHT Group,SBA14891S,Affinity Group,Bhilai Institute Of Technology - Durg,Group,23,6,Yes,5,,0,2,Yes,Yes,,Yes,No,Yes,Yes,No,Met,3/3,Met
 "Ind Inst of Info Tech, Design & Manu Jabalpur, WIE",SBA10037,Affinity Group,"Indian Inst of Info Tech, Design & Manu Jabalpur",WIE,1,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -14,7 +14,7 @@ Bhilai Institute of Tech.-Durg SB SIGHT Group,SBA14891S,Affinity Group,Bhilai In
 "Symbiosis University of Applied Sciences,WIE",SBA60206269,Affinity Group,Symbiosis University of Applied Sciences,WIE,25,6,Yes,2,,0,2,Yes,No,,Yes,No,Yes,Yes,Yes,Partial,2/3,Not Met
 AKS University,STB60226366,Student Branch,AKS University,,15,12,Yes,2,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
 Acropolis Faculty of Management and Research,STB60240312,Student Branch,Acropolis Faculty of Management and Research,,33,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Acropolis Institute of Technology and Research,STB04301,Student Branch,Acropolis Institute of Technology and Research,,362,12,Yes,6,,6,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Acropolis Institute of Technology and Research,STB04301,Student Branch,Acropolis Institute of Technology and Research,,366,12,Yes,6,,6,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Acropolis Technical Campus,STB18001,Student Branch,Acropolis Technical Campus,,7,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Amity University Madhya Pradesh-Gwalior,STB60232305,Student Branch,Amity University Madhya Pradesh-Gwalior,,11,12,No,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,1/3,Not Met
 Amity University-Raipur,STB60224137,Student Branch,Amity University-Raipur,,13,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
@@ -58,7 +58,7 @@ Medi-Caps University,STB64021,Student Branch,Medi-Caps University,,29,12,Yes,20,
 National Institute of Technology - Raipur,STB14251,Student Branch,National Institute of Technology - Raipur,,101,12,Yes,0,,0,4,No,Yes,Yes,,Yes,No,Yes,No,Met,2/3,Not Met
 O.P. Jindal Institute Technology,STB13181,Student Branch,O.P. Jindal University,,22,12,Yes,6,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Oriental College of Technology-Bhopal,STB41304790,Student Branch,Oriental College of Technology-Bhopal,,16,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-Oriental Institute of Science and Technology,STB60221165,Student Branch,Oriental Institute of Science and Technology,,53,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Oriental Institute of Science and Technology,STB60221165,Student Branch,Oriental Institute of Science and Technology,,66,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Oriental University- Indore,STB11001,Student Branch,Oriental University- Indore,,12,12,Yes,5,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Pandit Shambhunath Shukla Vishwavidyalaya-Shahdol,STB60240677,Student Branch,Pandit Shambhunath Shukla Vishwavidyalaya-Shahdol,,16,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
 Prestige Inst of Management and Research Bhopal,STB60225656,Student Branch,Prestige Inst of Management and Research Bhopal,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -86,18 +86,18 @@ Symbiosis University of Applied Sciences,STB60206269,Student Branch,Symbiosis Un
 "Technocrats Institute of Technology, Bhopal",STB60099452,Student Branch,"Technocrats Institute of Technology, Bhopal",,25,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 VIT Bhopal University,STB11518,Student Branch,VIT Bhopal University,,17,12,Yes,6,,0,4,Yes,Yes,Yes,,No,Yes,Yes,No,Met,3/3,Met
 Vikrant University,STB60229344,Student Branch,Vikrant University,,15,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
-"Acropolis Institute of Tech and Research,AP03",SBC043011C,Student Branch Chapter,Acropolis Institute of Technology and Research,AP03,146,6,Yes,17,12,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Acropolis Institute of Tech and Research,AP03",SBC043011C,Student Branch Chapter,Acropolis Institute of Technology and Research,AP03,150,6,Yes,17,12,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Acropolis Institute of Tech and Research,CIS11",SBC043011A,Student Branch Chapter,Acropolis Institute of Technology and Research,CIS11,6,6,Yes,4,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Acropolis Institute of Tech and Research,COM19",SBC043011F,Student Branch Chapter,Acropolis Institute of Technology and Research,COM19,35,6,Yes,2,1,6,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Acropolis Institute of Tech and Research,ED15",SBC043011B,Student Branch Chapter,Acropolis Institute of Technology and Research,ED15,31,6,Yes,18,12,1,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Acropolis Institute of Tech and Research,RA24",SBC043011D,Student Branch Chapter,Acropolis Institute of Technology and Research,RA24,8,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
-"Acropolis Institute of Tech and Research,TEM14",SBC043011E,Student Branch Chapter,Acropolis Institute of Technology and Research,TEM14,13,6,Yes,5,4,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Acropolis Institute of Tech and Research,TEM14",SBC043011E,Student Branch Chapter,Acropolis Institute of Technology and Research,TEM14,14,6,Yes,5,4,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Acropolis Institute of Technology and Research,C16",SBC043011,Student Branch Chapter,Acropolis Institute of Technology and Research,C16,14,6,Yes,6,5,0,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Bhilai Institute Of Technology - Durg,RA24",SBC14891B,Student Branch Chapter,Bhilai Institute Of Technology - Durg,RA24,7,6,Yes,0,0,0,2,No,Yes,,No,No,Yes,Yes,Yes,Partial,1/3,Not Met
 "Bhilai Institute Of Technology-Durg,CIS11",SBC14891A,Student Branch Chapter,Bhilai Institute Of Technology - Durg,CIS11,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Bhilai Institute of Technology-Durg,C16",SBC14891,Student Branch Chapter,Bhilai Institute Of Technology - Durg,C16,13,6,Yes,2,2,0,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
 "Government Engineering College-Raipur,GRS29",SBC11559,Student Branch Chapter,Government Engineering College-Raipur,GRS29,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Guru Ghasidas Univ,AP03",SBC2530573A,Student Branch Chapter,Guru Ghasidas Univ,AP03,93,6,Yes,11,7,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Guru Ghasidas Univ,AP03",SBC2530573A,Student Branch Chapter,Guru Ghasidas Univ,AP03,94,6,Yes,11,7,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Guru Ghasidas Univ,MTT17",SBC2530573,Student Branch Chapter,Guru Ghasidas Univ,MTT17,108,6,Yes,28,18,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Guru Ghasidas Univ,SP01",SBC2530573B,Student Branch Chapter,Guru Ghasidas Univ,SP01,6,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Ind Inst of Info Tech, Des & Manu Jabalpur,MTT17",SBC10037,Student Branch Chapter,"Indian Inst of Info Tech, Design & Manu Jabalpur",MTT17,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -114,15 +114,15 @@ Vikrant University,STB60229344,Student Branch,Vikrant University,,15,12,Yes,0,,0
 "Indian Institute of Technology-Indore,CAS04",SBC11563F,Student Branch Chapter,Indian Institute of Technology-Indore,CAS04,9,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Indian Institute of Technology-Indore,CIS11",SBC11563H,Student Branch Chapter,Indian Institute of Technology-Indore,CIS11,5,6,No,3,3,0,2,Yes,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Indian Institute of Technology-Indore,COM19",SBC11563G,Student Branch Chapter,Indian Institute of Technology-Indore,COM19,21,6,Yes,5,4,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
-"Indian Institute of Technology-Indore,GRS29",SBC11563,Student Branch Chapter,Indian Institute of Technology-Indore,GRS29,30,6,Yes,8,2,18,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Indian Institute of Technology-Indore,GRS29",SBC11563,Student Branch Chapter,Indian Institute of Technology-Indore,GRS29,30,6,Yes,17,6,9,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Indian Institute of Technology-Indore,IE13/IA34",SBC11563I,Student Branch Chapter,Indian Institute of Technology-Indore,IE13/IA34,9,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Indian Institute of Technology-Indore,NANO42",SBC11563A,Student Branch Chapter,Indian Institute of Technology-Indore,NANO42,5,6,No,11,9,1,2,Yes,Yes,,Yes,Yes,No,No,Yes,Met,2/3,Not Met
+"Indian Institute of Technology-Indore,NANO42",SBC11563A,Student Branch Chapter,Indian Institute of Technology-Indore,NANO42,27,6,Yes,11,9,1,2,Yes,Yes,,Yes,Yes,No,No,Yes,Met,3/3,Met
 "Indian Institute of Technology-Indore,PHO36",SBC11563B,Student Branch Chapter,Indian Institute of Technology-Indore,PHO36,6,6,Yes,1,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Indian Institute of Technology-Indore,RA24",SBC11563E,Student Branch Chapter,Indian Institute of Technology-Indore,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Indian Institute of Technology-Indore,SEN39",SBC11563D,Student Branch Chapter,Indian Institute of Technology-Indore,SEN39,8,6,Yes,11,9,1,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
+"Indian Institute of Technology-Indore,SEN39",SBC11563D,Student Branch Chapter,Indian Institute of Technology-Indore,SEN39,25,6,Yes,11,9,1,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
 "Indore Institute of Science&Technology-Indore,C16",SBC60241415,Student Branch Chapter,Indore Institute of Science and Technology-Indore,C16,6,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"International Inst of Info Tech-Naya Raipur,AP03",SBC100000A,Student Branch Chapter,International Inst of Info Tech-Naya Raipur,AP03,8,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"International Inst of Info Tech-Naya Raipur,CAS04",SBC100000,Student Branch Chapter,International Inst of Info Tech-Naya Raipur,CAS04,0,6,No,3,3,2,2,Yes,No,,Yes,No,No,No,No,Partial,1/3,Not Met
+"International Inst of Info Tech-Naya Raipur,AP03",SBC100000A,Student Branch Chapter,International Inst of Info Tech-Naya Raipur,AP03,9,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"International Inst of Info Tech-Naya Raipur,CAS04",SBC100000,Student Branch Chapter,International Inst of Info Tech-Naya Raipur,CAS04,1,6,No,3,3,2,2,Yes,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Kalinga University,AES10",SBC60204569,Student Branch Chapter,Kalinga University,AES10,5,6,No,3,2,2,2,Yes,Yes,,Yes,Yes,No,No,No,Met,2/3,Not Met
 "Kalinga University,C16",SBC60204569A,Student Branch Chapter,Kalinga University,C16,12,6,Yes,11,5,2,2,Yes,Yes,,Yes,Yes,No,No,No,Met,3/3,Met
 "Madhav Institute of Tech & Science,AES10",SBC01028F,Student Branch Chapter,Madhav Institute of Tech & Science,AES10,7,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
@@ -132,7 +132,7 @@ Vikrant University,STB60229344,Student Branch,Vikrant University,,15,12,Yes,0,,0
 "Madhav Institute of Tech & Science,MTT17",SBC01028D,Student Branch Chapter,Madhav Institute of Tech & Science,MTT17,18,6,Yes,10,7,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Madhav Institute of Tech & Science,PE31",SBC01028,Student Branch Chapter,Madhav Institute of Tech & Science,PE31,11,6,Yes,3,3,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Madhav Institute of Tech & Science,RA24",SBC01028B,Student Branch Chapter,Madhav Institute of Tech & Science,RA24,9,6,Yes,1,0,2,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
-"Medi-Caps University,CEDA44",SBC64021A,Student Branch Chapter,Medi-Caps University,CEDA44,0,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
+"Medi-Caps University,CEDA44",SBC64021A,Student Branch Chapter,Medi-Caps University,CEDA44,14,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Medi-Caps University,PEL35",SBC64021,Student Branch Chapter,Medi-Caps University,PEL35,9,6,Yes,5,4,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "National Institute of Technology - Raipur,ED15",SBC14251,Student Branch Chapter,National Institute of Technology - Raipur,ED15,6,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Oriental Institute of Science and Technology,COM19",SBC60221165,Student Branch Chapter,Oriental Institute of Science and Technology,COM19,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met

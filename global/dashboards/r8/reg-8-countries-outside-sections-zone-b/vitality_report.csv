@@ -17,7 +17,7 @@ Arab International University,STB60024517,Student Branch,Arab International Univ
 Bethlehem University,STB60112940,Student Branch,Bethlehem University,,26,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Birzeit University,STB10081,Student Branch,Birzeit University,,199,12,Yes,0,,9,4,No,Yes,Yes,,No,Yes,Yes,No,Met,2/3,Not Met
 Bule Hora University,STB99367,Student Branch,Bule Hora University,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Carnegie Mellon University - Rwanda,STB15381,Student Branch,Carnegie Mellon University - Rwanda,,83,12,Yes,23,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Carnegie Mellon University - Rwanda,STB15381,Student Branch,Carnegie Mellon University - Rwanda,,84,12,Yes,23,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Islamic Univ of Gaza,STB60851,Student Branch,Islamic University of Gaza,,98,12,Yes,41,,0,4,Yes,No,Yes,,Yes,No,No,No,Partial,2/3,Not Met
 Jamhuriya University of Science and Technology,STB60188746,Student Branch,Jamhuriya University of Science and Technology,,51,12,Yes,7,,3,4,Yes,No,Yes,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 Kombolcha Institute of Technology,STB60209890,Student Branch,Kombolcha Institute of Technology,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -32,7 +32,7 @@ Palestine Technical University-Kadoorie,STB10351,Student Branch,Palestine Techni
 Univ Of Zimbabwe,STB18731,Student Branch,University of Zimbabwe,,51,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 University of Abomey-Calavi,STB60209256,Student Branch,University of Abomey-Calavi,,19,12,Yes,3,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
 University of Nouakchott Al-Aasriya,STB60209272,Student Branch,University of Nouakchott Al-Aasriya,,8,12,No,2,,2,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,1/3,Not Met
-University of Rwanda,STB60178287,Student Branch,University of Rwanda,,52,12,Yes,10,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+University of Rwanda,STB60178287,Student Branch,University of Rwanda,,52,12,Yes,11,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Addis Ababa Univ,EP21",SBC99406,Student Branch Chapter,Addis Ababa University,EP21,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "An-Najah National University, C16",SBC04211D,Student Branch Chapter,An-Najah National University,C16,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "An-Najah National University, COM19",SBC04211B,Student Branch Chapter,An-Najah National University,COM19,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -46,8 +46,8 @@ University of Rwanda,STB60178287,Student Branch,University of Rwanda,,52,12,Yes,
 "Carnegie Mellon Univ - Rwanda,GRS29/AES10/IE13",SBC15381D,Student Branch Chapter,Carnegie Mellon University - Rwanda,GRS29/AES10/IE13,22,6,Yes,6,2,2,2,Yes,Yes,,Yes,No,No,Yes,No,Met,3/3,Met
 "Carnegie Mellon Univ - Rwanda,IA34/PEL35/PE31",SBC15381,Student Branch Chapter,Carnegie Mellon University - Rwanda,IA34/PEL35/PE31,26,6,Yes,7,3,0,2,Yes,Yes,,Yes,Yes,No,Yes,No,Met,3/3,Met
 "Carnegie Mellon University - Rwanda,CAS04",SBC15381B,Student Branch Chapter,Carnegie Mellon University - Rwanda,CAS04,16,6,Yes,4,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Carnegie Mellon University - Rwanda,MTT17/COM19",SBC15381A,Student Branch Chapter,Carnegie Mellon University - Rwanda,MTT17/COM19,36,6,Yes,10,6,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Carnegie Mellon University - Rwanda,RA24/C16",SBC15381C,Student Branch Chapter,Carnegie Mellon University - Rwanda,RA24/C16,30,6,Yes,13,6,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Carnegie Mellon University - Rwanda,MTT17/COM19",SBC15381A,Student Branch Chapter,Carnegie Mellon University - Rwanda,MTT17/COM19,37,6,Yes,10,6,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Carnegie Mellon University - Rwanda,RA24/C16",SBC15381C,Student Branch Chapter,Carnegie Mellon University - Rwanda,RA24/C16,31,6,Yes,13,6,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Kombolcha Institute of Technology,RA24",SBC60209890,Student Branch Chapter,Kombolcha Institute of Technology,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Palestine Polytechnic University,AES10",SBC08211D,Student Branch Chapter,Palestine Polytechnic University,AES10,17,6,Yes,4,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Palestine Polytechnic University,C16",SBC08211B,Student Branch Chapter,Palestine Polytechnic University,C16,140,6,Yes,16,14,0,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met

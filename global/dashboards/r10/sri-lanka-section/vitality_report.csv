@@ -8,7 +8,7 @@ National School of Bus Mgmt NSBM SB SIGHT Group,SBA64625S,Affinity Group,Nationa
 "Sabaragamuwa University of Sri Lanka,WIE",SBA15150,Affinity Group,Sabaragamuwa University of Sri Lanka,WIE,29,6,Yes,29,,1,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "South Eastern University of Sri Lanka,WIE",SBA99093,Affinity Group,South Eastern University of Sri Lanka,WIE,6,6,Yes,1,,5,2,No,Yes,,No,No,No,No,Yes,Partial,1/3,Not Met
 "Sri Lanka Institute of Information Technology, WIE",SBA08341,Affinity Group,Sri Lanka Institute of Information Technology,WIE,27,6,Yes,0,,1,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Sri Lanka Technological Campus,WIE",SBA10125,Affinity Group,Sri Lanka Technological Campus,WIE,20,6,Yes,20,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Sri Lanka Technological Campus,WIE",SBA10125,Affinity Group,Sri Lanka Technological Campus,WIE,20,6,Yes,21,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Univ Of Kelaniya,WIE",SBA10040,Affinity Group,Univ Of Kelaniya,WIE,9,6,Yes,0,,5,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "University of Colombo School of Computing, WIE",SBA04641,Affinity Group,University of Colombo School of Computing,WIE,2,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "University of Jaffna,WIE",SBA11373,Affinity Group,University of Jaffna,WIE,79,6,Yes,18,,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -22,7 +22,7 @@ University of Peradeniya WIE,SBA18711,Affinity Group,University of Peradeniya,WI
 CINEC - Colombo Intl Nautical & Engr. College,STB60108955,Student Branch,CINEC - Colombo Intl Nautical & Engr. College,,108,12,Yes,10,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Curtin University Colombo,STB60228807,Student Branch,Curtin University Colombo,,125,12,Yes,44,,6,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 General Sir John Kotelawala Defence University,STB20140,Student Branch,KDU - Gen. Sir John Kotelawala Defence University,,225,12,Yes,35,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Informatics Institute of Technology,STB17761,Student Branch,Informatics Institute of Technology,,724,12,Yes,16,,5,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Informatics Institute of Technology,STB17761,Student Branch,Informatics Institute of Technology,,726,12,Yes,16,,5,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 International College of Business and Technology,STB60227623,Student Branch,International College of Business and Technology,,49,12,Yes,1,,0,4,No,Yes,Yes,,No,Yes,No,No,Met,2/3,Not Met
 National Inst of Business Management-Sri Lanka,STB66424,Student Branch,National Inst of Business Management-Sri Lanka,,275,12,Yes,15,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 National School of Business Management NSBM,STB64625,Student Branch,National School of Business Management NSBM,,179,12,Yes,3,,1,4,No,Yes,No,,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
@@ -35,7 +35,7 @@ Sri Lanka Technological Campus,STB10125,Student Branch,Sri Lanka Technological C
 Univ Of Kelaniya,STB10040,Student Branch,Univ Of Kelaniya,,70,12,Yes,2,,7,4,No,Yes,No,,No,No,No,No,Partial,1/3,Not Met
 University of Colombo School of Computing,STB04641,Student Branch,University of Colombo School of Computing,,94,12,Yes,15,,0,4,Yes,Yes,No,,Yes,Yes,No,No,Partial,2/3,Not Met
 University of Jaffna,STB11373,Student Branch,University of Jaffna,,185,12,Yes,16,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-University of Moratuwa-Sri Lanka,STB10741,Student Branch,University of Moratuwa-Sri Lanka,,382,12,Yes,18,,7,4,Yes,No,Yes,,No,Yes,No,No,Partial,2/3,Not Met
+University of Moratuwa-Sri Lanka,STB10741,Student Branch,University of Moratuwa-Sri Lanka,,383,12,Yes,18,,7,4,Yes,No,Yes,,No,Yes,No,No,Partial,2/3,Not Met
 University of Peradeniya,STB18711,Student Branch,University of Peradeniya,,73,12,Yes,14,,1,4,Yes,Yes,No,,No,No,No,No,Partial,2/3,Not Met
 University of Ruhuna,STB10441,Student Branch,University of Ruhuna,,141,12,Yes,46,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 University of Sri Jayewardenepura,STB10088,Student Branch,University of Sri Jayewardenepura,,205,12,Yes,171,,7,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -48,7 +48,7 @@ Wayamba University of Sri Lanka,STB18671,Student Branch,Wayamba University of Sr
 "Gen. Sir John Kotelawala Defence University,COM19",SBC20140A,Student Branch Chapter,KDU - Gen. Sir John Kotelawala Defence University,COM19,10,6,Yes,0,0,4,2,No,No,,No,No,Yes,No,No,Not Met,1/3,Not Met
 "Gen. Sir John Kotelawala Defence University,EMB18",SBC20140C,Student Branch Chapter,KDU - Gen. Sir John Kotelawala Defence University,EMB18,3,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "General Sir John Kotelawala Defence University,C16",SBC20140B,Student Branch Chapter,KDU - Gen. Sir John Kotelawala Defence University,C16,7,6,Yes,3,1,8,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
-"Informatics Institute of Technology,C16",SBC17761,Student Branch Chapter,Informatics Institute of Technology,C16,308,6,Yes,33,26,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Informatics Institute of Technology,C16",SBC17761,Student Branch Chapter,Informatics Institute of Technology,C16,309,6,Yes,33,26,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Informatics Institute of Technology,CIS11",SBC17761B,Student Branch Chapter,Informatics Institute of Technology,CIS11,88,6,Yes,23,17,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Informatics Institute of Technology,EMB18",SBC17761C,Student Branch Chapter,Informatics Institute of Technology,EMB18,26,6,Yes,6,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Informatics Institute of Technology,RA24",SBC17761A,Student Branch Chapter,Informatics Institute of Technology,RA24,294,6,Yes,30,24,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -75,7 +75,7 @@ Sri Lanka Institute of Information Technology PE31,SBC08341,Student Branch Chapt
 "University of Jaffna,C16",SBC11373A,Student Branch Chapter,University of Jaffna,C16,7,6,Yes,11,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "University of Jaffna,CIS11",SBC11373D,Student Branch Chapter,University of Jaffna,CIS11,22,6,Yes,37,11,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "University of Jaffna,COM19",SBC11373F,Student Branch Chapter,University of Jaffna,COM19,13,6,Yes,0,0,0,2,No,No,,No,No,No,No,Yes,Not Met,1/3,Not Met
-"University of Jaffna,ED15/NANO42",SBC11373E,Student Branch Chapter,University of Jaffna,ED15/NANO42,12,6,Yes,2,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"University of Jaffna,ED15/NANO42",SBC11373E,Student Branch Chapter,University of Jaffna,ED15/NANO42,57,6,Yes,2,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "University of Jaffna,PE31",SBC11373,Student Branch Chapter,University of Jaffna,PE31,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "University of Jaffna,RA24",SBC11373B,Student Branch Chapter,University of Jaffna,RA24,6,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "University of Jaffna,SP01",SBC11373C,Student Branch Chapter,University of Jaffna,SP01,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met

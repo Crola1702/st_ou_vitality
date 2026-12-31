@@ -1,7 +1,7 @@
 Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality
 Bradley Univ,STB02401,Student Branch,Bradley Univ,,5,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Illinois State University,STB2522123,Student Branch,Illinois State University,,75,12,Yes,6,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
-University of Illinois-Urbana,STB00731,Student Branch,University of Illinois-Urbana,,390,12,Yes,0,,0,4,No,Yes,Yes,,Yes,No,Yes,No,Met,2/3,Not Met
+University of Illinois-Urbana,STB00731,Student Branch,University of Illinois-Urbana,,389,12,Yes,0,,0,4,No,Yes,Yes,,Yes,No,Yes,No,Met,2/3,Not Met
 "University of Illinois-Urbana,C16",SBC00731,Student Branch Chapter,University of Illinois-Urbana,C16,19,6,Yes,2,2,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "University of Illinois-Urbana,ED15",SBC0073A,Student Branch Chapter,University of Illinois-Urbana,ED15,7,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "University of Illinois-Urbana,ED15/PHO36",SBC00731D,Student Branch Chapter,University of Illinois-Urbana,ED15/PHO36,16,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,No,No,No,Met,2/3,Not Met

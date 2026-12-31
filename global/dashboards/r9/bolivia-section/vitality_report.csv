@@ -1,18 +1,18 @@
 Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality
-"Universidad Catolica Boliviana La Paz,WIE",SBA60821,Affinity Group,Universidad Catolica Boliviana La Paz,WIE,6,6,Yes,1,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Universidad Mayor de San Andres,WIE",SBA13441,Affinity Group,Universidad Mayor de San Andres,WIE,40,6,Yes,15,,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Universidad Privada Boliviana La Paz,WIE",SBA10066,Affinity Group,Universidad Privada Boliviana La Paz,WIE,28,6,Yes,11,,1,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
+"Universidad Catolica Boliviana La Paz,WIE",SBA60821,Affinity Group,Universidad Catolica Boliviana La Paz,WIE,7,6,Yes,1,,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
+"Universidad Mayor de San Andres,WIE",SBA13441,Affinity Group,Universidad Mayor de San Andres,WIE,41,6,Yes,16,,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Privada Boliviana La Paz,WIE",SBA10066,Affinity Group,Universidad Privada Boliviana La Paz,WIE,28,6,Yes,16,,0,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
 Escuela Militar de Ingenieria-La Paz,STB60961,Student Branch,Escuela Militar de Ingenieria-La Paz,,25,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Escuela Militar de Ingenieria-Santa Cruz,STB11681,Student Branch,Escuela Militar de Ingenieria-Santa Cruz,,0,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Universidad Autonoma Gabriel Rene Moreno,STB60200848,Student Branch,Universidad Autonoma Gabriel Rene Moreno,,5,12,No,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,1/3,Not Met
 Universidad Catolica Boliviana - Cochabamba,STB03232,Student Branch,Universidad Catolica Boliviana - Cochabamba,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad Catolica Boliviana La Paz,STB60821,Student Branch,Universidad Catolica Boliviana La Paz,,66,12,Yes,8,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidad Catolica Boliviana La Paz,STB60821,Student Branch,Universidad Catolica Boliviana La Paz,,67,12,Yes,8,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Loyola,STB00081,Student Branch,Universidad Loyola,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad Mayor de San Andres,STB13441,Student Branch,Universidad Mayor de San Andres,,141,12,Yes,41,,7,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidad Mayor de San Andres,STB13441,Student Branch,Universidad Mayor de San Andres,,142,12,Yes,43,,9,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Mayor de San Simon,STB09361,Student Branch,Universidad Mayor de San Simon,,31,12,Yes,10,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Nacional Siglo XX Potosi,STB60222590,Student Branch,Universidad Nacional Siglo XX Potosi,,25,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Universidad Privada Boliviana,STB06721,Student Branch,Universidad Privada Boliviana,,19,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
-Universidad Privada Boliviana La Paz,STB10066,Student Branch,Universidad Privada Boliviana La Paz,,49,12,Yes,65,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Universidad Privada Boliviana La Paz,STB10066,Student Branch,Universidad Privada Boliviana La Paz,,49,12,Yes,91,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Privada Boliviana-Santa Cruz,STB60230407,Student Branch,Universidad Privada Boliviana-Santa Cruz,,33,12,Yes,5,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universidad Privada Domingo Savio-Tarija,STB60223120,Student Branch,Universidad Privada Domingo Savio-Tarija,,9,12,No,0,,0,4,No,Yes,No,,Yes,Yes,Yes,Yes,Partial,0/3,Not Met
 Universidad Privada del Valle La Paz,STB02511,Student Branch,Universidad Privada del Valle La Paz,,5,12,No,0,,0,4,No,Yes,Yes,,Yes,No,Yes,No,Met,1/3,Not Met
@@ -37,24 +37,24 @@ University of Saint Francis Xavier,STB03108,Student Branch,University of Saint F
 "Universidad Catolica Boliviana La Paz,AES10",SBC60821H,Student Branch Chapter,Universidad Catolica Boliviana La Paz,AES10,10,6,Yes,2,1,3,2,No,Yes,,No,No,No,Yes,No,Partial,1/3,Not Met
 "Universidad Catolica Boliviana La Paz,AP03",SBC60821J,Student Branch Chapter,Universidad Catolica Boliviana La Paz,AP03,8,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Catolica Boliviana La Paz,C16",SBC60821B,Student Branch Chapter,Universidad Catolica Boliviana La Paz,C16,2,6,No,1,0,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
-"Universidad Catolica Boliviana La Paz,COM19",SBC60821A,Student Branch Chapter,Universidad Catolica Boliviana La Paz,COM19,8,6,Yes,6,5,1,2,Yes,Yes,,Yes,No,No,No,Yes,Met,3/3,Met
-"Universidad Catolica Boliviana La Paz,CS23",SBC60821I,Student Branch Chapter,Universidad Catolica Boliviana La Paz,CS23,11,6,Yes,4,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Catolica Boliviana La Paz,COM19",SBC60821A,Student Branch Chapter,Universidad Catolica Boliviana La Paz,COM19,8,6,Yes,18,6,0,2,Yes,Yes,,Yes,No,No,No,Yes,Met,3/3,Met
+"Universidad Catolica Boliviana La Paz,CS23",SBC60821I,Student Branch Chapter,Universidad Catolica Boliviana La Paz,CS23,11,6,Yes,4,2,3,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Catolica Boliviana La Paz,EMB18",SBC60821,Student Branch Chapter,Universidad Catolica Boliviana La Paz,EMB18,9,6,Yes,1,0,0,2,No,No,,No,No,Yes,No,No,Not Met,1/3,Not Met
 "Universidad Mayor de San Andres,AP03",SBC1344H,Student Branch Chapter,Universidad Mayor de San Andres,AP03,38,6,Yes,5,1,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Universidad Mayor de San Andres,C16",SBC1344E,Student Branch Chapter,Universidad Mayor de San Andres,C16,18,6,Yes,1,0,7,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Universidad Mayor de San Andres,CAS04",SBC1344C,Student Branch Chapter,Universidad Mayor de San Andres,CAS04,41,6,Yes,37,22,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Universidad Mayor de San Andres,COM19",SBC1344A,Student Branch Chapter,Universidad Mayor de San Andres,COM19,37,6,Yes,22,16,5,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Universidad Mayor de San Andres,EMB18",SBC1344F,Student Branch Chapter,Universidad Mayor de San Andres,EMB18,29,6,Yes,4,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Universidad Mayor de San Andres,NANO42",SBC1344D,Student Branch Chapter,Universidad Mayor de San Andres,NANO42,6,6,Yes,1,1,0,2,No,Yes,,No,Yes,No,No,No,Partial,1/3,Not Met
+"Universidad Mayor de San Andres,C16",SBC1344E,Student Branch Chapter,Universidad Mayor de San Andres,C16,18,6,Yes,1,0,8,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Universidad Mayor de San Andres,CAS04",SBC1344C,Student Branch Chapter,Universidad Mayor de San Andres,CAS04,41,6,Yes,38,22,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Mayor de San Andres,COM19",SBC1344A,Student Branch Chapter,Universidad Mayor de San Andres,COM19,37,6,Yes,35,17,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Mayor de San Andres,EMB18",SBC1344F,Student Branch Chapter,Universidad Mayor de San Andres,EMB18,29,6,Yes,14,4,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Mayor de San Andres,NANO42",SBC1344D,Student Branch Chapter,Universidad Mayor de San Andres,NANO42,21,6,Yes,1,1,1,2,No,Yes,,No,Yes,No,No,No,Partial,1/3,Not Met
 "Universidad Mayor de San Andres,PE31",SBC13441,Student Branch Chapter,Universidad Mayor de San Andres,PE31,4,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
-"Universidad Mayor de San Andres,RA24",SBC13441C,Student Branch Chapter,Universidad Mayor de San Andres,RA24,17,6,Yes,9,5,2,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Mayor de San Andres,RA24",SBC13441C,Student Branch Chapter,Universidad Mayor de San Andres,RA24,17,6,Yes,9,5,3,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Mayor de San Andres,TEM14",SBC1344G,Student Branch Chapter,Universidad Mayor de San Andres,TEM14,12,6,Yes,16,5,1,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
 "Universidad Mayor de San Simon,PE31",SBC09361,Student Branch Chapter,Universidad Mayor de San Simon,PE31,12,6,Yes,17,5,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Universidad Nacional Siglo XX Potosi,EMB18",SBC60222590,Student Branch Chapter,Universidad Nacional Siglo XX Potosi,EMB18,18,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"Universidad Nacional Siglo XX Potosi,EMB18",SBC60222590,Student Branch Chapter,Universidad Nacional Siglo XX Potosi,EMB18,18,6,Yes,1,1,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad Privada Boliviana La Paz,C16",SBC10066,Student Branch Chapter,Universidad Privada Boliviana La Paz,C16,9,6,Yes,23,4,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidad Privada Boliviana La Paz,CAS04",SBC10066C,Student Branch Chapter,Universidad Privada Boliviana La Paz,CAS04,14,6,Yes,13,5,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
+"Universidad Privada Boliviana La Paz,CAS04",SBC10066C,Student Branch Chapter,Universidad Privada Boliviana La Paz,CAS04,14,6,Yes,13,5,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Privada Boliviana La Paz,CIS11",SBC10066B,Student Branch Chapter,Universidad Privada Boliviana La Paz,CIS11,9,6,Yes,14,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Universidad Privada Boliviana La Paz,COM19",SBC10066A,Student Branch Chapter,Universidad Privada Boliviana La Paz,COM19,10,6,Yes,19,6,2,2,Yes,Yes,,Yes,No,Yes,Yes,No,Met,3/3,Met
+"Universidad Privada Boliviana La Paz,COM19",SBC10066A,Student Branch Chapter,Universidad Privada Boliviana La Paz,COM19,10,6,Yes,44,7,0,2,Yes,Yes,,Yes,No,Yes,Yes,No,Met,3/3,Met
 "Universidad Privada Boliviana,AP03",SBC06721E,Student Branch Chapter,Universidad Privada Boliviana,AP03,10,6,Yes,3,1,0,2,No,Yes,,Yes,Yes,No,Yes,Yes,Met,2/3,Not Met
 "Universidad Privada Boliviana,C16",SBC06721A,Student Branch Chapter,Universidad Privada Boliviana,C16,1,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Universidad Privada Boliviana,COM19",SBC06721D,Student Branch Chapter,Universidad Privada Boliviana,COM19,14,6,Yes,5,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -70,4 +70,4 @@ University of Saint Francis Xavier,STB03108,Student Branch,University of Saint F
 "Universidad Publica de El Alto,CAS04",SBC17991A,Student Branch Chapter,Universidad Publica de El Alto,CAS04,16,6,Yes,0,0,1,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Universidad Publica de El Alto,COM19",SBC17991,Student Branch Chapter,Universidad Publica de El Alto,COM19,25,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Universidad Publica de El Alto,PE31",SBC17991B,Student Branch Chapter,Universidad Publica de El Alto,PE31,18,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"University of Saint Francis Xavier,AP03",SBC03108,Student Branch Chapter,University of Saint Francis Xavier,AP03,7,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"University of Saint Francis Xavier,AP03",SBC03108,Student Branch Chapter,University of Saint Francis Xavier,AP03,7,6,Yes,5,0,3,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met

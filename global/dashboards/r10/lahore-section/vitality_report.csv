@@ -22,7 +22,7 @@ University of Lahore SIGHT,SBA14751S,Affinity Group,University of Lahore,SIGHT,1
 Bahauddin Zakariya University,STB18181,Student Branch,Bahauddin Zakariya University,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Bahria University-Lahore,STB64299,Student Branch,Bahria University-Lahore,,18,12,Yes,0,,8,4,No,Yes,Yes,,Yes,No,Yes,Yes,Met,2/3,Not Met
 Beaconhouse National University,STB11891,Student Branch,Beaconhouse National University,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-COMSATS University Islamabad-Lahore,STB02131,Student Branch,COMSATS University Islamabad-Lahore,,24,12,Yes,2,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
+COMSATS University Islamabad-Lahore,STB02131,Student Branch,COMSATS University Islamabad-Lahore,,25,12,Yes,2,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
 Cecos Univ Of Info Tech & Emerging Sci,STB12701,Student Branch,Cecos Univ Of Info Tech & Emerging Sci,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Faculty of Engineering-Lahore Leads University,STB16737,Student Branch,Faculty of Engineering-Lahore Leads University,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Forman Christian College,STB11762,Student Branch,Forman Christian College,,0,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
@@ -45,7 +45,7 @@ Superior University,STB15471,Student Branch,Superior University,,15,12,Yes,1,,0,
 UCET - The Islamia University of Bahawalpur,STB05611,Student Branch,UCET - The Islamia University of Bahawalpur,,68,12,Yes,4,,7,4,Yes,Yes,Yes,,Yes,No,No,No,Met,3/3,Met
 Univ Of Central Punjab,STB65141,Student Branch,Univ Of Central Punjab,,22,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Univ Of Engineering And Tech -  KSK,STB10049,Student Branch,Univ Of Engineering And Tech - KSK,,0,12,No,0,,0,4,No,Yes,No,,No,No,No,No,Partial,0/3,Not Met
-Univ of Engineering and Tech - Lahore,STB20631,Student Branch,Univ of Engineering and Tech - Lahore,,33,12,Yes,14,,0,4,Yes,Yes,Yes,,No,Yes,Yes,Yes,Met,3/3,Met
+Univ of Engineering and Tech - Lahore,STB20631,Student Branch,Univ of Engineering and Tech - Lahore,,35,12,Yes,14,,0,4,Yes,Yes,Yes,,No,Yes,Yes,Yes,Met,3/3,Met
 University of Chenab,STB60218245,Student Branch,University of Chenab,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 University of Engineering and Technology - Narowal,STB10140,Student Branch,University of Engineering and Technology - Narowal,,20,12,Yes,24,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 University of Gujrat,STB18121,Student Branch,University of Gujrat,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -93,9 +93,9 @@ University of the Punjab,STB15148,Student Branch,University of the Punjab,,17,12
 "Univ Of Central Punjab,SP01",SBC65141A,Student Branch Chapter,Univ Of Central Punjab,SP01,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ of Engineering and Tech - Lahore,C16",SBC20631B,Student Branch Chapter,Univ of Engineering and Tech - Lahore,C16,21,6,Yes,9,4,3,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "Univ of Engineering and Tech - Lahore,COM19",SBC206311,Student Branch Chapter,Univ of Engineering and Tech - Lahore,COM19,23,6,Yes,4,1,6,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Univ of Engineering and Tech - Lahore,IA34",SBC20631C,Student Branch Chapter,Univ of Engineering and Tech - Lahore,IA34,15,6,Yes,10,5,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
-"Univ of Engineering and Tech - Lahore,PE31",SBC20631A,Student Branch Chapter,Univ of Engineering and Tech - Lahore,PE31,19,6,Yes,8,4,0,2,Yes,Yes,,Yes,No,No,Yes,Yes,Met,3/3,Met
-"Univ of Engineering and Tech - Lahore,RA24",SBC20631D,Student Branch Chapter,Univ of Engineering and Tech - Lahore,RA24,6,6,Yes,9,5,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
+"Univ of Engineering and Tech - Lahore,IA34",SBC20631C,Student Branch Chapter,Univ of Engineering and Tech - Lahore,IA34,16,6,Yes,10,5,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
+"Univ of Engineering and Tech - Lahore,PE31",SBC20631A,Student Branch Chapter,Univ of Engineering and Tech - Lahore,PE31,20,6,Yes,8,4,0,2,Yes,Yes,,Yes,No,No,Yes,Yes,Met,3/3,Met
+"Univ of Engineering and Tech - Lahore,RA24",SBC20631D,Student Branch Chapter,Univ of Engineering and Tech - Lahore,RA24,7,6,Yes,9,5,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "University of Engineering and Tech - Narowal,COM19",SBC10140,Student Branch Chapter,University of Engineering and Technology - Narowal,COM19,7,6,Yes,22,8,0,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "University of Engineering and Tech - Narowal,EMB18",SBC10140B,Student Branch Chapter,University of Engineering and Technology - Narowal,EMB18,4,6,No,4,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,1/3,Not Met
 "University of Engineering and Tech - Narowal,PE31",SBC10140C,Student Branch Chapter,University of Engineering and Technology - Narowal,PE31,6,6,Yes,21,7,0,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
@@ -104,7 +104,7 @@ University of the Punjab,STB15148,Student Branch,University of the Punjab,,17,12
 "University of Lahore,IA34",SBC14751A,Student Branch Chapter,University of Lahore,IA34,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "University of Lahore,PE31",SBC14751,Student Branch Chapter,University of Lahore,PE31,7,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "University of Lahore,RA24",SBC14751B,Student Branch Chapter,University of Lahore,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"University of Lahore,SEN39",SBC14751D,Student Branch Chapter,University of Lahore,SEN39,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"University of Lahore,SEN39",SBC14751D,Student Branch Chapter,University of Lahore,SEN39,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "University of Lahore,SMC28",SBC14751C,Student Branch Chapter,University of Lahore,SMC28,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "University of Management & Technology - Lahore,C16",SBC62591,Student Branch Chapter,University of Management & Technology - Lahore,C16,3,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "University of Management & Technology-Lahore,COM19",SBC62591A,Student Branch Chapter,University of Management & Technology - Lahore,COM19,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met

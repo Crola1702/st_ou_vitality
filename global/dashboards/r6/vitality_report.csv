@@ -19,12 +19,12 @@ California State Univ Dominguez Hills,STB13591,Student Branch,California State U
 California State Univ San Bernardino,STB02591,Student Branch,California State University-San Bernardino,,28,12,Yes,5,,0,4,Yes,Yes,Yes,,Yes,No,Yes,No,Met,3/3,Met
 California State Univ-Fullerton,STB11581,Student Branch,California State University-Fullerton,,20,12,Yes,2,,0,4,No,Yes,No,,No,No,No,No,Partial,1/3,Not Met
 California State University-Bakersfield,STB14701,Student Branch,California State University-Bakersfield,,15,12,Yes,0,,0,4,No,Yes,Yes,,No,No,Yes,No,Met,2/3,Not Met
-California State University-Chico,STB04931,Student Branch,California State University-Chico,,16,12,Yes,0,,1,4,No,Yes,No,,No,No,No,No,Partial,1/3,Not Met
+California State University-Chico,STB04931,Student Branch,California State University-Chico,,15,12,Yes,0,,1,4,No,Yes,No,,No,No,No,No,Partial,1/3,Not Met
 California State University-East Bay,STB63651,Student Branch,California State University-East Bay,,32,12,Yes,1,,1,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 California State University-Fresno,STB03161,Student Branch,California State University-Fresno,,50,12,Yes,2,,1,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 California State University-Long Beach,STB03421,Student Branch,California State University-Long Beach,,34,12,Yes,14,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 California State University-Los Angeles,STB02991,Student Branch,California State University-Los Angeles,,19,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
-California State University-Northridge,STB04841,Student Branch,California State University-Northridge,,105,12,Yes,5,,4,4,Yes,Yes,Yes,,Yes,No,No,Yes,Met,3/3,Met
+California State University-Northridge,STB04841,Student Branch,California State University-Northridge,,106,12,Yes,5,,4,4,Yes,Yes,Yes,,Yes,No,No,Yes,Met,3/3,Met
 California State University-Sacramento,STB01701,Student Branch,California State University-Sacramento,,39,12,Yes,12,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Carnegie Mellon Silicon Valley,STB60094636,Student Branch,Carnegie Mellon Silicon Valley,,1,12,No,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,1/3,Not Met
 Central Washington Univ,STB21371,Student Branch,Central Washington University,,13,12,Yes,0,,3,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
@@ -66,7 +66,7 @@ Stanford University,STB01871,Student Branch,Stanford University,,235,12,Yes,9,,1
 US Naval Postgraduate School,STB02081,Student Branch,US Naval Postgraduate School,,30,12,Yes,0,,0,4,No,No,Yes,,No,No,Yes,No,Partial,1/3,Not Met
 University of Alaska Fairbanks,STB00061,Student Branch,University of Alaska Fairbanks,,11,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 University of Alaska-Anchorage,STB09931,Student Branch,University of Alaska-Anchorage,,17,12,Yes,2,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
-University of Arizona,STB00111,Student Branch,University of Arizona,,74,12,Yes,20,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+University of Arizona,STB00111,Student Branch,University of Arizona,,75,12,Yes,20,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 University of Arizona South,STB17691,Student Branch,University of Arizona South,,6,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 University of California Santa Cruz,STB95011,Student Branch,University of California Santa Cruz,,88,12,Yes,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 University of California-Berkeley,STB00271,Student Branch,University of California-Berkeley,,397,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,No,No,Met,2/3,Not Met
@@ -77,7 +77,7 @@ University of California-Merced,STB60053368,Student Branch,University of Califor
 University of California-Riverside,STB03851,Student Branch,University of California-Riverside,,66,12,Yes,1,,3,4,No,Yes,No,,Yes,Yes,Yes,No,Partial,1/3,Not Met
 University of California-San Diego,STB81791,Student Branch,University of California-San Diego,,341,12,Yes,9,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 University of California-Santa Barbara,STB04941,Student Branch,University of California-Santa Barbara,,70,12,Yes,1,,1,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
-University of Hawaii at Manoa,STB04491,Student Branch,University of Hawaii at Manoa,,62,12,Yes,18,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+University of Hawaii at Manoa,STB04491,Student Branch,University of Hawaii at Manoa,,63,12,Yes,18,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 University of Idaho,STB00711,Student Branch,University of Idaho,,31,12,Yes,2,,0,4,No,Yes,Yes,,No,No,Yes,Yes,Met,2/3,Not Met
 University of Nevada-Las Vegas,STB24041,Student Branch,University of Nevada-Las Vegas,,38,12,Yes,3,,0,4,No,Yes,Yes,,Yes,No,No,No,Met,2/3,Not Met
 University of Nevada-Reno,STB01231,Student Branch,University of Nevada-Reno,,78,12,Yes,6,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -87,7 +87,7 @@ University of Southern California,STB01831,Student Branch,University of Southern
 University of Utah,STB02101,Student Branch,University of Utah,,105,12,Yes,1,,0,4,No,Yes,No,,No,No,No,No,Partial,1/3,Not Met
 University of Washington Bothell,STB09921,Student Branch,University of Washington Bothell,,41,12,Yes,2,,4,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 University of Washington Tacoma,STB13781,Student Branch,University of Washington Tacoma,,35,12,Yes,53,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-University of Washington-Seattle,STB02241,Student Branch,University of Washington-Seattle,,208,12,Yes,0,,1,4,No,Yes,No,,Yes,Yes,Yes,No,Partial,1/3,Not Met
+University of Washington-Seattle,STB02241,Student Branch,University of Washington-Seattle,,209,12,Yes,0,,1,4,No,Yes,No,,Yes,Yes,Yes,No,Partial,1/3,Not Met
 University of the Pacific,STB05711,Student Branch,University of the Pacific,,7,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Utah State University,STB02091,Student Branch,Utah State University,,36,12,Yes,0,,1,4,No,Yes,Yes,,Yes,Yes,No,No,Met,2/3,Not Met
 Utah Valley University,STB12121,Student Branch,Utah Valley University,,9,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
@@ -150,8 +150,8 @@ Western Washington University,STB98091,Student Branch,Western Washington Univers
 "University of California-Riverside,ED15",SBC038511,Student Branch Chapter,University of California-Riverside,ED15,1,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "University of California-Santa Barbara,C16",SBC04941,Student Branch Chapter,University of California-Santa Barbara,C16,3,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "University of California-Santa Barbara,PHO36",SBC04941A,Student Branch Chapter,University of California-Santa Barbara,PHO36,8,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
-"University of Hawaii at Manoa, MTT17",SBC04491A,Student Branch Chapter,University of Hawaii at Manoa,MTT17,7,6,Yes,7,7,1,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
-"University of Hawaii at Manoa,RA24",SBC04491C,Student Branch Chapter,University of Hawaii at Manoa,RA24,11,6,Yes,5,4,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"University of Hawaii at Manoa, MTT17",SBC04491A,Student Branch Chapter,University of Hawaii at Manoa,MTT17,8,6,Yes,7,7,1,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
+"University of Hawaii at Manoa,RA24",SBC04491C,Student Branch Chapter,University of Hawaii at Manoa,RA24,12,6,Yes,5,4,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "University of Hawaii at Manoa,SSC37",SBC04491B,Student Branch Chapter,University of Hawaii at Manoa,SSC37,6,6,Yes,8,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "University of Idaho,PE31",SBC00711A,Student Branch Chapter,University of Idaho,PE31,7,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "University of Nevada-Reno,IA34",SBC01231A,Student Branch Chapter,University of Nevada-Reno,IA34,2,6,No,3,2,0,2,Yes,Yes,,Yes,No,No,No,No,Met,2/3,Not Met

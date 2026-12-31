@@ -515,3 +515,132 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-30,SBC18671A,Student Branch Chapter,Wayamba University of Sri Lanka,IA34,16,2,Yes,No,Met,Not Met
 2026-12-30,SBC18671C,Student Branch Chapter,Wayamba University of Sri Lanka,MTT17,11,2,Yes,No,Met,Not Met
 2026-12-30,SBC18671D,Student Branch Chapter,Wayamba University of Sri Lanka,RA24,11,2,Yes,No,Met,Not Met
+2026-12-31,SBA20140,Affinity Group,KDU - Gen. Sir John Kotelawala Defence University,WIE,24,3,Yes,Yes,Met,Met
+2026-12-31,SBA17761,Affinity Group,Informatics Institute of Technology,WIE,191,3,Yes,Yes,Met,Met
+2026-12-31,SBA64625S,Affinity Group,National School of Business Management NSBM,Group,130,1,Yes,No,Partial,Not Met
+2026-12-31,SBA64625,Affinity Group,National School of Business Management NSBM,WIE,72,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBA64278,Affinity Group,Open University of Sri Lanka,WIE,13,1,Yes,No,Partial,Not Met
+2026-12-31,SBA10153,Affinity Group,Rajarata University of Sri Lanka,WIE,11,1,Yes,No,Partial,Not Met
+2026-12-31,SBA15150,Affinity Group,Sabaragamuwa University of Sri Lanka,WIE,29,3,Yes,Yes,Met,Met
+2026-12-31,SBA99093,Affinity Group,South Eastern University of Sri Lanka,WIE,6,1,Yes,No,Partial,Not Met
+2026-12-31,SBA08341,Affinity Group,Sri Lanka Institute of Information Technology,WIE,27,1,Yes,No,Not Met,Not Met
+2026-12-31,SBA10125,Affinity Group,Sri Lanka Technological Campus,WIE,20,3,Yes,Yes,Met,Met
+2026-12-31,SBA10040,Affinity Group,Univ Of Kelaniya,WIE,9,1,Yes,No,Not Met,Not Met
+2026-12-31,SBA04641,Affinity Group,University of Colombo School of Computing,WIE,2,0,No,No,Not Met,Not Met
+2026-12-31,SBA11373,Affinity Group,University of Jaffna,WIE,79,3,Yes,Yes,Met,Met
+2026-12-31,SBA10741,Affinity Group,University of Moratuwa-Sri Lanka,WIE,27,2,Yes,No,Met,Not Met
+2026-12-31,SBA18711,Affinity Group,University of Peradeniya,WIE,4,1,No,Yes,Partial,Not Met
+2026-12-31,SBA10441,Affinity Group,University of Ruhuna,WIE,10,2,Yes,Yes,Not Met,Not Met
+2026-12-31,SBA10088,Affinity Group,University of Sri Jayewardenepura,WIE,37,3,Yes,Yes,Met,Met
+2026-12-31,SBA10167,Affinity Group,University of Vavuniya,WIE,92,2,Yes,Yes,Not Met,Not Met
+2026-12-31,SBA17481,Affinity Group,Uva Wellassa University,WIE,11,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBA18671,Affinity Group,Wayamba University of Sri Lanka,WIE,35,2,Yes,No,Met,Not Met
+2026-12-31,STB60108955,Student Branch,CINEC - Colombo Intl Nautical & Engr. College,,108,3,Yes,Yes,Met,Met
+2026-12-31,STB60228807,Student Branch,Curtin University Colombo,,125,3,Yes,Yes,Met,Met
+2026-12-31,STB20140,Student Branch,KDU - Gen. Sir John Kotelawala Defence University,,225,3,Yes,Yes,Met,Met
+2026-12-31,STB17761,Student Branch,Informatics Institute of Technology,,726,3,Yes,Yes,Met,Met
+2026-12-31,STB60227623,Student Branch,International College of Business and Technology,,49,2,Yes,No,Met,Not Met
+2026-12-31,STB66424,Student Branch,National Inst of Business Management-Sri Lanka,,275,3,Yes,Yes,Met,Met
+2026-12-31,STB64625,Student Branch,National School of Business Management NSBM,,179,1,Yes,No,Partial,Not Met
+2026-12-31,STB64278,Student Branch,Open University of Sri Lanka,,64,3,Yes,Yes,Met,Met
+2026-12-31,STB10153,Student Branch,Rajarata University of Sri Lanka,,97,3,Yes,Yes,Met,Met
+2026-12-31,STB15150,Student Branch,Sabaragamuwa University of Sri Lanka,,132,3,Yes,Yes,Met,Met
+2026-12-31,STB99093,Student Branch,South Eastern University of Sri Lanka,,14,2,Yes,No,Met,Not Met
+2026-12-31,STB08341,Student Branch,Sri Lanka Institute of Information Technology,,394,3,Yes,Yes,Met,Met
+2026-12-31,STB10125,Student Branch,Sri Lanka Technological Campus,,103,3,Yes,Yes,Met,Met
+2026-12-31,STB10040,Student Branch,Univ Of Kelaniya,,70,1,Yes,No,Partial,Not Met
+2026-12-31,STB04641,Student Branch,University of Colombo School of Computing,,94,2,Yes,Yes,Partial,Not Met
+2026-12-31,STB11373,Student Branch,University of Jaffna,,185,3,Yes,Yes,Met,Met
+2026-12-31,STB10741,Student Branch,University of Moratuwa-Sri Lanka,,383,2,Yes,Yes,Partial,Not Met
+2026-12-31,STB18711,Student Branch,University of Peradeniya,,73,2,Yes,Yes,Partial,Not Met
+2026-12-31,STB10441,Student Branch,University of Ruhuna,,141,3,Yes,Yes,Met,Met
+2026-12-31,STB10088,Student Branch,University of Sri Jayewardenepura,,205,3,Yes,Yes,Met,Met
+2026-12-31,STB10167,Student Branch,University of Vavuniya,,157,3,Yes,Yes,Met,Met
+2026-12-31,STB11372,Student Branch,University of Vocational Technology,,33,1,Yes,No,Partial,Not Met
+2026-12-31,STB17481,Student Branch,Uva Wellassa University,,92,2,Yes,Yes,Partial,Not Met
+2026-12-31,STB18671,Student Branch,Wayamba University of Sri Lanka,,106,3,Yes,Yes,Met,Met
+2026-12-31,SBC60108955,Student Branch Chapter,CINEC - Colombo Intl Nautical & Engr. College,SP01,11,2,Yes,No,Met,Not Met
+2026-12-31,SBC20140,Student Branch Chapter,KDU - Gen. Sir John Kotelawala Defence University,PE31,9,2,Yes,No,Met,Not Met
+2026-12-31,SBC20140A,Student Branch Chapter,KDU - Gen. Sir John Kotelawala Defence University,COM19,10,1,Yes,No,Not Met,Not Met
+2026-12-31,SBC20140C,Student Branch Chapter,KDU - Gen. Sir John Kotelawala Defence University,EMB18,3,0,No,No,Not Met,Not Met
+2026-12-31,SBC20140B,Student Branch Chapter,KDU - Gen. Sir John Kotelawala Defence University,C16,7,1,Yes,No,Partial,Not Met
+2026-12-31,SBC17761,Student Branch Chapter,Informatics Institute of Technology,C16,309,3,Yes,Yes,Met,Met
+2026-12-31,SBC17761B,Student Branch Chapter,Informatics Institute of Technology,CIS11,88,3,Yes,Yes,Met,Met
+2026-12-31,SBC17761C,Student Branch Chapter,Informatics Institute of Technology,EMB18,26,2,Yes,No,Met,Not Met
+2026-12-31,SBC17761A,Student Branch Chapter,Informatics Institute of Technology,RA24,294,3,Yes,Yes,Met,Met
+2026-12-31,SBC64625,Student Branch Chapter,National School of Business Management NSBM,C16,50,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC10153A,Student Branch Chapter,Rajarata University of Sri Lanka,IA34,39,2,Yes,No,Met,Not Met
+2026-12-31,SBC10153,Student Branch Chapter,Rajarata University of Sri Lanka,RA24,1,1,No,Yes,Partial,Not Met
+2026-12-31,SBC15150C,Student Branch Chapter,Sabaragamuwa University of Sri Lanka,C16,16,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC15150CA,Student Branch Chapter,Sabaragamuwa University of Sri Lanka,GRS29,13,2,Yes,No,Met,Not Met
+2026-12-31,SBC99093,Student Branch Chapter,South Eastern University of Sri Lanka,C16,1,0,No,No,Partial,Not Met
+2026-12-31,SBC99093B,Student Branch Chapter,South Eastern University of Sri Lanka,IE13,5,1,No,No,Met,Not Met
+2026-12-31,SBC99093A,Student Branch Chapter,South Eastern University of Sri Lanka,PE31,1,0,No,No,Partial,Not Met
+2026-12-31,SBC08341E,Student Branch Chapter,Sri Lanka Institute of Information Technology,COM19,11,2,Yes,No,Met,Not Met
+2026-12-31,SBC08341C,Student Branch Chapter,Sri Lanka Institute of Information Technology,EMB18,3,0,No,No,Not Met,Not Met
+2026-12-31,SBC08341,Student Branch Chapter,Sri Lanka Institute of Information Technology,PE31,4,1,No,No,Met,Not Met
+2026-12-31,SBC08341B,Student Branch Chapter,Sri Lanka Institute of Information Technology,C16,25,3,Yes,Yes,Met,Met
+2026-12-31,SBC08341A,Student Branch Chapter,Sri Lanka Institute of Information Technology,IA34,78,3,Yes,Yes,Met,Met
+2026-12-31,SBC08341D,Student Branch Chapter,Sri Lanka Institute of Information Technology,RA24,39,1,Yes,No,Partial,Not Met
+2026-12-31,SBC10125A,Student Branch Chapter,Sri Lanka Technological Campus,C16,18,3,Yes,Yes,Met,Met
+2026-12-31,SBC10125B,Student Branch Chapter,Sri Lanka Technological Campus,IA34,9,2,Yes,No,Met,Not Met
+2026-12-31,SBC10125,Student Branch Chapter,Sri Lanka Technological Campus,IE13,11,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC10040,Student Branch Chapter,Univ Of Kelaniya,C16,3,0,No,No,Not Met,Not Met
+2026-12-31,SBC10040A,Student Branch Chapter,Univ Of Kelaniya,IE13,9,2,Yes,No,Met,Not Met
+2026-12-31,SBC04641,Student Branch Chapter,University of Colombo School of Computing,C16,6,1,Yes,No,Partial,Not Met
+2026-12-31,SBC11373A,Student Branch Chapter,University of Jaffna,C16,7,2,Yes,No,Met,Not Met
+2026-12-31,SBC11373D,Student Branch Chapter,University of Jaffna,CIS11,22,3,Yes,Yes,Met,Met
+2026-12-31,SBC11373F,Student Branch Chapter,University of Jaffna,COM19,13,1,Yes,No,Not Met,Not Met
+2026-12-31,SBC11373E,Student Branch Chapter,University of Jaffna,ED15/NANO42,57,2,Yes,No,Met,Not Met
+2026-12-31,SBC11373,Student Branch Chapter,University of Jaffna,PE31,2,0,No,No,Not Met,Not Met
+2026-12-31,SBC11373B,Student Branch Chapter,University of Jaffna,RA24,6,1,Yes,No,Not Met,Not Met
+2026-12-31,SBC11373C,Student Branch Chapter,University of Jaffna,SP01,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC10741R,Student Branch Chapter,University of Moratuwa-Sri Lanka,AP03,9,2,Yes,No,Met,Not Met
+2026-12-31,SBC10741C,Student Branch Chapter,University of Moratuwa-Sri Lanka,C16,14,1,Yes,No,Partial,Not Met
+2026-12-31,SBC10741Q,Student Branch Chapter,University of Moratuwa-Sri Lanka,CAS04,9,1,Yes,No,Partial,Not Met
+2026-12-31,SBC10741M,Student Branch Chapter,University of Moratuwa-Sri Lanka,CIS11,8,2,Yes,No,Met,Not Met
+2026-12-31,SBC10741F,Student Branch Chapter,University of Moratuwa-Sri Lanka,COM19,8,1,Yes,No,Partial,Not Met
+2026-12-31,SBC10741D,Student Branch Chapter,University of Moratuwa-Sri Lanka,EMB18,16,2,Yes,Yes,Not Met,Not Met
+2026-12-31,SBC10741O,Student Branch Chapter,University of Moratuwa-Sri Lanka,GRS29,31,3,Yes,Yes,Met,Met
+2026-12-31,SBC10741E,Student Branch Chapter,University of Moratuwa-Sri Lanka,IA34,12,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC10741H,Student Branch Chapter,University of Moratuwa-Sri Lanka,IE13,7,1,Yes,No,Partial,Not Met
+2026-12-31,SBC10741N,Student Branch Chapter,University of Moratuwa-Sri Lanka,ITSS38,1,0,No,No,Not Met,Not Met
+2026-12-31,SBC10741P,Student Branch Chapter,University of Moratuwa-Sri Lanka,MTT17,9,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC10741I,Student Branch Chapter,University of Moratuwa-Sri Lanka,NPS05,2,1,No,No,Met,Not Met
+2026-12-31,SBC10741K,Student Branch Chapter,University of Moratuwa-Sri Lanka,PC26,1,0,No,No,Partial,Not Met
+2026-12-31,SBC10741A,Student Branch Chapter,University of Moratuwa-Sri Lanka,PE31,13,3,Yes,Yes,Met,Met
+2026-12-31,SBC10741G,Student Branch Chapter,University of Moratuwa-Sri Lanka,PEL35,9,1,Yes,No,Partial,Not Met
+2026-12-31,SBC10741B,Student Branch Chapter,University of Moratuwa-Sri Lanka,RA24,9,2,Yes,Yes,Not Met,Not Met
+2026-12-31,SBC10741J,Student Branch Chapter,University of Moratuwa-Sri Lanka,SP01,17,2,Yes,No,Met,Not Met
+2026-12-31,SBC10741L,Student Branch Chapter,University of Moratuwa-Sri Lanka,TEM14,7,1,Yes,No,Not Met,Not Met
+2026-12-31,SBC18711B,Student Branch Chapter,University of Peradeniya,IA34,4,1,No,Yes,Partial,Not Met
+2026-12-31,SBC18711A,Student Branch Chapter,University of Peradeniya,PE31,2,0,No,No,Partial,Not Met
+2026-12-31,SBC18711F,Student Branch Chapter,University of Peradeniya,C16,9,2,Yes,Yes,Not Met,Not Met
+2026-12-31,SBC18711E,Student Branch Chapter,University of Peradeniya,COM19,4,2,No,Yes,Met,Not Met
+2026-12-31,SBC18711C,Student Branch Chapter,University of Peradeniya,MTT17,0,0,No,No,Partial,Not Met
+2026-12-31,SBC18711D,Student Branch Chapter,University of Peradeniya,RA24,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC10441E,Student Branch Chapter,University of Ruhuna,C16,10,1,Yes,No,Not Met,Not Met
+2026-12-31,SBC10441H,Student Branch Chapter,University of Ruhuna,CIS11,6,2,Yes,No,Met,Not Met
+2026-12-31,SBC10441D,Student Branch Chapter,University of Ruhuna,COM19,18,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC10441A,Student Branch Chapter,University of Ruhuna,IA34,8,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC10441F,Student Branch Chapter,University of Ruhuna,IE13,8,2,Yes,No,Met,Not Met
+2026-12-31,SBC10441G,Student Branch Chapter,University of Ruhuna,PC26,5,1,No,No,Met,Not Met
+2026-12-31,SBC10441C,Student Branch Chapter,University of Ruhuna,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC10441I,Student Branch Chapter,University of Ruhuna,PEL35,14,3,Yes,Yes,Met,Met
+2026-12-31,SBC10441B,Student Branch Chapter,University of Ruhuna,RA24,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC10088A,Student Branch Chapter,University of Sri Jayewardenepura,C16,17,3,Yes,Yes,Met,Met
+2026-12-31,SBC10088D,Student Branch Chapter,University of Sri Jayewardenepura,COM19,18,3,Yes,Yes,Met,Met
+2026-12-31,SBC10088B,Student Branch Chapter,University of Sri Jayewardenepura,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-31,SBC10088F,Student Branch Chapter,University of Sri Jayewardenepura,GRS29,13,2,Yes,No,Met,Not Met
+2026-12-31,SBC10088,Student Branch Chapter,University of Sri Jayewardenepura,IE13,11,3,Yes,Yes,Met,Met
+2026-12-31,SBC10088C,Student Branch Chapter,University of Sri Jayewardenepura,PE31,18,3,Yes,Yes,Met,Met
+2026-12-31,SBC10088E,Student Branch Chapter,University of Sri Jayewardenepura,SP01,10,2,Yes,No,Met,Not Met
+2026-12-31,SBC10167,Student Branch Chapter,University of Vavuniya,C16,28,1,Yes,No,Not Met,Not Met
+2026-12-31,SBC17481B,Student Branch Chapter,Uva Wellassa University,C16,7,2,Yes,No,Met,Not Met
+2026-12-31,SBC17481A,Student Branch Chapter,Uva Wellassa University,IA34,12,1,Yes,No,Partial,Not Met
+2026-12-31,SBC17481,Student Branch Chapter,Uva Wellassa University,RA24,4,1,No,No,Met,Not Met
+2026-12-31,SBC18671,Student Branch Chapter,Wayamba University of Sri Lanka,C16,23,2,Yes,No,Met,Not Met
+2026-12-31,SBC18671B,Student Branch Chapter,Wayamba University of Sri Lanka,COM19,17,2,Yes,No,Met,Not Met
+2026-12-31,SBC18671A,Student Branch Chapter,Wayamba University of Sri Lanka,IA34,16,2,Yes,No,Met,Not Met
+2026-12-31,SBC18671C,Student Branch Chapter,Wayamba University of Sri Lanka,MTT17,11,2,Yes,No,Met,Not Met
+2026-12-31,SBC18671D,Student Branch Chapter,Wayamba University of Sri Lanka,RA24,11,2,Yes,No,Met,Not Met

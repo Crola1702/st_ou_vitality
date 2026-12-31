@@ -35,7 +35,7 @@ Franklin Univ,STB02482,Student Branch,Franklin Univ,,3,12,No,0,,0,4,No,No,No,,No
 Gannon Univ,STB00621,Student Branch,Gannon Univ,,4,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Geneva College,STB88601,Student Branch,Geneva College,,0,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 George Mason University,STB93701,Student Branch,George Mason University,,157,12,Yes,7,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-George Washington Univ,STB00631,Student Branch,George Washington Univ,,65,12,Yes,11,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+George Washington Univ,STB00631,Student Branch,George Washington Univ,,64,12,Yes,11,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Grove City College,STB05671,Student Branch,Grove City College,,2,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Harrisburg University of Science & Technology,STB60102242,Student Branch,Harrisburg University of Science & Technology,,20,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
 Howard Univ,STB00701,Student Branch,Howard Univ,,18,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
@@ -71,7 +71,7 @@ Sinclair College,STB04542,Student Branch,Sinclair College,,2,12,No,0,,0,4,No,No,
 Stark State College,STB35092,Student Branch,Stark State College,,11,12,No,11,,0,4,Yes,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Steubenville Franciscan Univ Of,STB10581,Student Branch,Steubenville Franciscan Univ Of,,13,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Swarthmore College,STB01891,Student Branch,Swarthmore College,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Temple University,STB04241,Student Branch,Temple University,,129,12,Yes,5,,7,4,Yes,Yes,Yes,,Yes,No,No,No,Met,3/3,Met
+Temple University,STB04241,Student Branch,Temple University,,131,12,Yes,5,,7,4,Yes,Yes,Yes,,Yes,No,No,No,Met,3/3,Met
 The Air Force Inst Of Tech,STB03331,Student Branch,The Air Force Inst Of Tech,,11,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 U S Naval Academy,STB02071,Student Branch,U S Naval Academy,,0,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Univ of Maryland Eastern Shore,STB60731,Student Branch,Univ of Maryland Eastern Shore,,3,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
@@ -88,7 +88,7 @@ University of Scranton,STB94801,Student Branch,University of Scranton,,34,12,Yes
 University of the District of Columbia,STB86152,Student Branch,University of the District of Columbia,,7,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Villanova University,STB02171,Student Branch,Villanova University,,36,12,Yes,3,,1,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
 West Virginia Inst Of Tech,STB03231,Student Branch,West Virginia Inst Of Tech,,2,12,No,1,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
-West Virginia University,STB02281,Student Branch,West Virginia Univ,,60,12,Yes,10,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+West Virginia University,STB02281,Student Branch,West Virginia Univ,,61,12,Yes,10,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Widener Univ,STB01491,Student Branch,Widener Univ,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Wilkes University,STB79501,Student Branch,Wilkes University,,13,12,Yes,5,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Wright State Univ,STB12081,Student Branch,Wright State Univ,,18,12,Yes,0,,7,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
@@ -100,7 +100,7 @@ Zane State College,STB32012,Student Branch,Zane State College,,0,12,No,0,,0,4,No
 "Drexel University,EMB18",SBC0055A,Student Branch Chapter,Drexel University,EMB18,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "George Mason University, C16",SBC93701,Student Branch Chapter,George Mason University,C16,16,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "George Mason University,CT08",SBC9370A,Student Branch Chapter,George Mason University,CT08,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"George Washington Univ, PE31/IA34",SBC00631B,Student Branch Chapter,George Washington Univ,PE31/IA34,6,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,Yes,Met,2/3,Not Met
+"George Washington Univ, PE31/IA34",SBC00631B,Student Branch Chapter,George Washington Univ,PE31/IA34,5,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,Yes,Met,1/3,Not Met
 "George Washington Univ,C16",SBC00631,Student Branch Chapter,George Washington Univ,C16,11,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "George Washington Univ,COM19",SBC0063A,Student Branch Chapter,George Washington Univ,COM19,3,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Lehigh University,PE31",SBC00891A,Student Branch Chapter,Lehigh University,PE31,4,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
@@ -132,5 +132,5 @@ Zane State College,STB32012,Student Branch,Zane State College,,0,12,No,0,,0,4,No
 "University of Pittsburgh,RA24",SBC01521A,Student Branch Chapter,University of Pittsburgh,RA24,4,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
 "University of Scranton,ED15",SBC94801,Student Branch Chapter,University of Scranton,ED15,0,6,No,0,0,2,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "West Virginia Univ, PE31",SBC02281A,Student Branch Chapter,West Virginia Univ,PE31,2,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
-"West Virginia Univ,C16",SBC02281,Student Branch Chapter,West Virginia Univ,C16,13,6,Yes,6,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"West Virginia Univ,C16",SBC02281,Student Branch Chapter,West Virginia Univ,C16,14,6,Yes,8,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Wright State Univ,C16",SBC12081,Student Branch Chapter,Wright State Univ,C16,1,6,No,0,0,2,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met

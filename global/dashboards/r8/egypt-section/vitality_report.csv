@@ -67,7 +67,7 @@ Fayoum University,STB04521,Student Branch,Fayoum University,,9,12,No,2,,4,4,No,Y
 Future University in Egypt (FUE),STB11529,Student Branch,Future University in Egypt (FUE),,1,12,No,0,,5,4,No,No,No,,Yes,No,No,No,Not Met,0/3,Not Met
 Galala University,STB60204436,Student Branch,Galala University,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 German University in Cairo,STB65741,Student Branch,German University in Cairo,,19,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
-Giza Engineering Institute,STB60237754,Student Branch,Giza Engineering Institute,,20,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
+Giza Engineering Institute,STB60237754,Student Branch,Giza Engineering Institute,,21,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Heliopolis University-Cairo,STB99104,Student Branch,Heliopolis University-Cairo,,11,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Helwan International Technological University,STB60238494,Student Branch,Helwan International Technological University,,23,12,Yes,0,,4,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Helwan University - Mataria,STB10035,Student Branch,Helwan University - Mataria,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -94,7 +94,7 @@ Misr International University,STB03226,Student Branch,Misr International Univers
 Misr University for Science & Technology,STB10411,Student Branch,Misr University for Science & Technology,,49,12,Yes,15,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Modern Academy for Engineering and Technology,STB10341,Student Branch,Modern Academy for Engineering and Technology,,13,12,Yes,4,,0,4,Yes,No,Yes,,No,No,No,No,Partial,2/3,Not Met
 Modern Univ for Tech and Info,STB60237761,Student Branch,Modern Univ for Tech and Info,,28,12,Yes,20,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
-Nahda University,STB60211131,Student Branch,Nahda University,,35,12,Yes,0,,2,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
+Nahda University,STB60211131,Student Branch,Nahda University,,34,12,Yes,0,,2,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Newgiza University,STB60205305,Student Branch,Newgiza University,,5,12,No,0,,0,4,No,Yes,No,,Yes,No,No,No,Partial,0/3,Not Met
 Nile University,STB15321,Student Branch,Nile University,,35,12,Yes,6,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Obour Computer Science High Institute,STB60218206,Student Branch,Obour Computer Science High Institute,,24,12,Yes,2,,44,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
@@ -126,10 +126,10 @@ Zewail City of Science and Technology,STB16736,Student Branch,Zewail City of Sci
 "Arab Academy for Science and Tech - Cairo, IA34",SBC03091A,Student Branch Chapter,Arab Academy for Sci Tech & Maritime Trans-Cairo,IA34,1,6,No,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
 "Assiut University,C16",SBC14991,Student Branch Chapter,Assiut University,C16,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Benha University - Benha,C16",SBC18951A,Student Branch Chapter,Benha University - Benha,C16,30,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
-"Benha University,RA24",SBC18951,Student Branch Chapter,Benha University - Benha,RA24,13,6,Yes,41,39,3,2,Yes,Yes,,No,No,Yes,Yes,No,Partial,2/3,Not Met
+"Benha University,RA24",SBC18951,Student Branch Chapter,Benha University - Benha,RA24,13,6,Yes,44,42,0,2,Yes,Yes,,No,No,Yes,Yes,No,Partial,2/3,Not Met
 "Beni-Suef University,AES10/IE13",SBC10103A,Student Branch Chapter,Beni-Suef University,AES10/IE13,12,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Beni-Suef University,CIS11/C16",SBC10103,Student Branch Chapter,Beni-Suef University,CIS11/C16,12,6,Yes,1,1,0,2,No,Yes,,Yes,Yes,No,No,No,Met,2/3,Not Met
-"British University in Egypt,SEN39",SBC16251,Student Branch Chapter,British University in Egypt,SEN39,0,6,No,2,2,0,2,Yes,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"British University in Egypt,SEN39",SBC16251,Student Branch Chapter,British University in Egypt,SEN39,8,6,Yes,2,2,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "Cairo University, EMB18",SBC0311B,Student Branch Chapter,Cairo University,EMB18,13,6,Yes,8,2,1,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
 "Cairo University,C16",SBC0311A,Student Branch Chapter,Cairo University,C16,24,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
 "Cairo University,RA24",SBC03111B,Student Branch Chapter,Cairo University,RA24,4,6,No,0,0,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,0/3,Not Met
@@ -140,7 +140,7 @@ Zewail City of Science and Technology,STB16736,Student Branch,Zewail City of Sci
 "Egypt University of Informatics,COM19",SBC60211912A,Student Branch Chapter,Egypt University of Informatics,COM19,7,6,Yes,0,0,0,2,No,Yes,,No,Yes,No,No,No,Partial,1/3,Not Met
 "Egypt University of Informatics,RA24",SBC60211912C,Student Branch Chapter,Egypt University of Informatics,RA24,4,6,No,1,1,1,2,No,No,,No,Yes,Yes,No,No,Not Met,0/3,Not Met
 "Egypt University of Informatics,SSC37",SBC60211912D,Student Branch Chapter,Egypt University of Informatics,SSC37,6,6,Yes,5,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Egypt University of Informatics,SYSC45",SBC60211912B,Student Branch Chapter,Egypt University of Informatics,SYSC45,4,6,No,4,0,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,0/3,Not Met
+"Egypt University of Informatics,SYSC45",SBC60211912B,Student Branch Chapter,Egypt University of Informatics,SYSC45,6,6,Yes,4,0,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
 "Egypt-Japan Univ of Science and Technology,COM19",SBC35734E,Student Branch Chapter,Egypt-Japan University of Science and Technology,COM19,26,6,Yes,0,0,1,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Egypt-Japan University of Science and Tech,C16",SBC35734C,Student Branch Chapter,Egypt-Japan University of Science and Technology,C16,51,6,Yes,29,13,9,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
 "Egypt-Japan University of Science and Tech,EMB18",SBC35734A,Student Branch Chapter,Egypt-Japan University of Science and Technology,EMB18,22,6,Yes,20,9,8,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
@@ -148,7 +148,7 @@ Zewail City of Science and Technology,STB16736,Student Branch,Zewail City of Sci
 "Egypt-Japan University of Science and Tech,RA24",SBC35734B,Student Branch Chapter,Egypt-Japan University of Science and Technology,RA24,24,6,Yes,19,5,3,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "El Shorouk Academy,PE31",SBC15158A,Student Branch Chapter,El Shorouk Academy,PE31,2,6,No,1,0,9,2,No,Yes,,No,Yes,No,No,No,Partial,0/3,Not Met
 "El-Gazeera Higher Inst of Engineering & Tech, IA34",SBC15130A,Student Branch Chapter,El-Gazeera Higher Institute of Engineering & Tech,IA34,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
-"ElSewedy Univ of Technology,SEN39/AP03/IA34/COM19",SBC60227963A,Student Branch Chapter,ElSewedy University of Technology,SEN39/AP03/IA34/COM19,19,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"ElSewedy Univ of Technology,SEN39/AP03/IA34/COM19",SBC60227963A,Student Branch Chapter,ElSewedy University of Technology,SEN39/AP03/IA34/COM19,20,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "ElSewedy University of Technology,AES10",SBC60227963,Student Branch Chapter,ElSewedy University of Technology,AES10,6,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "German University in Cairo,RA24",SBC65741,Student Branch Chapter,German University in Cairo,RA24,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Heliopolis University-Cairo,IE13",SBC99104,Student Branch Chapter,Heliopolis University-Cairo,IE13,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met

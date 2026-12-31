@@ -35,7 +35,7 @@ University College Dublin,STB12591,Student Branch,University College Dublin,,57,
 University College London,STB17821,Student Branch,University College London,,102,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 University Of Bedfordshire,STB07461,Student Branch,University of Bedfordshire,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 University of Bath,STB13481,Student Branch,University of Bath,,27,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
-University of Birmingham,STB14731,Student Branch,University of Birmingham,,49,12,Yes,0,,12,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+University of Birmingham,STB14731,Student Branch,University of Birmingham,,50,12,Yes,0,,12,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 University of Cambridge,STB14051,Student Branch,University of Cambridge,,80,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 University of Chichester,STB60232524,Student Branch,University of Chichester,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 University of Edinburgh,STB07831,Student Branch,University of Edinburgh,,99,12,Yes,7,,0,4,Yes,Yes,No,,No,Yes,No,No,Partial,2/3,Not Met
@@ -44,7 +44,7 @@ University of Galway,STB64628,Student Branch,University of Galway,,15,12,Yes,4,,
 University of Glasgow,STB15801,Student Branch,University of Glasgow,,120,12,Yes,5,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 University of Greater Manchester,STB99976,Student Branch,University of Greater Manchester,,49,12,Yes,2,,0,4,No,No,Yes,,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
 University of Greenwich,STB06881,Student Branch,University of Greenwich,,8,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-University of Kent,STB13511,Student Branch,University of Kent,,10,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
+University of Kent,STB13511,Student Branch,University of Kent,,11,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 University of Leeds,STB03401,Student Branch,University of Leeds,,40,12,Yes,0,,0,4,No,Yes,Yes,,No,Yes,Yes,Yes,Met,2/3,Not Met
 University of Leicester,STB2507183,Student Branch,University of Leicester,,10,12,No,4,,2,4,Yes,No,No,,No,No,No,Yes,Not Met,1/3,Not Met
 University of Limerick,STB2536173,Student Branch,University of Limerick,,26,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
@@ -100,7 +100,7 @@ University of the West of England,STB40022768,Student Branch,University of the W
 "University of Edinburgh,SSC37",SBC07831,Student Branch Chapter,University of Edinburgh,SSC37,5,6,No,4,3,0,2,Yes,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "University of Glasgow,MTT17",SBC15801,Student Branch Chapter,University of Glasgow,MTT17,18,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,No,No,No,Met,2/3,Not Met
 "University of Greater Manchester,E25",SBC99976B,Student Branch Chapter,University of Greater Manchester,E25,6,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"University of Greater Manchester,IA34/TEC802",SBC99976A,Student Branch Chapter,University of Greater Manchester,IA34/TEC802,4,6,No,1,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
+"University of Greater Manchester,IA34/TEC802",SBC99976A,Student Branch Chapter,University of Greater Manchester,IA34/TEC802,7,6,Yes,1,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "University of Leeds,PE31",SBC03401,Student Branch Chapter,University of Leeds,PE31,7,6,Yes,4,4,0,2,Yes,Yes,,No,No,Yes,No,No,Partial,2/3,Not Met
 "University of Leeds,RA24",SBC03401A,Student Branch Chapter,University of Leeds,RA24,10,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "University of Leicester,PEL35/IA34",SBC2507183,Student Branch Chapter,University of Leicester,PEL35/IA34,0,6,No,4,4,2,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met

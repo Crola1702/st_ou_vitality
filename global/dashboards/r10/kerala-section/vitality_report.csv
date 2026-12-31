@@ -1,14 +1,14 @@
 Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Members Met,Events (General),Events (Technical),Events (Unreported),Events Required,Events Met,Chair,Counselor,Advisor,Vice Chair,Secretary,Treasurer,Webmaster,Officers Status,Requirements Met,Overall Vitality
 "Adi Shankara Inst of Engineering & Tech,WIE",SBA64201,Affinity Group,Adi Shankara Inst of Engineering & Tech,WIE,131,6,Yes,2,,1,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
 "Ahalia School of Engineering & Technology,WIE",SBA11522,Affinity Group,Ahalia School of Engineering & Technology,WIE,44,6,Yes,1,,0,2,No,Yes,,No,No,Yes,No,No,Partial,1/3,Not Met
-"Albertian Institute of Science and Technology,WIE",SBA10085,Affinity Group,Albertian Institute of Science and Technology,WIE,14,6,Yes,1,,1,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"Albertian Institute of Science and Technology,WIE",SBA10085,Affinity Group,Albertian Institute of Science and Technology,WIE,14,6,Yes,2,,1,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 Amal Jyothi College Of Engineering SB SIGHT,SBA64771S,Affinity Group,Amal Jyothi College Of Engineering,SB SIGHT,109,6,Yes,1,,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
 "Amal Jyothi College Of Engineering,WIE",SBA64771,Affinity Group,Amal Jyothi College Of Engineering,WIE,38,6,Yes,0,,4,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
 Amrita Institute of Technology & Science WIE,SBA63241,Affinity Group,Amrita Vishwa Vidyapeetham,WIE,11,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Bishop Jerome Institute, WIE",SBA15941,Affinity Group,Bishop Jerome Institute,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 Central University of Kerala SB SIGHT,SBA11456S,Affinity Group,Central University of Kerala,SB SIGHT,31,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Central University of Kerala,WIE",SBA11456,Affinity Group,Central University of Kerala,WIE,10,6,Yes,1,,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Chengannur College Of Engineering, WIE",SBA60451,Affinity Group,Chengannur College of Engineering,WIE,191,6,Yes,0,,4,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
+"Chengannur College Of Engineering, WIE",SBA60451,Affinity Group,Chengannur College of Engineering,WIE,192,6,Yes,0,,4,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
 "Chinmaya Vishwa Vidyapeeth,WIE",SBA60218205,Affinity Group,Chinmaya Vishwa Vidyapeeth,WIE,21,6,Yes,0,,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Christ College of Engineering Irinjalakuda,WIE",SBA99370,Affinity Group,Christ College of Engineering Irinjalakuda,WIE,14,6,Yes,2,,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "Cochin University of Science & Tech,WIE",SBA81261,Affinity Group,Cochin University of Science & Tech,WIE,26,6,Yes,5,,0,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
@@ -32,7 +32,7 @@ College of Engineering-Kallooppara SB SIGHT,SBA66111S,Affinity Group,College of 
 "Federal Inst Of Science & Tech, WIE",SBA63121,Affinity Group,Federal Inst of Science & Tech,WIE,188,6,Yes,10,,2,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
 "Gov Eng College - Sreekrishnapuram, WIE",SBA63851,Affinity Group,Government Engineering College-Sreekrishnapuram,WIE,19,6,Yes,13,,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 Government College University - Barton Hill WIE,SBA64271,Affinity Group,Government Engineering College - Barton Hill,WIE,133,6,Yes,6,,4,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
-Government College of Eng-Kannur SB SIGHT,SBA03561S,Affinity Group,Government College of Engineering-Kannur,SIGHT,135,6,Yes,0,,1,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
+Government College of Eng-Kannur SB SIGHT,SBA03561S,Affinity Group,Government College of Engineering-Kannur,SIGHT,135,6,Yes,2,,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Government College of Engineering-Kannur,WIE",SBA03561,Affinity Group,Government College of Engineering-Kannur,WIE,56,6,Yes,1,,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Government Engineering College - Kozhikode,WIE",SBA07931,Affinity Group,Government Engineering College - Kozhikode,WIE,49,6,Yes,4,,2,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Government Engineering College, Kozhikode SB SIGHT",SBA07931S,Affinity Group,Government Engineering College - Kozhikode,Kozhikode SB SIGHT,100,6,Yes,2,,0,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
@@ -42,21 +42,21 @@ Government Engineering College-Wayanad SB SIGHT,SBA11161S,Affinity Group,"Govern
 "Government Engineering College-Wayanad,WIE",SBA11161,Affinity Group,"Government Engineering College, Wayanad",WIE,29,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 Govt Engineering College - Barton Hill SB SIGHT,SBA64271S,Affinity Group,Government Engineering College - Barton Hill,SIGHT,409,6,Yes,5,,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 Govt Engineering College-Sreekrishnapuram SB SIGHT,SBA63851S,Affinity Group,Government Engineering College-Sreekrishnapuram,SIGHT,25,6,Yes,5,,1,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
-IEEE CEC SIGHT (Chengannur College of Engineering),SBA60451S,Affinity Group,Chengannur College of Engineering,Engineering),557,6,Yes,2,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+IEEE CEC SIGHT (Chengannur College of Engineering),SBA60451S,Affinity Group,Chengannur College of Engineering,Engineering),560,6,Yes,2,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 IEEE Model Engineering College (MEC) SB SIGHT,SBA35681S,Affinity Group,Model Engineering College,SIGHT,36,6,Yes,2,,1,2,Yes,No,,Yes,No,Yes,No,No,Partial,2/3,Not Met
 "Ilahia College of Engineering and Technology,WIE",SBA11400,Affinity Group,Ilahia College of Engineering and Technology,WIE,13,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 Indian Inst of Space Science & Tech (IIST) SIGHT,SBA09671S,Affinity Group,Indian Inst of Space Science & Tech,(IIST) SIGHT,16,6,Yes,0,,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Indian Inst of Space Science & Tech,WIE",SBA09671W,Affinity Group,Indian Inst of Space Science & Tech,WIE,27,6,Yes,0,,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Jawaharlal College of Engineering and Tech,WIE",SBA15501,Affinity Group,Jawaharlal College of Engineering and Technology,WIE,487,6,Yes,0,,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
-"Jyothi Engineering College - THRISSUR, WIE",SBA63281,Affinity Group,Jyothi Engineering College - Thrissur,WIE,85,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-Jyothi Engineering College - Thrissur SB SIGHT,SBA63281S,Affinity Group,Jyothi Engineering College - Thrissur,SB SIGHT,156,6,Yes,5,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Jyothi Engineering College - THRISSUR, WIE",SBA63281,Affinity Group,Jyothi Engineering College - Thrissur,WIE,86,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+Jyothi Engineering College - Thrissur SB SIGHT,SBA63281S,Affinity Group,Jyothi Engineering College - Thrissur,SB SIGHT,157,6,Yes,5,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "K M C T College of Engineering, WIE",SBA04361,Affinity Group,KMCT College of Engineering,WIE,55,6,Yes,20,,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "LBS College of Engineering-Kasargod,WIE",SBA16641,Affinity Group,LBS College of Engineering-Kasargod,WIE,60,6,Yes,0,,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
-"LBS Institute of Technology for Women, WIE",SBA10221,Affinity Group,LBS Institute of Technology for Women,WIE,108,6,Yes,6,,4,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
+"LBS Institute of Technology for Women, WIE",SBA10221,Affinity Group,LBS Institute of Technology for Women,WIE,108,6,Yes,10,,4,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
 MEA Engineering College - Perinthalmanna SB SIGHT,SBA08091S,Affinity Group,MEA Engineering College - Perinthalmanna,SB SIGHT,74,6,Yes,0,,1,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "MEA Engineering, College - Perinthalmanna, WIE",SBA08091,Affinity Group,MEA Engineering College - Perinthalmanna,WIE,2,6,No,0,,2,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "MES College Of Engineering, WIE",SBA31251,Affinity Group,MES College of Engineering - Kuttippuram,WIE,74,6,Yes,0,,0,2,No,No,,Yes,Yes,Yes,No,No,Partial,1/3,Not Met
-Mangalam College of Engineering SIGHT,SBA64609S,Affinity Group,Mangalam College of Engineering,SIGHT,196,6,Yes,0,,0,2,No,No,,Yes,Yes,Yes,No,No,Partial,1/3,Not Met
+Mangalam College of Engineering SIGHT,SBA64609S,Affinity Group,Mangalam College of Engineering,SIGHT,196,6,Yes,1,,1,2,No,No,,Yes,Yes,Yes,No,No,Partial,1/3,Not Met
 "Mar Athanasius College Of Engrg,WIE",SBA32041,Affinity Group,Mar Athanasius College of Engrg,WIE,301,6,Yes,8,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 Mar Athanasius College of Eng (MACE) SB SIGHT,SBA32041S,Affinity Group,Mar Athanasius College of Engrg,SIGHT,619,6,Yes,5,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Mar Baselios Christian College of Engg & Tech, WIE",SBA15139,Affinity Group,Mar Baselios Christian College of Engg & Tech,WIE,4,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -82,8 +82,8 @@ National Institute of Technology Calicut SB SIGHT,SBA21881S,Affinity Group,Natio
 "Rajiv Gandhi Institute of Technology,WIE",SBA65421,Affinity Group,Rajiv Gandhi Institute of Technology Kottayam,WIE,125,6,Yes,4,,1,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
 "Royal College of Eng &Tech-Akkikkavu,WIE",SBA07351,Affinity Group,Royal College of Eng & Tech-Akkikkavu,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "SCMS School of Engineering & Tech, WIE",SBA04161,Affinity Group,SCMS School of Engineering and Technology,WIE,166,6,Yes,2,,1,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
-"Sahrdaya College Of Engg & Tech - Thrissur,WIE",SBA65601,Affinity Group,Sahrdaya College of Engineering & Tech - Thrissur,WIE,39,6,Yes,2,,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
-Sahrdaya College of Eng and Tech-Thrissur SB SIGHT,SBA65601S,Affinity Group,Sahrdaya College of Engineering & Tech - Thrissur,SIGHT,139,6,Yes,2,,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
+"Sahrdaya College Of Engg & Tech - Thrissur,WIE",SBA65601,Affinity Group,Sahrdaya College of Engineering & Tech - Thrissur,WIE,40,6,Yes,2,,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
+Sahrdaya College of Eng and Tech-Thrissur SB SIGHT,SBA65601S,Affinity Group,Sahrdaya College of Engineering & Tech - Thrissur,SIGHT,140,6,Yes,2,,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Saintgits College of Engineering-Kottayam,WIE",SBA08321,Affinity Group,Saintgits College of Engineering-Kottayam,WIE,88,6,Yes,17,,2,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
 "Sree Chitra Thirunal College Of Engineering, WIE",SBA04811,Affinity Group,Sree Chitra Thirunal College of Eng,"ineering, WIE",173,6,Yes,13,,0,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
 Sree Chitra Thirunal College of Eng SB SIGHT,SBA04811S,Affinity Group,Sree Chitra Thirunal College of Eng,SB SIGHT,298,6,Yes,5,,0,2,Yes,No,,Yes,Yes,Yes,No,No,Partial,2/3,Not Met
@@ -94,8 +94,8 @@ St Joseph's College Of Eng & Tech-Palai SB SIGHT,SBA63791S,Affinity Group,St Jos
 "TKM College of Engineering,WIE",SBA28391,Affinity Group,TKM College of Engineering,WIE,195,6,Yes,1,,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Thangal Kunju Musaliar Inst Of Tech, WIE",SBA63941,Affinity Group,Thangal Kunju Musaliar Institute of Technology,WIE,3,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Toc H Institute of Science and Technology, WIE",SBA64671,Affinity Group,Toc H Institute of Science and Technology,WIE,16,6,Yes,0,,2,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-Trivandrum College of Engineering SB SIGHT,SBA98441S,Affinity Group,Trivandrum College of Engineering,SB SIGHT,88,6,Yes,2,,0,2,Yes,Yes,,No,Yes,No,No,No,Partial,2/3,Not Met
-"Trivandrum College of Engineering,WIE",SBA98441,Affinity Group,Trivandrum College of Engineering,WIE,34,6,Yes,3,,0,2,Yes,Yes,,No,Yes,No,No,No,Partial,2/3,Not Met
+Trivandrum College of Engineering SB SIGHT,SBA98441S,Affinity Group,Trivandrum College of Engineering,SB SIGHT,89,6,Yes,2,,0,2,Yes,Yes,,No,Yes,No,No,No,Partial,2/3,Not Met
+"Trivandrum College of Engineering,WIE",SBA98441,Affinity Group,Trivandrum College of Engineering,WIE,35,6,Yes,3,,0,2,Yes,Yes,,No,Yes,No,No,No,Partial,2/3,Not Met
 UKF College of Engineering and Technology SIGHT,SBA15125S,Affinity Group,UKF College of Engineering and Technology,SIGHT,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "UKF College of Engineering and Technology,WIE",SBA15125,Affinity Group,UKF College of Engineering and Technology,WIE,46,6,Yes,2,,0,2,Yes,Yes,,No,No,No,Yes,No,Partial,2/3,Not Met
 VISAT Engineering College SB SIGHT,SBA60208150S,Affinity Group,VISAT Engineering College,SB SIGHT,25,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
@@ -107,16 +107,16 @@ Viswajyothi College of Engineering & Tech WIE,SBA64351,Affinity Group,Viswajyoth
 ACE College of Engineering,STB60244026,Student Branch,ACE College of Engineering,,19,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
 AWH Engineering College,STB64211,Student Branch,AWH Engineering College,,51,12,Yes,0,,0,4,No,No,No,,No,Yes,No,Yes,Not Met,1/3,Not Met
 Adi Shankara Inst of Engineering & Tech,STB64201,Student Branch,Adi Shankara Inst of Engineering & Tech,,619,12,Yes,5,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Ahalia School of Engineering & Technology,STB11522,Student Branch,Ahalia School of Engineering & Technology,,53,12,Yes,2,,0,4,No,Yes,Yes,,Yes,Yes,No,No,Met,2/3,Not Met
+Ahalia School of Engineering & Technology,STB11522,Student Branch,Ahalia School of Engineering & Technology,,53,12,Yes,3,,0,4,No,Yes,Yes,,Yes,Yes,No,No,Met,2/3,Not Met
 Al - Ameen Engineering College-Kulapully,STB10891,Student Branch,Al - Ameen Engineering College-Kulapully,,46,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
-Albertian Institute of Science and Technology,STB10085,Student Branch,Albertian Institute of Science and Technology,,133,12,Yes,8,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Albertian Institute of Science and Technology,STB10085,Student Branch,Albertian Institute of Science and Technology,,133,12,Yes,9,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Amal Jyothi College Of Engineering,STB64771,Student Branch,Amal Jyothi College Of Engineering,,91,12,Yes,9,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Amrita Vishwa Vidyapeetham,STB63241,Student Branch,Amrita Vishwa Vidyapeetham,,112,12,Yes,2,,1,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
 Baselios Mathews II College of Engineering,STB08741,Student Branch,Baselios Mathews II College of Engineering,,61,12,Yes,0,,0,4,No,Yes,No,,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
 Bishop Jerome Institute,STB15941,Student Branch,Bishop Jerome Institute,,25,12,Yes,0,,0,4,No,Yes,Yes,,No,Yes,Yes,No,Met,2/3,Not Met
 Carmel College of Engineering & Technology,STB66439,Student Branch,Carmel College of Engineering & Technology,,184,12,Yes,20,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Central University of Kerala,STB11456,Student Branch,Central University of Kerala,,12,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
-Chengannur College of Engineering,STB60451,Student Branch,Chengannur College of Engineering,,284,12,Yes,15,,1,4,Yes,Yes,No,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
+Chengannur College of Engineering,STB60451,Student Branch,Chengannur College of Engineering,,287,12,Yes,15,,1,4,Yes,Yes,No,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 Chinmaya Vishwa Vidyapeeth,STB60218205,Student Branch,Chinmaya Vishwa Vidyapeeth,,70,12,Yes,5,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Christ College of Engineering Irinjalakuda,STB99370,Student Branch,Christ College of Engineering Irinjalakuda,,120,12,Yes,7,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Cochin University of Science & Tech,STB81261,Student Branch,Cochin University of Science & Tech,,190,12,Yes,78,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -139,9 +139,9 @@ College of Engineering-Munnar,STB64661,Student Branch,College of Engineering-Mun
 College of Engineering-Perumon,STB01002,Student Branch,College of Engineering-Perumon,,46,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 College of Engineering-Poonjar,STB05341,Student Branch,College of Engineering Poonjar,,66,12,Yes,6,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Digital University Kerala,STB60203105,Student Branch,Digital University Kerala,,22,12,Yes,10,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Eranad Knowledge City Technical Campus,STB60130445,Student Branch,Eranad Knowledge City Technical Campus,,30,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Eranad Knowledge City Technical Campus,STB60130445,Student Branch,Eranad Knowledge City Technical Campus,,31,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Federal Inst of Science & Tech,STB63121,Student Branch,Federal Inst of Science & Tech,,215,12,Yes,4,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Government College of Engineering-Kannur,STB03561,Student Branch,Government College of Engineering-Kannur,,123,12,Yes,5,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Government College of Engineering-Kannur,STB03561,Student Branch,Government College of Engineering-Kannur,,123,12,Yes,7,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Government Engineering College - Barton Hill,STB64271,Student Branch,Government Engineering College - Barton Hill,,252,12,Yes,21,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Government Engineering College - Kozhikode,STB07931,Student Branch,Government Engineering College - Kozhikode,,86,12,Yes,32,,7,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Government Engineering College-Idukki,STB16681,Student Branch,Government Engineering College-Idukki,,119,12,Yes,4,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
@@ -158,7 +158,7 @@ Indian Institute of Technology Palakkad,STB99082,Student Branch,Indian Institute
 Jain University-Kochi,STB60230985,Student Branch,Jain University-Kochi,,102,12,Yes,4,,0,4,Yes,Yes,No,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 Jawaharlal College of Engineering and Technology,STB15501,Student Branch,Jawaharlal College of Engineering and Technology,,492,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 John Cox Memorial CSI Institute of Technology,STB64277,Student Branch,John Cox Memorial CSI Institute of Technology,,83,12,Yes,3,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-Jyothi Engineering College - THRISSUR,STB63281,Student Branch,Jyothi Engineering College - Thrissur,,254,12,Yes,8,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Jyothi Engineering College - THRISSUR,STB63281,Student Branch,Jyothi Engineering College - Thrissur,,254,12,Yes,9,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 KMCT College of Engineering,STB04361,Student Branch,KMCT College of Engineering,,64,12,Yes,23,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 KMCT College of Engineering for Women,STB99086,Student Branch,KMCT College of Engineering for Women,,14,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 KMCT Institute of Emerging Tech and Mgmt,STB60245338,Student Branch,KMCT Institute of Emerging Tech and Mgmt,,24,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
@@ -172,7 +172,7 @@ MEA Engineering College - Perinthalmanna,STB08091,Student Branch,MEA Engineering
 MES College of Engineering - Kuttippuram,STB31251,Student Branch,MES College of Engineering - Kuttippuram,,97,12,Yes,0,,0,4,No,Yes,No,,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
 MES College of Engineering and Technology,STB60213125,Student Branch,MES College of Engineering and Technology,,8,12,No,0,,0,4,No,Yes,Yes,,Yes,No,Yes,Yes,Met,1/3,Not Met
 Malabar College of Eng & Tech,STB13741,Student Branch,Malabar College of Eng & Tech,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Mangalam College of Engineering,STB64609,Student Branch,Mangalam College of Engineering,,101,12,Yes,1,,0,4,No,Yes,No,,Yes,Yes,No,No,Partial,1/3,Not Met
+Mangalam College of Engineering,STB64609,Student Branch,Mangalam College of Engineering,,101,12,Yes,14,,1,4,Yes,Yes,No,,Yes,Yes,No,No,Partial,2/3,Not Met
 Mar Athanasius College of Eng,STB32041,Student Branch,Mar Athanasius College of Engrg,,377,12,Yes,45,,9,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Mar Baselios Christian College of Engg & Tech,STB15139,Student Branch,Mar Baselios Christian College of Engg & Tech,,6,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Mar Baselios College of Eng & Tech,STB64311,Student Branch,Mar Baselios College of Eng & Tech,,184,12,Yes,12,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
@@ -197,10 +197,10 @@ Rajagiri School of Engineering & Tech,STB64831,Student Branch,Rajagiri School of
 Rajiv Gandhi Institute of Technology Kottayam,STB65421,Student Branch,Rajiv Gandhi Institute of Technology Kottayam,,260,12,Yes,5,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Royal College of Eng & Tech-Akkikkavu,STB07351,Student Branch,Royal College of Eng & Tech-Akkikkavu,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 SCMS School of Engineering & Tech,STB04161,Student Branch,SCMS School of Engineering and Technology,,185,12,Yes,2,,0,4,No,Yes,Yes,,No,Yes,Yes,Yes,Met,2/3,Not Met
-Sahrdaya College of Engineering & Tech - Thrissur,STB65601,Student Branch,Sahrdaya College of Engineering & Tech - Thrissur,,133,12,Yes,38,,7,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Sahrdaya College of Engineering & Tech - Thrissur,STB65601,Student Branch,Sahrdaya College of Engineering & Tech - Thrissur,,134,12,Yes,39,,8,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Saintgits College of Engineering-Kottayam,STB08321,Student Branch,Saintgits College of Engineering-Kottayam,,302,12,Yes,77,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Sree Buddha College of Engineering,STB12941,Student Branch,Sree Buddha College of Engineering,,147,12,Yes,25,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Sree Chitra Thirunal College of Eng,STB04811,Student Branch,Sree Chitra Thirunal College of Eng,,313,12,Yes,34,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Sree Buddha College of Engineering,STB12941,Student Branch,Sree Buddha College of Engineering,,147,12,Yes,29,,4,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Sree Chitra Thirunal College of Eng,STB04811,Student Branch,Sree Chitra Thirunal College of Eng,,313,12,Yes,39,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Sree Narayana Gurukulam College of Eng,STB63771,Student Branch,Sree Narayana Gurukulam College of Eng,,64,12,Yes,0,,0,4,No,No,Yes,,No,Yes,No,No,Partial,1/3,Not Met
 Sree Narayana Institute Of Technology,STB99394,Student Branch,Sree Narayana Institute Of Technology,,16,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Sreepathy Institute of Management & Technology,STB17361,Student Branch,Sreepathy Institute of Management & Technology,,71,12,Yes,0,,0,4,No,Yes,Yes,,Yes,No,Yes,No,Met,2/3,Not Met
@@ -212,7 +212,7 @@ TKM College of Engineering,STB28391,Student Branch,TKM College of Engineering,,2
 Thangal Kunju Musaliar Institute of Technology,STB63941,Student Branch,Thangal Kunju Musaliar Institute of Technology,,202,12,Yes,6,,0,4,Yes,Yes,Yes,,Yes,No,No,Yes,Met,3/3,Met
 Toc H Institute of Science and Technology,STB64671,Student Branch,Toc H Institute of Science and Technology,,89,12,Yes,3,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Trinity College Of Engineering,STB60217349,Student Branch,Trinity College Of Engineering,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Trivandrum College of Engineering,STB98441,Student Branch,Trivandrum College of Engineering,,99,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Trivandrum College of Engineering,STB98441,Student Branch,Trivandrum College of Engineering,,100,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 UKF College of Engineering and Technology,STB15125,Student Branch,UKF College of Engineering and Technology,,75,12,Yes,13,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Universal Engineering College,STB60210497,Student Branch,Universal Engineering College,,35,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 University College of Engineering Kariavattom,STB99378,Student Branch,University College of Engineering Kariavattom,,15,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
@@ -220,12 +220,12 @@ University of Kerala,STB08761,Student Branch,University of Kerala,,3,12,No,0,,0,
 University of Kerala - Kariavattom,STB18381,Student Branch,University of Kerala - Kariavattom,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 VISAT Engineering College,STB60208150,Student Branch,VISAT Engineering College,,55,12,Yes,10,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Vedavyasa Institute of Technology,STB99214,Student Branch,Vedavyasa Institute of Technology,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Vidya Academy of Sci & Tech Technical Campus,STB11755,Student Branch,Vidya Academy of Sci & Tech Technical Campus,,22,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
+Vidya Academy of Sci & Tech Technical Campus,STB11755,Student Branch,Vidya Academy of Sci & Tech Technical Campus,,22,12,Yes,0,,0,4,No,No,No,,Yes,Yes,Yes,Yes,Not Met,1/3,Not Met
 Vidya Academy of Science & Tech,STB64341,Student Branch,Vidya Academy of Science & Tech,,386,12,Yes,6,,0,4,Yes,Yes,Yes,,No,No,No,No,Met,3/3,Met
 Vimal Jyothi Engineering College-Kannur,STB03711,Student Branch,Vimal Jyothi Engineering College-Kannur,,339,12,Yes,26,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Viswajyothi College Of Eng & Tech,STB64351,Student Branch,Viswajyothi College Of Eng & Tech,,119,12,Yes,7,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Younus College of Engineering & Technology,STB66381,Student Branch,Younus College of Engineering & Technology,,6,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-"Adi Shankara Inst of Eng &Tech,RA/BIO/NANO/SEN/SYS",SBC64201E,Student Branch Chapter,Adi Shankara Inst of Engineering & Tech,RA/BIO/NANO/SEN/SYS,10,6,Yes,4,2,1,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
+"Adi Shankara Inst of Eng &Tech,RA/BIO/NANO/SEN/SYS",SBC64201E,Student Branch Chapter,Adi Shankara Inst of Engineering & Tech,RA/BIO/NANO/SEN/SYS,23,6,Yes,4,2,1,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
 "Adi Shankara Inst of Engineering & Tech,C16",SBC64201B,Student Branch Chapter,Adi Shankara Inst of Engineering & Tech,C16,45,6,Yes,1,1,1,2,No,Yes,,Yes,Yes,No,No,No,Met,2/3,Not Met
 "Adi Shankara Inst of Engineering & Tech,COM19",SBC64201F,Student Branch Chapter,Adi Shankara Inst of Engineering & Tech,COM19,65,6,Yes,1,0,0,2,No,Yes,,Yes,Yes,Yes,No,Yes,Met,2/3,Not Met
 "Adi Shankara Inst of Engineering & Tech,EMB18",SBC64201G,Student Branch Chapter,Adi Shankara Inst of Engineering & Tech,EMB18,21,6,Yes,3,1,0,2,No,Yes,,Yes,Yes,Yes,No,Yes,Met,2/3,Not Met
@@ -254,33 +254,33 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "Amrita Vishwa Vidyapeetham,RA24",SBC63241A,Student Branch Chapter,Amrita Vishwa Vidyapeetham,RA24,8,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Amrita Vishwa Vidyapeetham,SP01",SBC63241G,Student Branch Chapter,Amrita Vishwa Vidyapeetham,SP01,3,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Baselios Mathews II College of Engineering,C16",SBC08741,Student Branch Chapter,Baselios Mathews II College of Engineering,C16,10,6,Yes,17,14,1,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
-"Carmel College of Engineering & Technology,C16",SBC66439,Student Branch Chapter,Carmel College of Engineering & Technology,C16,83,6,Yes,6,3,0,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
+"Carmel College of Engineering & Technology,C16",SBC66439,Student Branch Chapter,Carmel College of Engineering & Technology,C16,83,6,Yes,7,4,0,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
 "Carmel College of Engineering & Technology,PE31",SBC66439A,Student Branch Chapter,Carmel College of Engineering & Technology,PE31,71,6,Yes,12,6,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Chengannur College of Engineering,C16",SBC604511,Student Branch Chapter,Chengannur College of Engineering,C16,110,6,Yes,13,12,1,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
+"Chengannur College of Engineering,C16",SBC604511,Student Branch Chapter,Chengannur College of Engineering,C16,111,6,Yes,13,12,1,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
 "Chengannur College of Engineering,IA34",SBC60451E,Student Branch Chapter,Chengannur College of Engineering,IA34,131,6,Yes,1,0,2,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
 "Chengannur College of Engineering,IM09",SBC60451D,Student Branch Chapter,Chengannur College of Engineering,IM09,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Chengannur College of Engineering,PE31",SBC60451C,Student Branch Chapter,Chengannur College of Engineering,PE31,27,6,Yes,0,0,2,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
-"Chengannur College of Engineering,RA24",SBC60451A,Student Branch Chapter,Chengannur College of Engineering,RA24,59,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
-"Chengannur College of Engineering,SP01",SBC60451F,Student Branch Chapter,Chengannur College of Engineering,SP01,25,6,Yes,3,3,0,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
-"Chengannur College of Engineering,SSC37",SBC60451B,Student Branch Chapter,Chengannur College of Engineering,SSC37,21,6,Yes,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
+"Chengannur College of Engineering,PE31",SBC60451C,Student Branch Chapter,Chengannur College of Engineering,PE31,28,6,Yes,0,0,2,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
+"Chengannur College of Engineering,RA24",SBC60451A,Student Branch Chapter,Chengannur College of Engineering,RA24,60,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
+"Chengannur College of Engineering,SP01",SBC60451F,Student Branch Chapter,Chengannur College of Engineering,SP01,26,6,Yes,3,3,0,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
+"Chengannur College of Engineering,SSC37",SBC60451B,Student Branch Chapter,Chengannur College of Engineering,SSC37,23,6,Yes,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Chinmaya Vishwa Vidyapeeth,C16",SBC60218205A,Student Branch Chapter,Chinmaya Vishwa Vidyapeeth,C16,9,6,Yes,3,3,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Chinmaya Vishwa Vidyapeeth,OE22",SBC60218205,Student Branch Chapter,Chinmaya Vishwa Vidyapeeth,OE22,14,6,Yes,3,2,0,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
 "Chinmaya Vishwa Vidyapeeth,SP01",SBC60218205B,Student Branch Chapter,Chinmaya Vishwa Vidyapeeth,SP01,14,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
-"Christ College of Engineering Irinjalakuda,BIO46",SBC99370I,Student Branch Chapter,Christ College of Engineering Irinjalakuda,BIO46,3,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
+"Christ College of Engineering Irinjalakuda,BIO46",SBC99370I,Student Branch Chapter,Christ College of Engineering Irinjalakuda,BIO46,13,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Christ College of Engineering Irinjalakuda,C16",SBC99370B,Student Branch Chapter,Christ College of Engineering Irinjalakuda,C16,20,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Christ College of Engineering Irinjalakuda,CAS04",SBC99370M,Student Branch Chapter,Christ College of Engineering Irinjalakuda,CAS04,17,6,Yes,2,2,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "Christ College of Engineering Irinjalakuda,CSC41",SBC99370J,Student Branch Chapter,Christ College of Engineering Irinjalakuda,CSC41,3,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Christ College of Engineering Irinjalakuda,EMB18",SBC99370O,Student Branch Chapter,Christ College of Engineering Irinjalakuda,EMB18,12,6,Yes,6,5,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "Christ College of Engineering Irinjalakuda,IA34",SBC99370,Student Branch Chapter,Christ College of Engineering Irinjalakuda,IA34,8,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
-"Christ College of Engineering Irinjalakuda,NANO42",SBC99370G,Student Branch Chapter,Christ College of Engineering Irinjalakuda,NANO42,5,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
+"Christ College of Engineering Irinjalakuda,NANO42",SBC99370G,Student Branch Chapter,Christ College of Engineering Irinjalakuda,NANO42,9,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Christ College of Engineering Irinjalakuda,PE31",SBC99370C,Student Branch Chapter,Christ College of Engineering Irinjalakuda,PE31,9,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Christ College of Engineering Irinjalakuda,PEL35",SBC99370D,Student Branch Chapter,Christ College of Engineering Irinjalakuda,PEL35,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Christ College of Engineering Irinjalakuda,PHO36",SBC99370H,Student Branch Chapter,Christ College of Engineering Irinjalakuda,PHO36,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Christ College of Engineering Irinjalakuda,RA24",SBC99370N,Student Branch Chapter,Christ College of Engineering Irinjalakuda,RA24,17,6,Yes,1,1,1,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Christ College of Engineering Irinjalakuda,RFID741",SBC99370F,Student Branch Chapter,Christ College of Engineering Irinjalakuda,RFID741,1,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
-"Christ College of Engineering Irinjalakuda,SEN39",SBC99370L,Student Branch Chapter,Christ College of Engineering Irinjalakuda,SEN39,11,6,Yes,1,1,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Christ College of Engineering Irinjalakuda,SYS45",SBC99370E,Student Branch Chapter,Christ College of Engineering Irinjalakuda,SYS45,3,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
-"Christ College of Engineering Irinjalakuda,TEC802",SBC99370K,Student Branch Chapter,Christ College of Engineering Irinjalakuda,TEC802,2,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
+"Christ College of Engineering Irinjalakuda,RFID741",SBC99370F,Student Branch Chapter,Christ College of Engineering Irinjalakuda,RFID741,5,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
+"Christ College of Engineering Irinjalakuda,SEN39",SBC99370L,Student Branch Chapter,Christ College of Engineering Irinjalakuda,SEN39,18,6,Yes,1,1,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"Christ College of Engineering Irinjalakuda,SYS45",SBC99370E,Student Branch Chapter,Christ College of Engineering Irinjalakuda,SYS45,10,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
+"Christ College of Engineering Irinjalakuda,TEC802",SBC99370K,Student Branch Chapter,Christ College of Engineering Irinjalakuda,TEC802,5,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Cochin Univ of Science & Tech,AP03",SBC81261D,Student Branch Chapter,Cochin University of Science & Tech,AP03,49,6,Yes,8,5,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Cochin Univ of Science & Tech,IA34",SBC81261C,Student Branch Chapter,Cochin University of Science & Tech,IA34,35,6,Yes,4,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Cochin University of Science & Tech,AES10",SBC81261I,Student Branch Chapter,Cochin University of Science & Tech,AES10,11,6,Yes,3,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
@@ -305,7 +305,7 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "College of Engineering Adoor,IA34/IE13",SBC61101C,Student Branch Chapter,College of Engineering Adoor,IA34/IE13,53,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
 "College of Engineering Adoor,PE31",SBC61101,Student Branch Chapter,College of Engineering Adoor,PE31,68,6,Yes,1,1,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
 "College of Engineering Adoor,RA24",SBC61101B,Student Branch Chapter,College of Engineering Adoor,RA24,50,6,Yes,1,1,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
-"College of Engineering Adoor,SEN39",SBC61101E,Student Branch Chapter,College of Engineering Adoor,SEN39,36,6,Yes,0,0,0,2,No,Yes,,Yes,No,Yes,No,No,Met,2/3,Not Met
+"College of Engineering Adoor,SEN39",SBC61101E,Student Branch Chapter,College of Engineering Adoor,SEN39,128,6,Yes,0,0,0,2,No,Yes,,Yes,No,Yes,No,No,Met,2/3,Not Met
 "College of Engineering Munnar,IE13",SBC64661E,Student Branch Chapter,College of Engineering-Munnar,IE13,2,6,No,5,3,0,2,Yes,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "College of Engineering Muttathara,SP01",SBC60209291,Student Branch Chapter,College of Engineering Muttathara,SP01,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "College of Engineering Pathanapuram,COM19",SBC01036,Student Branch Chapter,College of Engineering Pathanapuram,COM19,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -347,7 +347,7 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "Digital University Kerala,CAS04",SBC60203105,Student Branch Chapter,Digital University Kerala,CAS04,12,6,Yes,6,5,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "Federal Inst of Science & Tech,C16",SBC63121B,Student Branch Chapter,Federal Inst of Science & Tech,C16,124,6,Yes,7,5,1,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Federal Inst of Science & Tech,COM19",SBC63121,Student Branch Chapter,Federal Inst of Science & Tech,COM19,127,6,Yes,2,2,2,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
-"Federal Inst of Science & Tech,E25",SBC63121E,Student Branch Chapter,Federal Inst of Science & Tech,E25,94,6,Yes,1,0,2,2,No,Yes,,Yes,No,Yes,No,No,Met,2/3,Not Met
+"Federal Inst of Science & Tech,E25",SBC63121E,Student Branch Chapter,Federal Inst of Science & Tech,E25,94,6,Yes,1,0,3,2,No,Yes,,Yes,No,Yes,No,No,Met,2/3,Not Met
 "Federal Inst of Science & Tech,PE31",SBC63121C,Student Branch Chapter,Federal Inst of Science & Tech,PE31,28,6,Yes,11,10,1,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
 "Federal Inst of Science & Tech,RA24",SBC63121A,Student Branch Chapter,Federal Inst of Science & Tech,RA24,72,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
 "Federal Inst of Science & Tech,SP01",SBC63121D,Student Branch Chapter,Federal Inst of Science & Tech,SP01,34,6,Yes,0,0,5,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
@@ -355,7 +355,7 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "Government College of Engineering-Kannur,IA34",SBC03561,Student Branch Chapter,Government College of Engineering-Kannur,IA34,9,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Government College of Engineering-Kannur,IE13",SBC03561D,Student Branch Chapter,Government College of Engineering-Kannur,IE13,3,6,No,2,1,0,2,No,Yes,,Yes,No,Yes,No,No,Met,1/3,Not Met
 "Government College of Engineering-Kannur,PEL35",SBC03561A,Student Branch Chapter,Government College of Engineering-Kannur,PEL35,5,6,No,0,0,0,2,No,Yes,,Yes,Yes,No,No,No,Met,1/3,Not Met
-"Government College of Engineering-Kannur,RA24",SBC03561C,Student Branch Chapter,Government College of Engineering-Kannur,RA24,6,6,Yes,1,1,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
+"Government College of Engineering-Kannur,RA24",SBC03561C,Student Branch Chapter,Government College of Engineering-Kannur,RA24,6,6,Yes,4,4,1,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Government Engg College-Sreekrishnapuram,IA34",SBC63851A,Student Branch Chapter,Government Engineering College-Sreekrishnapuram,IA34,6,6,Yes,0,0,4,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
 "Government Engineering Coll-Sreekrishnapuram,C16",SBC63851,Student Branch Chapter,Government Engineering College-Sreekrishnapuram,C16,3,6,No,7,5,0,2,Yes,No,,Yes,Yes,Yes,No,No,Partial,1/3,Not Met
 "Government Engineering Coll-Sreekrishnapuram,COM19",SBC63851B,Student Branch Chapter,Government Engineering College-Sreekrishnapuram,COM19,10,6,Yes,0,0,1,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
@@ -363,7 +363,7 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "Government Engineering College - Barton Hill,C16",SBC64271B,Student Branch Chapter,Government Engineering College - Barton Hill,C16,111,6,Yes,19,10,0,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
 "Government Engineering College - Barton Hill,MTT17",SBC64271D,Student Branch Chapter,Government Engineering College - Barton Hill,MTT17,33,6,Yes,9,7,0,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
 "Government Engineering College - Barton Hill,RA24",SBC64271A,Student Branch Chapter,Government Engineering College - Barton Hill,RA24,57,6,Yes,9,8,1,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
-"Government Engineering College - Barton Hill,SSC37",SBC64271E,Student Branch Chapter,Government Engineering College - Barton Hill,SSC37,12,6,Yes,11,5,1,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
+"Government Engineering College - Barton Hill,SSC37",SBC64271E,Student Branch Chapter,Government Engineering College - Barton Hill,SSC37,12,6,Yes,12,5,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Government Engineering College - Kozhikode,C16",SBC07931A,Student Branch Chapter,Government Engineering College - Kozhikode,C16,29,6,Yes,1,1,6,2,No,Yes,,No,Yes,Yes,No,Yes,Partial,1/3,Not Met
 "Government Engineering College - Kozhikode,EMB18",SBC07931C,Student Branch Chapter,Government Engineering College - Kozhikode,EMB18,24,6,Yes,5,3,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Government Engineering College - Kozhikode,IA34",SBC07931,Student Branch Chapter,Government Engineering College - Kozhikode,IA34,34,6,Yes,2,0,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
@@ -415,7 +415,7 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "Jyothi Engineering College - Thrissur,PE31",SBC63281B,Student Branch Chapter,Jyothi Engineering College - Thrissur,PE31,62,6,Yes,11,4,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Jyothi Engineering College - Thrissur,PEL35",SBC63281A,Student Branch Chapter,Jyothi Engineering College - Thrissur,PEL35,12,6,Yes,5,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Jyothi Engineering College - Thrissur,SP01",SBC63281C,Student Branch Chapter,Jyothi Engineering College - Thrissur,SP01,14,6,Yes,1,0,0,2,No,Yes,,No,Yes,Yes,Yes,No,Partial,1/3,Not Met
-"Jyothi Engineering College - Thrissur,SYS45",SBC63281E,Student Branch Chapter,Jyothi Engineering College - Thrissur,SYS45,12,6,Yes,7,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Jyothi Engineering College - Thrissur,SYS45",SBC63281E,Student Branch Chapter,Jyothi Engineering College - Thrissur,SYS45,82,6,Yes,7,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "K M C T College of Engineering,PE31",SBC04361,Student Branch Chapter,KMCT College of Engineering,PE31,13,6,Yes,5,4,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "KMCT College of Engineering,COM19",SBC04361A,Student Branch Chapter,KMCT College of Engineering,COM19,30,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "KMEA Engineering College-Aluva,C16",SBC11171C,Student Branch Chapter,KMEA Engineering College-Aluva,C16,2,6,No,13,9,2,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
@@ -427,11 +427,11 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "LBS College of Engineering-Kasargod,IA34",SBC16641C,Student Branch Chapter,LBS College of Engineering-Kasargod,IA34,30,6,Yes,14,10,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "LBS College of Engineering-Kasargod,IE13",SBC16641A,Student Branch Chapter,LBS College of Engineering-Kasargod,IE13,16,6,Yes,1,1,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "LBS College of Engineering-Kasargod,PE31",SBC16641,Student Branch Chapter,LBS College of Engineering-Kasargod,PE31,12,6,Yes,13,9,0,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
-"LBS College of Engineering-Kasargod,SEN39",SBC16641D,Student Branch Chapter,LBS College of Engineering-Kasargod,SEN39,2,6,No,2,1,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,0/3,Not Met
+"LBS College of Engineering-Kasargod,SEN39",SBC16641D,Student Branch Chapter,LBS College of Engineering-Kasargod,SEN39,42,6,Yes,2,1,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
 "LBS Institute of Technology for Women,C16",SBC10221,Student Branch Chapter,LBS Institute of Technology for Women,C16,22,6,Yes,6,5,3,2,Yes,Yes,,No,No,Yes,No,No,Partial,2/3,Not Met
 "LBS Institute of Technology for Women,RA24",SBC10221A,Student Branch Chapter,LBS Institute of Technology for Women,RA24,2,6,No,0,0,0,2,No,Yes,,No,Yes,No,No,No,Partial,0/3,Not Met
 "LBS Institute of Technology for Women,SSC37",SBC10221B,Student Branch Chapter,LBS Institute of Technology for Women,SSC37,6,6,Yes,0,0,3,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
-"Lourdes Matha Coll of Science & Tech,SEN39",SBC64301A,Student Branch Chapter,Lourdes Matha Coll of Science & Tech,SEN39,33,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"Lourdes Matha Coll of Science & Tech,SEN39",SBC64301A,Student Branch Chapter,Lourdes Matha Coll of Science & Tech,SEN39,3,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
 "Lourdes Matha Coll of Science & Tech,SP01",SBC64301,Student Branch Chapter,Lourdes Matha Coll of Science & Tech,SP01,21,6,Yes,5,3,0,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
 "M Dasan Institute of Technology,SP01",SBC99097,Student Branch Chapter,M Dasan Institute of Technology,SP01,32,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "MEA Engineering College - Perinthalmanna,C16",SBC08091A,Student Branch Chapter,MEA Engineering College - Perinthalmanna,C16,6,6,Yes,0,0,1,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
@@ -443,13 +443,13 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "MES College of Engineering - Kuttippuram,IA34",SBC31251D,Student Branch Chapter,MES College of Engineering - Kuttippuram,IA34,13,6,Yes,3,3,1,2,Yes,Yes,,No,No,Yes,No,No,Partial,2/3,Not Met
 "MES College of Engineering - Kuttippuram,PE31",SBC31251C,Student Branch Chapter,MES College of Engineering - Kuttippuram,PE31,84,6,Yes,0,0,13,2,No,Yes,,Yes,Yes,No,Yes,No,Met,2/3,Not Met
 "MES College of Engineering - Kuttippuram,RA24",SBC31251A,Student Branch Chapter,MES College of Engineering - Kuttippuram,RA24,7,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,Yes,No,Partial,1/3,Not Met
-"MES College of Engineering - Kuttippuram,SEN39",SBC31251E,Student Branch Chapter,MES College of Engineering - Kuttippuram,SEN39,19,6,Yes,1,0,0,2,No,Yes,,Yes,No,Yes,No,No,Met,2/3,Not Met
+"MES College of Engineering - Kuttippuram,SEN39",SBC31251E,Student Branch Chapter,MES College of Engineering - Kuttippuram,SEN39,72,6,Yes,1,0,0,2,No,Yes,,Yes,No,Yes,No,No,Met,2/3,Not Met
 "MES College of Engineering - Kuttippuram,SP01",SBC31251B,Student Branch Chapter,MES College of Engineering - Kuttippuram,SP01,13,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "MES College of Engineering and Technology,SP01",SBC60213125,Student Branch Chapter,MES College of Engineering and Technology,SP01,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Mangalam College Of Engineering,PHO36",SBC64609,Student Branch Chapter,Mangalam College of Engineering,PHO36,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
-"Mangalam College of Engineering,C16",SBC64609B,Student Branch Chapter,Mangalam College of Engineering,C16,40,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Mangalam College of Engineering,COM19",SBC64609A,Student Branch Chapter,Mangalam College of Engineering,COM19,90,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Mangalam College of Engineering,SP01",SBC64609C,Student Branch Chapter,Mangalam College of Engineering,SP01,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Mangalam College Of Engineering,PHO36",SBC64609,Student Branch Chapter,Mangalam College of Engineering,PHO36,0,6,No,1,1,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
+"Mangalam College of Engineering,C16",SBC64609B,Student Branch Chapter,Mangalam College of Engineering,C16,40,6,Yes,2,1,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"Mangalam College of Engineering,COM19",SBC64609A,Student Branch Chapter,Mangalam College of Engineering,COM19,90,6,Yes,3,3,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
+"Mangalam College of Engineering,SP01",SBC64609C,Student Branch Chapter,Mangalam College of Engineering,SP01,0,6,No,3,2,0,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Mar Athanasius College of Eng,C16",SBC32041B,Student Branch Chapter,Mar Athanasius College of Engrg,C16,51,6,Yes,2,2,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Mar Athanasius College of Eng,Com19",SBC32041A,Student Branch Chapter,Mar Athanasius College of Engrg,Com19,44,6,Yes,5,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Mar Athanasius College of Eng,IA34",SBC32041,Student Branch Chapter,Mar Athanasius College of Engrg,IA34,48,6,Yes,9,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -472,7 +472,7 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "Mar Baselios College of Eng & Tech,SP01",SBC64311C,Student Branch Chapter,Mar Baselios College of Eng & Tech,SP01,11,6,Yes,2,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Mar Baselios Inst of Tech & Sci,C16",SBC60204985A,Student Branch Chapter,Mar Baselios Inst of Tech & Sci,C16,141,6,Yes,14,10,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Mar Baselios Inst of Tech & Sci,CAS04",SBC60204985B,Student Branch Chapter,Mar Baselios Inst of Tech & Sci,CAS04,137,6,Yes,8,7,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Mar Baselios Inst of Tech & Sci,SEN39",SBC60204985C,Student Branch Chapter,Mar Baselios Inst of Tech & Sci,SEN39,56,6,Yes,11,10,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Mar Baselios Inst of Tech & Sci,SEN39",SBC60204985C,Student Branch Chapter,Mar Baselios Inst of Tech & Sci,SEN39,127,6,Yes,11,10,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Mar Baselios Inst of Tech & Sci,SP01",SBC60204985,Student Branch Chapter,Mar Baselios Inst of Tech & Sci,SP01,120,6,Yes,12,7,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Marian Engineering College,EMB18",SBC18901A,Student Branch Chapter,Marian Engineering College,EMB18,8,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Marian Engineering College,PE31",SBC18901,Student Branch Chapter,Marian Engineering College,PE31,6,6,Yes,1,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
@@ -492,7 +492,7 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "Musaliar College of Engg Chirayinkeezhu,IA34",SBC10145A,Student Branch Chapter,Musaliar College of Engineering Chirayinkeezhu,IA34,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Musaliar College of Engg Chirayinkeezhu,PE31",SBC10145,Student Branch Chapter,Musaliar College of Engineering Chirayinkeezhu,PE31,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Musaliar College of Engg-Chirayinkeezhu,PEL35",SBC10145B,Student Branch Chapter,Musaliar College of Engineering Chirayinkeezhu,PEL35,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
-"Muslim Assoc Coll of Eng Venjaramood,SEN39",SBC13951A,Student Branch Chapter,Muslim Assoc Coll of Eng Venjaramood,SEN39,3,6,No,2,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,1/3,Not Met
+"Muslim Assoc Coll of Eng Venjaramood,SEN39",SBC13951A,Student Branch Chapter,Muslim Assoc Coll of Eng Venjaramood,SEN39,51,6,Yes,2,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Muslim Assoc Coll of Eng Venjaramood,SP01",SBC13951,Student Branch Chapter,Muslim Assoc Coll of Eng Venjaramood,SP01,57,6,Yes,1,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Muthoot Institute of Technology and Science,C16",SBC11585A,Student Branch Chapter,Muthoot Institute of Technology and Science,C16,143,6,Yes,2,2,4,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
 "Muthoot Institute of Technology and Science,CAS04",SBC11585B,Student Branch Chapter,Muthoot Institute of Technology and Science,CAS04,198,6,Yes,4,4,0,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
@@ -525,7 +525,7 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "National Institute of Technology Calicut,PE31",SBC21881B,Student Branch Chapter,National Institute of Technology Calicut,PE31,36,6,Yes,2,2,0,2,Yes,Yes,,Yes,No,No,Yes,No,Met,3/3,Met
 "National Institute of Technology Calicut,PEL35",SBC21881J,Student Branch Chapter,National Institute of Technology Calicut,PEL35,6,6,Yes,0,0,0,2,No,No,,No,Yes,No,No,No,Not Met,1/3,Not Met
 "National Institute of Technology Calicut,RA24",SBC21881K,Student Branch Chapter,National Institute of Technology Calicut,RA24,7,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"National Institute of Technology Calicut,SEN39",SBC21881N,Student Branch Chapter,National Institute of Technology Calicut,SEN39,6,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
+"National Institute of Technology Calicut,SEN39",SBC21881N,Student Branch Chapter,National Institute of Technology Calicut,SEN39,47,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "National Institute of Technology Calicut,SP01",SBC21881G,Student Branch Chapter,National Institute of Technology Calicut,SP01,4,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
 "Nehru Coll of Eng & Research Centre,CAS04",SBC16651A,Student Branch Chapter,Nehru Coll of Eng & Research Centre,CAS04,16,6,Yes,1,1,0,2,No,No,,Yes,No,Yes,No,No,Partial,1/3,Not Met
 "Nehru Coll of Eng & Research Centre,IA34",SBC16651B,Student Branch Chapter,Nehru Coll of Eng & Research Centre,IA34,18,6,Yes,1,0,0,2,No,Yes,,No,No,Yes,No,No,Partial,1/3,Not Met
@@ -556,15 +556,15 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "SCMS School of Engineering & Tech,C16",SBC04161B,Student Branch Chapter,SCMS School of Engineering and Technology,C16,90,6,Yes,7,4,0,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
 "SCMS School of Engineering & Tech,RA24",SBC04161A,Student Branch Chapter,SCMS School of Engineering and Technology,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "SCMS School of Engineering and Tech,SSC37",SBC04161C,Student Branch Chapter,SCMS School of Engineering and Technology,SSC37,22,6,Yes,2,1,0,2,No,Yes,,Yes,No,Yes,No,No,Met,2/3,Not Met
-"Sahrdaya College Of Engineering & Tech, EMB18",SBC65601A,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,EMB18,43,6,Yes,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
-"Sahrdaya College of Engg & Tech - Thrissur,C16",SBC65601D,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,C16,63,6,Yes,12,12,1,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
+"Sahrdaya College Of Engineering & Tech, EMB18",SBC65601A,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,EMB18,44,6,Yes,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
+"Sahrdaya College of Engg & Tech - Thrissur,C16",SBC65601D,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,C16,64,6,Yes,12,12,1,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Sahrdaya College of Engg & Tech - Thrissur,CAS04",SBC65601K,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,CAS04,10,6,Yes,5,5,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Sahrdaya College of Engg & Tech - Thrissur,E25",SBC65601J,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,E25,57,6,Yes,1,1,1,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
-"Sahrdaya College of Engg & Tech - Thrissur,IE13",SBC65601C,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,IE13,11,6,Yes,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
+"Sahrdaya College of Engg & Tech - Thrissur,IE13",SBC65601C,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,IE13,12,6,Yes,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Sahrdaya College of Engg & Tech - Thrissur,NPS05",SBC65601B,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,NPS05,3,6,No,3,3,0,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
 "Sahrdaya College of Engg & Tech - Thrissur,PE31",SBC65601E,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,PE31,11,6,Yes,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Sahrdaya College of Engg & Tech - Thrissur,PHO36",SBC65601G,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,PHO36,2,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
-"Sahrdaya College of Engg & Tech - Thrissur,RA24",SBC65601L,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,RA24,8,6,Yes,1,1,1,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
+"Sahrdaya College of Engg & Tech - Thrissur,RA24",SBC65601L,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,RA24,8,6,Yes,2,2,2,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Sahrdaya College of Engg & Tech - Thrissur,SP01",SBC65601H,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,SP01,11,6,Yes,8,4,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Sahrdaya College of Engg & Tech- Thrissur,CS23",SBC65601I,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,CS23,5,6,No,0,0,3,2,No,Yes,,Yes,Yes,Yes,No,No,Met,1/3,Not Met
 "Sahrdaya College of Engin & Tech - Thrissur,IA34",SBC65601F,Student Branch Chapter,Sahrdaya College of Engineering & Tech - Thrissur,IA34,45,6,Yes,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
@@ -576,16 +576,16 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "Saintgits College of Engineering-Kottayam,PE31",SBC08321C,Student Branch Chapter,Saintgits College of Engineering-Kottayam,PE31,15,6,Yes,8,5,2,2,Yes,Yes,,No,Yes,No,Yes,No,Partial,2/3,Not Met
 "Saintgits College of Engineering-Kottayam,RA24",SBC08321E,Student Branch Chapter,Saintgits College of Engineering-Kottayam,RA24,61,6,Yes,4,4,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Saintgits College of Engineering-Kottayam,SSC37",SBC08321B,Student Branch Chapter,Saintgits College of Engineering-Kottayam,SSC37,27,6,Yes,1,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Sree Buddha College of Engineering,C16",SBC12941B,Student Branch Chapter,Sree Buddha College of Engineering,C16,89,6,Yes,2,0,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
-"Sree Buddha College of Engineering,IA34",SBC12941A,Student Branch Chapter,Sree Buddha College of Engineering,IA34,62,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,Yes,No,Partial,1/3,Not Met
-"Sree Buddha College of Engineering,SEN39",SBC12941E,Student Branch Chapter,Sree Buddha College of Engineering,SEN39,8,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
-"Sree Buddha College of Engineering,SP01",SBC12941C,Student Branch Chapter,Sree Buddha College of Engineering,SP01,48,6,Yes,2,1,0,2,No,Yes,,No,Yes,Yes,Yes,No,Partial,1/3,Not Met
-"Sree Buddha College of Engineering,SSC37",SBC12941D,Student Branch Chapter,Sree Buddha College of Engineering,SSC37,6,6,Yes,0,0,0,2,No,Yes,,No,Yes,No,Yes,No,Partial,1/3,Not Met
+"Sree Buddha College of Engineering,C16",SBC12941B,Student Branch Chapter,Sree Buddha College of Engineering,C16,89,6,Yes,6,1,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
+"Sree Buddha College of Engineering,IA34",SBC12941A,Student Branch Chapter,Sree Buddha College of Engineering,IA34,62,6,Yes,4,0,0,2,No,Yes,,No,Yes,Yes,Yes,No,Partial,1/3,Not Met
+"Sree Buddha College of Engineering,SEN39",SBC12941E,Student Branch Chapter,Sree Buddha College of Engineering,SEN39,84,6,Yes,4,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
+"Sree Buddha College of Engineering,SP01",SBC12941C,Student Branch Chapter,Sree Buddha College of Engineering,SP01,48,6,Yes,5,2,1,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
+"Sree Buddha College of Engineering,SSC37",SBC12941D,Student Branch Chapter,Sree Buddha College of Engineering,SSC37,6,6,Yes,4,1,0,2,No,Yes,,No,Yes,No,Yes,No,Partial,1/3,Not Met
 "Sree Chitra Thirunal College of Eng,C16",SBC04811A,Student Branch Chapter,Sree Chitra Thirunal College of Eng,C16,96,6,Yes,18,16,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Sree Chitra Thirunal College of Eng,COM19",SBC04811D,Student Branch Chapter,Sree Chitra Thirunal College of Eng,COM19,138,6,Yes,8,7,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
-"Sree Chitra Thirunal College of Eng,EMB18",SBC04811E,Student Branch Chapter,Sree Chitra Thirunal College of Eng,EMB18,41,6,Yes,4,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
+"Sree Chitra Thirunal College of Eng,EMB18",SBC04811E,Student Branch Chapter,Sree Chitra Thirunal College of Eng,EMB18,41,6,Yes,5,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Sree Chitra Thirunal College of Eng,IA34",SBC04811B,Student Branch Chapter,Sree Chitra Thirunal College of Eng,IA34,24,6,Yes,6,5,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
-"Sree Chitra Thirunal College of Eng,PE31",SBC04811C,Student Branch Chapter,Sree Chitra Thirunal College of Eng,PE31,17,6,Yes,6,6,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
+"Sree Chitra Thirunal College of Eng,PE31",SBC04811C,Student Branch Chapter,Sree Chitra Thirunal College of Eng,PE31,17,6,Yes,7,6,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Sree Chitra Thirunal College of Eng,RA24",SBC04811,Student Branch Chapter,Sree Chitra Thirunal College of Eng,RA24,74,6,Yes,8,8,0,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
 "Sree Narayana Gurukulam College of Eng,C16",SBC63771,Student Branch Chapter,Sree Narayana Gurukulam College of Eng,C16,4,6,No,2,2,0,2,Yes,No,,Yes,Yes,Yes,No,No,Partial,1/3,Not Met
 "Sree Narayana Gurukulam College of Eng,CIS11",SBC63771B,Student Branch Chapter,Sree Narayana Gurukulam College of Eng,CIS11,42,6,Yes,5,3,2,2,Yes,Yes,,Yes,Yes,No,Yes,Yes,Met,3/3,Met
@@ -613,7 +613,7 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "Toc H Institute of Science and Technology,ITSS38",SBC64671D,Student Branch Chapter,Toc H Institute of Science and Technology,ITSS38,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Toc H Institute of Science and Technology,PE31",SBC64671,Student Branch Chapter,Toc H Institute of Science and Technology,PE31,17,6,Yes,2,2,3,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Toc H Institute of Science and Technology,RA24",SBC64671A,Student Branch Chapter,Toc H Institute of Science and Technology,RA24,9,6,Yes,1,1,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
-"Toc H Institute of Science and Technology,SP01",SBC64671C,Student Branch Chapter,Toc H Institute of Science and Technology,SP01,9,6,Yes,0,0,4,2,No,No,,No,No,Yes,No,No,Not Met,1/3,Not Met
+"Toc H Institute of Science and Technology,SP01",SBC64671C,Student Branch Chapter,Toc H Institute of Science and Technology,SP01,9,6,Yes,0,0,4,2,No,Yes,,No,No,Yes,No,No,Partial,1/3,Not Met
 "Trivandrum College of Engineering,AES10",SBC98441H,Student Branch Chapter,Trivandrum College of Engineering,AES10,7,6,Yes,2,2,0,2,Yes,Yes,,Yes,Yes,Yes,No,No,Met,3/3,Met
 "Trivandrum College of Engineering,C16",SBC98441A,Student Branch Chapter,Trivandrum College of Engineering,C16,14,6,Yes,2,1,3,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Trivandrum College of Engineering,CIS11",SBC98441I,Student Branch Chapter,Trivandrum College of Engineering,CIS11,4,6,No,1,1,0,2,No,Yes,,Yes,Yes,No,No,No,Met,1/3,Not Met
@@ -629,17 +629,17 @@ Younus College of Engineering & Technology,STB66381,Student Branch,Younus Colleg
 "UKF College of Engineering and Technology,PEL35",SBC15125B,Student Branch Chapter,UKF College of Engineering and Technology,PEL35,68,6,Yes,7,4,0,2,Yes,Yes,,Yes,No,Yes,Yes,Yes,Met,3/3,Met
 "University College of Engineering Kariavattom,RA24",SBC99378,Student Branch Chapter,University College of Engineering Kariavattom,RA24,6,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "University of Kerala,PHO36",SBC087611,Student Branch Chapter,University of Kerala,PHO36,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"VISAT Engineering College,BIO46",SBC60208150C,Student Branch Chapter,VISAT Engineering College,BIO46,6,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"VISAT Engineering College,BIO46",SBC60208150C,Student Branch Chapter,VISAT Engineering College,BIO46,25,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "VISAT Engineering College,C16",SBC60208150I,Student Branch Chapter,VISAT Engineering College,C16,20,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"VISAT Engineering College,CEDA44",SBC60208150F,Student Branch Chapter,VISAT Engineering College,CEDA44,7,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"VISAT Engineering College,CEDA44",SBC60208150F,Student Branch Chapter,VISAT Engineering College,CEDA44,9,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "VISAT Engineering College,COM19",SBC60208150J,Student Branch Chapter,VISAT Engineering College,COM19,35,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"VISAT Engineering College,CSC41",SBC60208150E,Student Branch Chapter,VISAT Engineering College,CSC41,4,6,No,5,5,0,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"VISAT Engineering College,NANO42",SBC60208150A,Student Branch Chapter,VISAT Engineering College,NANO42,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"VISAT Engineering College,CSC41",SBC60208150E,Student Branch Chapter,VISAT Engineering College,CSC41,33,6,Yes,5,5,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
+"VISAT Engineering College,NANO42",SBC60208150A,Student Branch Chapter,VISAT Engineering College,NANO42,32,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "VISAT Engineering College,PHO36",SBC60208150,Student Branch Chapter,VISAT Engineering College,PHO36,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "VISAT Engineering College,RA24",SBC60208150K,Student Branch Chapter,VISAT Engineering College,RA24,15,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"VISAT Engineering College,SEN39",SBC60208150B,Student Branch Chapter,VISAT Engineering College,SEN39,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"VISAT Engineering College,SEN39",SBC60208150B,Student Branch Chapter,VISAT Engineering College,SEN39,38,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "VISAT Engineering College,SSC37",SBC60208150G,Student Branch Chapter,VISAT Engineering College,SSC37,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"VISAT Engineering College,SYSC45",SBC60208150D,Student Branch Chapter,VISAT Engineering College,SYSC45,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"VISAT Engineering College,SYSC45",SBC60208150D,Student Branch Chapter,VISAT Engineering College,SYSC45,33,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "VISAT Engineering College,VT06",SBC60208150H,Student Branch Chapter,VISAT Engineering College,VT06,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Vidya Academy of Sci & Tech Technical Campus,SP01",SBC11755,Student Branch Chapter,Vidya Academy of Sci & Tech Technical Campus,SP01,9,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Vidya Academy of Science & Tech,PE31",SBC643411,Student Branch Chapter,Vidya Academy of Science & Tech,PE31,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met

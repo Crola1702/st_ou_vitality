@@ -17,7 +17,7 @@ University of Science and Technology of China,STB08781,Student Branch,University
 Westlake University,STB11547,Student Branch,Westlake University,,49,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Xian Jiaotong-Liverpool University,STB11769,Student Branch,Xi'an Jiaotong-Liverpool University,,91,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Zhejiang Ocean University,STB60208225,Student Branch,Zhejiang Ocean University,,13,12,Yes,5,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Zhejiang University,STB04151,Student Branch,Zhejiang University,,954,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
+Zhejiang University,STB04151,Student Branch,Zhejiang University,,955,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 "Hefei University of Technology,MTT17",SBC13601B,Student Branch Chapter,Hefei University of Technology,MTT17,9,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Hefei University of Technology,PEL35",SBC13601A,Student Branch Chapter,Hefei University of Technology,PEL35,10,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Hohai University,PE31",SBC41292826A,Student Branch Chapter,Hohai University,PE31,17,6,Yes,2,2,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
@@ -31,28 +31,28 @@ Zhejiang University,STB04151,Student Branch,Zhejiang University,,954,12,Yes,0,,0
 "Southeast University,RA24",SBC32031A,Student Branch Chapter,Southeast University,RA24,24,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Suzhou University of Technology,GRS29",SBC60240568,Student Branch Chapter,Suzhou University of Technology,GRS29,9,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "University of Science and Tech of China,ED15",SBC08781A,Student Branch Chapter,University of Science and Technology of China,ED15,2,6,No,12,12,1,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"University of Science and Tech of China,PHO36",SBC08781B,Student Branch Chapter,University of Science and Technology of China,PHO36,0,6,No,13,13,1,2,Yes,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"University of Science and Tech of China,PHO36",SBC08781B,Student Branch Chapter,University of Science and Technology of China,PHO36,0,6,No,14,13,1,2,Yes,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "University of Science and Tech of China,SSC37",SBC08781,Student Branch Chapter,University of Science and Technology of China,SSC37,0,6,No,14,14,0,2,Yes,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "University of Science and Tech of China,UFFC20",SBC08781C,Student Branch Chapter,University of Science and Technology of China,UFFC20,2,6,No,4,4,0,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Westlake University,CAS04",SBC11547,Student Branch Chapter,Westlake University,CAS04,6,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Xi'an Jiaotong-Liverpool University,CAS04/ED15",SBC11769,Student Branch Chapter,Xi'an Jiaotong-Liverpool University,CAS04/ED15,6,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Zhejiang Ocean University,BIO46",SBC60208225B,Student Branch Chapter,Zhejiang Ocean University,BIO46,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Zhejiang Ocean University,BIO46",SBC60208225B,Student Branch Chapter,Zhejiang Ocean University,BIO46,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Zhejiang Ocean University,BT02",SBC60208225H,Student Branch Chapter,Zhejiang Ocean University,BT02,11,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Zhejiang Ocean University,COM19",SBC60208225F,Student Branch Chapter,Zhejiang Ocean University,COM19,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Zhejiang Ocean University,CSC41",SBC60208225E,Student Branch Chapter,Zhejiang Ocean University,CSC41,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Zhejiang Ocean University,CSC41",SBC60208225E,Student Branch Chapter,Zhejiang Ocean University,CSC41,11,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Zhejiang Ocean University,ED15",SBC60208225O,Student Branch Chapter,Zhejiang Ocean University,ED15,11,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Zhejiang Ocean University,EMB18",SBC60208225P,Student Branch Chapter,Zhejiang Ocean University,EMB18,11,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Zhejiang Ocean University,EP21",SBC60208225J,Student Branch Chapter,Zhejiang Ocean University,EP21,11,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Zhejiang Ocean University,IA34",SBC60208225N,Student Branch Chapter,Zhejiang Ocean University,IA34,11,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Zhejiang Ocean University,MAG33",SBC60208225G,Student Branch Chapter,Zhejiang Ocean University,MAG33,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Zhejiang Ocean University,NANO42",SBC60208225K,Student Branch Chapter,Zhejiang Ocean University,NANO42,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Zhejiang Ocean University,NANO42",SBC60208225K,Student Branch Chapter,Zhejiang Ocean University,NANO42,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Zhejiang Ocean University,OE22",SBC60208225M,Student Branch Chapter,Zhejiang Ocean University,OE22,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Zhejiang Ocean University,PHO36",SBC60208225,Student Branch Chapter,Zhejiang Ocean University,PHO36,7,6,Yes,5,0,2,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
-"Zhejiang Ocean University,RFID741",SBC60208225L,Student Branch Chapter,Zhejiang Ocean University,RFID741,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Zhejiang Ocean University,RFID741",SBC60208225L,Student Branch Chapter,Zhejiang Ocean University,RFID741,11,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Zhejiang Ocean University,RL07",SBC60208225I,Student Branch Chapter,Zhejiang Ocean University,RL07,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Zhejiang Ocean University,SEN39",SBC60208225C,Student Branch Chapter,Zhejiang Ocean University,SEN39,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Zhejiang Ocean University,SYS45",SBC60208225D,Student Branch Chapter,Zhejiang Ocean University,SYS45,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Zhejiang Ocean University,TEC802",SBC60208225A,Student Branch Chapter,Zhejiang Ocean University,TEC802,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Zhejiang Ocean University,SEN39",SBC60208225C,Student Branch Chapter,Zhejiang Ocean University,SEN39,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"Zhejiang Ocean University,SYS45",SBC60208225D,Student Branch Chapter,Zhejiang Ocean University,SYS45,11,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"Zhejiang Ocean University,TEC802",SBC60208225A,Student Branch Chapter,Zhejiang Ocean University,TEC802,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Zhejiang University,IA34",SBC04151A,Student Branch Chapter,Zhejiang University,IA34,43,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Zhejiang University,MTT17",SBC04151C,Student Branch Chapter,Zhejiang University,MTT17,23,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Zhejiang University,PE31",SBC04151D,Student Branch Chapter,Zhejiang University,PE31,76,6,Yes,0,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met

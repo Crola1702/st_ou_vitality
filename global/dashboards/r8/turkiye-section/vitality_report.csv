@@ -8,7 +8,7 @@ Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Memb
 "Bursa Uludag University, WIE",SBA31801,Affinity Group,Bursa Uludag University,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Cankaya University,WIE",SBA63721,Affinity Group,Cankaya University,WIE,20,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Dogus University, WIE",SBA63971,Affinity Group,Dogus University,WIE,7,6,Yes,0,,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Dokuz Eylul University, WIE",SBA34991,Affinity Group,Dokuz Eylul University,WIE,6,6,Yes,24,,1,2,Yes,No,,Yes,No,No,No,No,Partial,2/3,Not Met
+"Dokuz Eylul University, WIE",SBA34991,Affinity Group,Dokuz Eylul University,WIE,7,6,Yes,24,,1,2,Yes,No,,Yes,No,No,No,No,Partial,2/3,Not Met
 "Ege University,WIE",SBA96601,Affinity Group,Ege University,WIE,12,6,Yes,0,,2,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Erciyes Univiversity, WIE",SBA61891,Affinity Group,Erciyes University,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Eskisehir Osmangazi University,WIE",SBA60421,Affinity Group,Eskisehir Osmangazi University,WIE,13,6,Yes,1,,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
@@ -116,7 +116,7 @@ Pamukkale University,STB11531,Student Branch,Pamukkale University,,0,12,No,0,,0,
 Piri Reis University,STB60064095,Student Branch,Piri Reis University,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Recep Tayyip Erdogan Universitesi,STB60192844,Student Branch,Recep Tayyip Erdogan Universitesi,,8,12,No,0,,0,4,No,Yes,No,,No,No,No,No,Partial,0/3,Not Met
 Sabanci University,STB61751,Student Branch,Sabanci University,,17,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
-Sakarya University,STB64297,Student Branch,Sakarya University,,5,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
+Sakarya University,STB64297,Student Branch,Sakarya University,,6,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Selcuk University,STB65341,Student Branch,Selcuk University,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Sivas Cumhuriyet University,STB10401,Student Branch,Sivas Cumhuriyet University,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 TED University,STB11692,Student Branch,TED University,,5,12,No,0,,0,4,No,Yes,Yes,,Yes,No,Yes,Yes,Met,1/3,Not Met

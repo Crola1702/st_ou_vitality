@@ -2,7 +2,7 @@ Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Memb
 "AcSIR-CSIO-Chandigarh,WIE",SBA11475,Affinity Group,AcSIR-CSIO-Chandigarh,WIE,21,6,Yes,10,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 Amity School of Engineering & Technology WIE,SBA62421,Affinity Group,Amity School of Engineering & Technology,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Amity University Punjab Mohali,WIE",SBA60230984,Affinity Group,Amity University Punjab Mohali,WIE,30,6,Yes,0,,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Bhagwan Parshuram Institute of Technology,WIE",SBA13141,Affinity Group,Bhagwan Parshuram Institute of Technology,WIE,95,6,Yes,4,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Bhagwan Parshuram Institute of Technology,WIE",SBA13141,Affinity Group,Bhagwan Parshuram Institute of Technology,WIE,96,6,Yes,4,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Bharati Vidyapeeth Inst of Mgmt and Research,WIE",SBA60238067,Affinity Group,Bharati Vidyapeeth Inst of Mgmt and Research,WIE,24,6,Yes,8,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Bharati Vidyapeeths College of Eng-New Delhi , WIE",SBA64221,Affinity Group,Bharati Vidyapeeth's College of Eng - New Delhi,WIE,62,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 Bharati Vidyapeeths Inst Comp App & Mgmt SB SIGHT,SBA60225130S,Affinity Group,Bharati Vidyapeeths Inst of Computer Apps & Mgmt,SIGHT,231,6,Yes,2,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
@@ -34,10 +34,10 @@ IIT-Mandi SIGHT,SBA18191S,Affinity Group,Indian Institute of Technology-Mandi,SI
 "Indira Gandhi Delhi Technical Univ for Women, WIE",SBA62741,Affinity Group,Indira Gandhi Delhi Technical University for Women,WIE,145,6,Yes,8,,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "Indraprastha Institute of Info Tech Delhi, WIE",SBA14311,Affinity Group,Indraprastha Institute of Info Technology Delhi,WIE,56,6,Yes,0,,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Jaipur Engineering Coll & Res Centre, Jaipur,WIE",SBA60211185,Affinity Group,"Jaipur Engineering Coll & Res Centre, Jaipur",WIE,74,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Jamia Hamdard University, WIE",SBA07061,Affinity Group,Jamia Hamdard University,WIE,108,6,Yes,39,,3,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
+"Jamia Hamdard University, WIE",SBA07061,Affinity Group,Jamia Hamdard University,WIE,108,6,Yes,40,,4,2,Yes,Yes,,Yes,Yes,Yes,No,Yes,Met,3/3,Met
 "Jamia Millia Islamia-Faculty Of Engrg, WIE",SBA34861,Affinity Group,Jamia Millia Islamia-Faculty of Engrg,WIE,57,6,Yes,9,,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
-Jaypee Univ of Information Tech SB SIGHT,SBA65481S,Affinity Group,Jaypee Univ of Information Tech,SB SIGHT,273,6,Yes,31,,11,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Jaypee Univ of Information Tech,WIE",SBA65481,Affinity Group,Jaypee Univ of Information Tech,WIE,203,6,Yes,31,,11,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+Jaypee Univ of Information Tech SB SIGHT,SBA65481S,Affinity Group,Jaypee Univ of Information Tech,SB SIGHT,273,6,Yes,39,,11,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
+"Jaypee Univ of Information Tech,WIE",SBA65481,Affinity Group,Jaypee Univ of Information Tech,WIE,203,6,Yes,39,,11,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 Lovely Professional University SIGHT,SBA06951S,Affinity Group,Lovely Professional University,SIGHT,2,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Maharaja Agrasen Inst of Tech,WIE",SBA64441,Affinity Group,Maharaja Agrasen Inst of Tech,WIE,175,6,Yes,2,,0,2,Yes,Yes,,Yes,Yes,No,No,No,Met,3/3,Met
 "Maharaja Surajmal Inst of Tech,WIE",SBA02811,Affinity Group,Maharaja Surajmal Institute of Technology,WIE,32,6,Yes,12,,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
@@ -51,7 +51,7 @@ Manav Rachna University SB SIGHT,SBA07101S,Affinity Group,Manav Rachna Universit
 "National Institute of Technology Delhi,WIE",SBA15741,Affinity Group,National Institute of Technology Delhi,WIE,1,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Netaji Subhas Inst of Tech, WIE",SBA34811,Affinity Group,Netaji Subhas University of Technology,WIE,349,6,Yes,2,,0,2,Yes,No,,Yes,No,No,No,No,Partial,2/3,Not Met
 "Netaji Subhas University of Tech-East Campus, WIE",SBA04401,Affinity Group,Netaji Subhas University of Technology-East Campus,WIE,5,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"PEC University of Technology - Chandigarh, WIE",SBA18441,Affinity Group,PEC University of Technology - Chandigarh,WIE,1,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"PEC University of Technology - Chandigarh, WIE",SBA18441,Affinity Group,PEC University of Technology - Chandigarh,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Poornima Inst of Eng & Tech-Jaipur,WIE",SBA10159,Affinity Group,Poornima Institute of Engineering & Tech-Jaipur,WIE,19,6,Yes,0,,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Poornima University - Jaipur, WIE",SBA01014,Affinity Group,Poornima University - Jaipur,WIE,0,6,No,0,,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Swami Keshvanand Inst of Tech Mgmt Gramothan,WIE",SBA026911,Affinity Group,Swami Keshvanand Inst of Tech Mgmt Gramothan,WIE,40,6,Yes,7,,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
@@ -74,15 +74,15 @@ B S Anangpuria Institute of Tech & Management,STB07951,Student Branch,BS Anangpu
 BML Munjal University-Gurgaon,STB60218274,Student Branch,BML Munjal University-Gurgaon,,3,12,No,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,1/3,Not Met
 Baba Banda Singh Bahadur Engineering College,STB03233,Student Branch,Baba Banda Singh Bahadur Engineering College,,0,12,No,0,,0,4,No,No,Yes,,Yes,No,No,Yes,Partial,0/3,Not Met
 Banasthali University,STB60094222,Student Branch,Banasthali University,,15,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
-Bhagwan Parshuram Institute of Technology,STB13141,Student Branch,Bhagwan Parshuram Institute of Technology,,97,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
+Bhagwan Parshuram Institute of Technology,STB13141,Student Branch,Bhagwan Parshuram Institute of Technology,,98,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
 Bharati Vidyapeeth Inst of Mgmt and Research,STB60238067,Student Branch,Bharati Vidyapeeth Inst of Mgmt and Research,,36,12,Yes,24,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Bharati Vidyapeeths College of Eng - New Delhi,STB64221,Student Branch,Bharati Vidyapeeth's College of Eng - New Delhi,,77,12,Yes,6,,5,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Bharati Vidyapeeths Inst of Computer Apps & Mgmt,STB60225130,Student Branch,Bharati Vidyapeeths Inst of Computer Apps & Mgmt,,234,12,Yes,8,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Birla Institute of Tech & Sciences Pilani,STB03861,Student Branch,Birla Institute of Technology & Sciences Pilani,,133,12,Yes,15,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Birla Institute of Tech & Sciences Pilani,STB03861,Student Branch,Birla Institute of Technology & Sciences Pilani,,135,12,Yes,16,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Career Point University,STB60239550,Student Branch,Career Point University,,29,12,Yes,6,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Central University of Haryana,STB35738,Student Branch,Central University of Haryana,,3,12,No,5,,0,4,Yes,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Central University of Jammu,STB60209178,Student Branch,Central University of Jammu,,15,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
-Central University of Kashmir,STB60192084,Student Branch,Central University of Kashmir,,5,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
+Central University of Kashmir,STB60192084,Student Branch,Central University of Kashmir,,9,12,No,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,1/3,Not Met
 Chandigarh College of Engineering & Technology,STB01026,Student Branch,Chandigarh College of Engineering & Technology,,4,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Chandigarh Engineering College,STB01017,Student Branch,Chandigarh Engineering College,,46,12,Yes,15,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Chandigarh Group of Coll, Coll of Engg-Landran",STB10053,Student Branch,"Chandigarh Group of Coll, Coll of Engg-Landran",,40,12,Yes,2,,1,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
@@ -117,21 +117,21 @@ IILM University Gurgaon,STB60235394,Student Branch,IILM University Gurgaon,,22,1
 Indian Institute of Information Tech - Una,STB99077,Student Branch,Indian Institute of Information Tech - Una,,21,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
 Indian Institute of Information Technology Sonepat,STB60245189,Student Branch,Indian Institute of Information Technology Sonepat,,14,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
 Indian Institute of Technology - Jodhpur,STB15133,Student Branch,Indian Institute of Technology - Jodhpur,,82,12,Yes,1,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
-Indian Institute of Technology Delhi,STB90001,Student Branch,Indian Institute of Technology Delhi,,141,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
+Indian Institute of Technology Delhi,STB90001,Student Branch,Indian Institute of Technology Delhi,,143,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Indian Institute of Technology-Jammu,STB11545,Student Branch,Indian Institute Of Technology Jammu,,64,12,Yes,0,,0,4,No,No,Yes,,No,Yes,Yes,No,Partial,1/3,Not Met
 Indian Institute of Technology-Mandi,STB18191,Student Branch,Indian Institute of Technology-Mandi,,99,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
 Indian Institute of Technology-Ropar,STB16411,Student Branch,Indian Institute of Technology-Ropar,,39,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Indira Gandhi Delhi Technical University for Women,STB62741,Student Branch,Indira Gandhi Delhi Technical University for Women,,222,12,Yes,8,,0,4,Yes,No,No,,No,No,No,No,Not Met,2/3,Not Met
-Indraprastha Institute of Info Technology Delhi,STB14311,Student Branch,Indraprastha Institute of Info Technology Delhi,,92,12,Yes,7,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Indraprastha Institute of Info Technology Delhi,STB14311,Student Branch,Indraprastha Institute of Info Technology Delhi,,92,12,Yes,8,,6,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 "JECRC University, Jaipur",STB11410,Student Branch,"JECRC University, Jaipur",,2,12,No,0,,0,4,No,No,No,,No,No,No,Yes,Not Met,0/3,Not Met
 JK Lakshmipat University,STB11698,Student Branch,JK Lakshmipat University,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Jagannath International Management School,STB17211,Student Branch,Jagannath International Management School,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-"Jaipur Engineering Coll & Res Centre,Jaipur",STB60211185,Student Branch,"Jaipur Engineering Coll & Res Centre, Jaipur",,129,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Jaipur Engineering Coll & Res Centre,Jaipur",STB60211185,Student Branch,"Jaipur Engineering Coll & Res Centre, Jaipur",,129,12,Yes,4,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Jaipur National University,STB03235,Student Branch,Jaipur National University,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Jamia Hamdard University,STB07061,Student Branch,Jamia Hamdard University,,113,12,Yes,40,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Jamia Hamdard University,STB07061,Student Branch,Jamia Hamdard University,,113,12,Yes,41,,4,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Jamia Millia Islamia-Faculty of Engrg,STB34861,Student Branch,Jamia Millia Islamia-Faculty of Engrg,,103,12,Yes,18,,0,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
 Jawaharlal Nehru University-New Delhi,STB03771,Student Branch,Jawaharlal Nehru Univ-New Delhi,,24,12,Yes,0,,0,4,No,No,No,,No,No,No,Yes,Not Met,1/3,Not Met
-Jaypee Univ of Information Tech,STB65481,Student Branch,Jaypee Univ of Information Tech,,206,12,Yes,33,,12,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Jaypee Univ of Information Tech,STB65481,Student Branch,Jaypee Univ of Information Tech,,206,12,Yes,41,,12,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Jodhpur Institute of Engineering & Technology,STB00791,Student Branch,Jodhpur Institute of Engineering & Technology,,1,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
 Khalsa College of Engineering and Technology,STB11427,Student Branch,Khalsa College of Engineering and Technology,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Kurukshetra Univ,STB22785832,Student Branch,Kurukshetra Univ,,1,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
@@ -143,21 +143,21 @@ Maharaja Agrasen Inst of Tech,STB64441,Student Branch,Maharaja Agrasen Inst of T
 Maharaja Surajmal Institute of Technology,STB02811,Student Branch,Maharaja Surajmal Institute of Technology,,50,12,Yes,15,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Maharishi Markandeshwar Engineering College,STB60021148,Student Branch,Maharishi Markandeshwar Engineering College,,21,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,No,No,Met,2/3,Not Met
 Maharishi Markandeshwar Inst of Comp Tech & Bus,STB13971,Student Branch,Maharishi Markandeshwar Inst of Comp Tech & Bus,,4,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Malaviya National Inst of Technology,STB31461,Student Branch,Malaviya National Inst of Technology,,53,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,No,No,Met,2/3,Not Met
+Malaviya National Inst of Technology,STB31461,Student Branch,Malaviya National Inst of Technology,,54,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,No,No,Met,2/3,Not Met
 Manav Rachna Int'l Inst of Research & Science,STB60213708,Student Branch,Manav Rachna Int'l Inst of Research & Science,,49,12,Yes,1,,3,4,No,Yes,Yes,,Yes,No,No,No,Met,2/3,Not Met
 Manav Rachna Int’l Inst of Research & Studies,STB07221,Student Branch,Manav Rachna Int’l Inst of Research & Studies,,13,12,Yes,1,,1,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Manav Rachna University,STB07101,Student Branch,Manav Rachna University,,76,12,Yes,26,,1,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
-Manipal University Jaipur,STB13611,Student Branch,Manipal University Jaipur,,4,12,No,15,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
+Manipal University Jaipur,STB13611,Student Branch,Manipal University Jaipur,,4,12,No,18,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
 Model Inst of Eng and Tech,STB14911,Student Branch,Model Inst of Eng and Tech,,43,12,Yes,0,,1,4,No,Yes,Yes,,Yes,Yes,Yes,No,Met,2/3,Not Met
 Mody University of Science & Technology,STB09481,Student Branch,Mody University of Science & Technology,,126,12,Yes,12,,3,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 NIIT University,STB11590,Student Branch,"NIIT University, Alwar",,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 NIMS Institute of Engineering and Technology,STB60228126,Student Branch,NIMS Institute of Engineering and Technology,,11,12,No,3,,1,4,No,Yes,No,,No,No,No,No,Partial,0/3,Not Met
 NIMS University,STB60105669,Student Branch,NIMS University,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 National Inst of Tech-Hamirpur,STB10030,Student Branch,National Inst of Tech-Hamirpur,,0,12,No,0,,0,4,No,Yes,No,,No,No,No,No,Partial,0/3,Not Met
-National Institute of Technology - Srinagar,STB11543,Student Branch,National Institute of Technology - Srinagar,,27,12,Yes,0,,0,4,No,No,Yes,,No,No,No,Yes,Partial,1/3,Not Met
+National Institute of Technology - Srinagar,STB11543,Student Branch,National Institute of Technology - Srinagar,,23,12,Yes,0,,0,4,No,No,Yes,,No,No,No,Yes,Partial,1/3,Not Met
 National Institute of Technology Delhi,STB15741,Student Branch,National Institute of Technology Delhi,,32,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 National Institute of Technology Kurukshetra,STB10361,Student Branch,National Institute of Technology Kurukshetra,,14,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
-Netaji Subhas University of Technology,STB34811,Student Branch,Netaji Subhas University of Technology,,478,12,Yes,10,,0,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
+Netaji Subhas University of Technology,STB34811,Student Branch,Netaji Subhas University of Technology,,478,12,Yes,11,,2,4,Yes,Yes,Yes,,Yes,Yes,No,Yes,Met,3/3,Met
 Netaji Subhas University of Technology-East Campus,STB04401,Student Branch,Netaji Subhas University of Technology-East Campus,,16,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 New Delhi Institute Of Management,STB60228067,Student Branch,New Delhi Institute Of Management,,17,12,Yes,1,,1,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 P D M University,STB06271,Student Branch,P D M University,,0,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
@@ -186,14 +186,14 @@ Thapar Institute of Engineering & Technology,STB01861,Student Branch,Thapar Inst
 The Northcap University,STB11841,Student Branch,SCHOOL OF ENGINEERING-THE NORTHCAP UNIVERSITY,,15,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Univ Inst of Engineering & Tech,STB65401,Student Branch,Univ Institute of Engineering & Tech,,6,12,No,7,,0,4,Yes,Yes,Yes,,No,Yes,No,No,Met,2/3,Not Met
 Univ of Engineering & Management-Jaipur,STB10055,Student Branch,Univ of Engineering & Management-Jaipur,,21,12,Yes,8,,0,4,Yes,Yes,Yes,,Yes,No,No,No,Met,3/3,Met
-University of Delhi South Campus,STB60239350,Student Branch,University of Delhi South Campus,,23,12,Yes,5,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
+University of Delhi South Campus,STB60239350,Student Branch,University of Delhi South Campus,,24,12,Yes,6,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 University of Delhi-Faculty of Technology,STB60239423,Student Branch,University of Delhi-Faculty of Technology,,43,12,Yes,8,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
 Vivekananda Global University - Jaipur,STB60213889,Student Branch,Vivekananda Global University - Jaipur,,12,12,Yes,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Vivekananda Institute of Professional Studies,STB60208307,Student Branch,Vivekananda Institute of Professional Studies,,70,12,Yes,1,,5,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Vivekananda Institute of Technology Jaipur,STB07501,Student Branch,Vivekananda Institute of Technology Jaipur,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 YMCA University of Science & Tech-Faridabad,STB04901,Student Branch,"J.C. Bose University of Science and Tech, YMCA",,9,12,No,0,,0,4,No,No,Yes,,No,Yes,Yes,No,Partial,0/3,Not Met
-"AcSIR-CSIO-Chandigarh,NANO42",SBC11475,Student Branch Chapter,AcSIR-CSIO-Chandigarh,NANO42,2,6,No,10,6,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"AcSIR-CSIO-Chandigarh,SEN39",SBC11475A,Student Branch Chapter,AcSIR-CSIO-Chandigarh,SEN39,2,6,No,11,7,1,2,Yes,Yes,,Yes,Yes,No,No,Yes,Met,2/3,Not Met
+"AcSIR-CSIO-Chandigarh,NANO42",SBC11475,Student Branch Chapter,AcSIR-CSIO-Chandigarh,NANO42,16,6,Yes,10,6,1,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"AcSIR-CSIO-Chandigarh,SEN39",SBC11475A,Student Branch Chapter,AcSIR-CSIO-Chandigarh,SEN39,16,6,Yes,11,7,1,2,Yes,Yes,,Yes,Yes,No,No,Yes,Met,3/3,Met
 "Amity School of Engineering & Technology,C16",SBC62421B,Student Branch Chapter,Amity School of Engineering & Technology,C16,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Amity School of Engineering & Technology,MTT17",SBC62421A,Student Branch Chapter,Amity School of Engineering & Technology,MTT17,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Amity University Punjab Mohali,C16",SBC60230984,Student Branch Chapter,Amity University Punjab Mohali,C16,18,6,Yes,1,1,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
@@ -209,7 +209,7 @@ YMCA University of Science & Tech-Faridabad,STB04901,Student Branch,"J.C. Bose U
 "Bharati Vidyapeeths Inst of Comp Apps & Mgmt,C16",SBC60225130,Student Branch Chapter,Bharati Vidyapeeths Inst of Computer Apps & Mgmt,C16,224,6,Yes,6,3,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Bharati Vidyapeeths Inst of Comp Apps & Mgmt,SMC28",SBC60225130B,Student Branch Chapter,Bharati Vidyapeeths Inst of Computer Apps & Mgmt,SMC28,231,6,Yes,4,2,1,2,Yes,Yes,,Yes,No,Yes,No,No,Met,3/3,Met
 "Birla Institute of Tech & Sciences Pilani,AP03",SBC03861,Student Branch Chapter,Birla Institute of Technology & Sciences Pilani,AP03,15,6,Yes,6,2,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
-"Central University of Haryana,IA34/SEN39",SBC35738,Student Branch Chapter,Central University of Haryana,IA34/SEN39,2,6,No,4,4,0,2,Yes,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"Central University of Haryana,IA34/SEN39",SBC35738,Student Branch Chapter,Central University of Haryana,IA34/SEN39,1,6,No,4,4,0,2,Yes,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Central University of Jammu,AES10",SBC60209178B,Student Branch Chapter,Central University of Jammu,AES10,3,6,No,2,2,1,2,Yes,Yes,,Yes,Yes,No,No,Yes,Met,2/3,Not Met
 "Central University of Jammu,CIS11",SBC60209178A,Student Branch Chapter,Central University of Jammu,CIS11,2,6,No,0,0,1,2,No,Yes,,Yes,No,Yes,Yes,No,Met,1/3,Not Met
 "Central University of Jammu,MTT17",SBC60209178,Student Branch Chapter,Central University of Jammu,MTT17,1,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
@@ -252,7 +252,7 @@ YMCA University of Science & Tech-Faridabad,STB04901,Student Branch,"J.C. Bose U
 "Indian Institute of Technology - Jodhpur,CAS04",SBC15133D,Student Branch Chapter,Indian Institute of Technology - Jodhpur,CAS04,7,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Indian Institute of Technology - Jodhpur,ED15",SBC15133B,Student Branch Chapter,Indian Institute of Technology - Jodhpur,ED15,6,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Indian Institute of Technology - Jodhpur,IA34",SBC15133C,Student Branch Chapter,Indian Institute of Technology - Jodhpur,IA34,19,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Indian Institute of Technology - Jodhpur,NANO42",SBC15133A,Student Branch Chapter,Indian Institute of Technology - Jodhpur,NANO42,1,6,No,0,0,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,1/3,Not Met
+"Indian Institute of Technology - Jodhpur,NANO42",SBC15133A,Student Branch Chapter,Indian Institute of Technology - Jodhpur,NANO42,14,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met
 "Indian Institute of Technology Delhi,ED15",SBC90001C,Student Branch Chapter,Indian Institute of Technology Delhi,ED15,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Indian Institute of Technology Delhi,MTT17",SBC90001,Student Branch Chapter,Indian Institute of Technology Delhi,MTT17,19,6,Yes,2,2,2,2,Yes,Yes,,No,No,Yes,Yes,No,Partial,2/3,Not Met
 "Indian Institute of Technology Delhi,SP01",SBC90001B,Student Branch Chapter,Indian Institute of Technology Delhi,SP01,13,6,Yes,2,2,2,2,Yes,No,,Yes,No,No,No,No,Partial,2/3,Not Met
@@ -277,14 +277,14 @@ YMCA University of Science & Tech-Faridabad,STB04901,Student Branch,"J.C. Bose U
 "Indraprastha Institute of Info Tech Delhi,CAS04",SBC14311B,Student Branch Chapter,Indraprastha Institute of Info Technology Delhi,CAS04,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Indraprastha Institute of Info Tech Delhi,MTT17",SBC14311D,Student Branch Chapter,Indraprastha Institute of Info Technology Delhi,MTT17,7,6,Yes,0,0,0,2,No,No,,Yes,No,No,Yes,Yes,Partial,1/3,Not Met
 "Indraprastha Institute of Info Tech Delhi,SP01",SBC14311C,Student Branch Chapter,Indraprastha Institute of Info Technology Delhi,SP01,7,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Jamia Millia Islamia,ED15/SEN39/CEDA44/BIO46/SYS45",SBC34861E,Student Branch Chapter,Jamia Millia Islamia-Faculty of Engrg,ED15/SEN39/CEDA44/BIO46/SYS45,2,6,No,1,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
+"Jamia Millia Islamia,ED15/SEN39/CEDA44/BIO46/SYS45",SBC34861E,Student Branch Chapter,Jamia Millia Islamia-Faculty of Engrg,ED15/SEN39/CEDA44/BIO46/SYS45,17,6,Yes,1,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Jamia Millia Islamia-Faculty of Engrg,C16",SBC34861C,Student Branch Chapter,Jamia Millia Islamia-Faculty of Engrg,C16,3,6,No,13,5,0,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Jamia Millia Islamia-Faculty of Engrg,CAS04",SBC34861F,Student Branch Chapter,Jamia Millia Islamia-Faculty of Engrg,CAS04,27,6,Yes,2,1,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Jamia Millia Islamia-Faculty of Engrg,EMB18",SBC34861D,Student Branch Chapter,Jamia Millia Islamia-Faculty of Engrg,EMB18,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Jamia Millia Islamia-Faculty of Engrg,IA34/PEL35",SBC34861B,Student Branch Chapter,Jamia Millia Islamia-Faculty of Engrg,IA34/PEL35,1,6,No,11,3,0,2,Yes,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Jamia Millia Islamia-Faculty of Engrg,MTT17",SBC34861A,Student Branch Chapter,Jamia Millia Islamia-Faculty of Engrg,MTT17,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Jamia Millia Islamia-Faculty of Engrg,PE31",SBC34861,Student Branch Chapter,Jamia Millia Islamia-Faculty of Engrg,PE31,0,6,No,10,2,0,2,Yes,No,,Yes,No,No,No,No,Partial,1/3,Not Met
-"Jaypee Univ of Information Tech,SP01",SBC65481S,Student Branch Chapter,Jaypee Univ of Information Tech,SP01,201,6,Yes,31,17,11,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
+"Jaypee Univ of Information Tech,SP01",SBC65481S,Student Branch Chapter,Jaypee Univ of Information Tech,SP01,201,6,Yes,39,22,11,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "LNM Institute of Information Tech-Jaipur,AP03",SBC09821,Student Branch Chapter,LNM Institute of Information Technology-Jaipur,AP03,9,6,Yes,7,5,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "LNM Institute of Information Tech-Jaipur,RA24",SBC09821A,Student Branch Chapter,LNM Institute of Information Technology-Jaipur,RA24,12,6,Yes,4,3,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "Lovely Professional University,C16",SBC06951B,Student Branch Chapter,Lovely Professional University,C16,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -292,15 +292,15 @@ YMCA University of Science & Tech-Faridabad,STB04901,Student Branch,"J.C. Bose U
 "Lovely Professional University,RA24",SBC069511,Student Branch Chapter,Lovely Professional University,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Maharaja Agrasen Inst of Tech,COM19",SBC64441B,Student Branch Chapter,Maharaja Agrasen Inst of Tech,COM19,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Maharaja Agrasen Inst of Tech,ED15",SBC64441C,Student Branch Chapter,Maharaja Agrasen Inst of Tech,ED15,37,6,Yes,1,1,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Maharaja Agrasen Inst of Tech,IA34,SEN39",SBC64441,Student Branch Chapter,Maharaja Agrasen Inst of Tech,"IA34,SEN39",3,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
+"Maharaja Agrasen Inst of Tech,IA34,SEN39",SBC64441,Student Branch Chapter,Maharaja Agrasen Inst of Tech,"IA34,SEN39",6,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Maharaja Agrasen Inst of Tech,PE31",SBC64441A,Student Branch Chapter,Maharaja Agrasen Inst of Tech,PE31,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Maharaja Surajmal Inst Of Tech,RA24",SBC02811D,Student Branch Chapter,Maharaja Surajmal Institute of Technology,RA24,5,6,No,14,12,0,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,1/3,Not Met
 "Maharaja Surajmal Institute of Technology,C16",SBC02811B,Student Branch Chapter,Maharaja Surajmal Institute of Technology,C16,8,6,Yes,17,16,2,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Maharaja Surajmal Institute of Technology,MTT17",SBC02811A,Student Branch Chapter,Maharaja Surajmal Institute of Technology,MTT17,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Maharaja Surajmal Institute of Technology,PE31",SBC02811C,Student Branch Chapter,Maharaja Surajmal Institute of Technology,PE31,15,6,Yes,12,10,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Malaviya National Inst of Technology,BIO46",SBC31461N,Student Branch Chapter,Malaviya National Inst of Technology,BIO46,2,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
+"Malaviya National Inst of Technology,BIO46",SBC31461N,Student Branch Chapter,Malaviya National Inst of Technology,BIO46,3,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
 "Malaviya National Inst of Technology,C16",SBC31461S,Student Branch Chapter,Malaviya National Inst of Technology,C16,8,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Malaviya National Inst of Technology,CEDA44",SBC31461P,Student Branch Chapter,Malaviya National Inst of Technology,CEDA44,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
+"Malaviya National Inst of Technology,CEDA44",SBC31461P,Student Branch Chapter,Malaviya National Inst of Technology,CEDA44,9,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Malaviya National Inst of Technology,CIS11",SBC31461J,Student Branch Chapter,Malaviya National Inst of Technology,CIS11,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Malaviya National Inst of Technology,CS23",SBC31461O,Student Branch Chapter,Malaviya National Inst of Technology,CS23,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Malaviya National Inst of Technology,E25",SBC31461T,Student Branch Chapter,Malaviya National Inst of Technology,E25,9,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
@@ -311,13 +311,13 @@ YMCA University of Science & Tech-Faridabad,STB04901,Student Branch,"J.C. Bose U
 "Malaviya Natl Inst of Tech,COM19",SBC31461C,Student Branch Chapter,Malaviya National Inst of Technology,COM19,17,6,Yes,0,0,4,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Malaviya Natl Inst of Tech,ED15",SBC31461M,Student Branch Chapter,Malaviya National Inst of Technology,ED15,11,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Malaviya Natl Inst of Tech,IA34",SBC31461A,Student Branch Chapter,Malaviya National Inst of Technology,IA34,7,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
-"Malaviya Natl Inst of Tech,NANO42",SBC31461F,Student Branch Chapter,Malaviya National Inst of Technology,NANO42,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Malaviya Natl Inst of Tech,NANO42",SBC31461F,Student Branch Chapter,Malaviya National Inst of Technology,NANO42,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Malaviya Natl Inst of Tech,PE31",SBC31461K,Student Branch Chapter,Malaviya National Inst of Technology,PE31,4,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Malaviya Natl Inst of Tech,PHO36",SBC31461B,Student Branch Chapter,Malaviya National Inst of Technology,PHO36,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Malaviya Natl Inst of Tech,RFID741",SBC31461H,Student Branch Chapter,Malaviya National Inst of Technology,RFID741,4,6,No,0,0,0,2,No,No,,Yes,No,No,No,Yes,Partial,0/3,Not Met
-"Malaviya Natl Inst of Tech,SEN39",SBC31461E,Student Branch Chapter,Malaviya National Inst of Technology,SEN39,5,6,No,0,0,4,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,1/3,Not Met
+"Malaviya Natl Inst of Tech,RFID741",SBC31461H,Student Branch Chapter,Malaviya National Inst of Technology,RFID741,7,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,Yes,Partial,1/3,Not Met
+"Malaviya Natl Inst of Tech,SEN39",SBC31461E,Student Branch Chapter,Malaviya National Inst of Technology,SEN39,10,6,Yes,0,0,4,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Malaviya Natl Inst of Tech,SP01",SBC31461D,Student Branch Chapter,Malaviya National Inst of Technology,SP01,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Malaviya Natl Inst of Tech,SYS45",SBC31461G,Student Branch Chapter,Malaviya National Inst of Technology,SYS45,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Malaviya Natl Inst of Tech,SYS45",SBC31461G,Student Branch Chapter,Malaviya National Inst of Technology,SYS45,10,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Manav Rachna Internat'l Instit Res&Sci,AP03",SBC60213708,Student Branch Chapter,Manav Rachna Int'l Inst of Research & Science,AP03,36,6,Yes,7,6,0,2,Yes,No,,Yes,No,No,No,No,Partial,2/3,Not Met
 "Manav Rachna Int’l Inst of Research & Studies,C16",SBC07221A,Student Branch Chapter,Manav Rachna Int’l Inst of Research & Studies,C16,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Manav Rachna University,C16",SBC07101,Student Branch Chapter,Manav Rachna University,C16,6,6,Yes,2,1,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
@@ -326,7 +326,7 @@ YMCA University of Science & Tech-Faridabad,STB04901,Student Branch,"J.C. Bose U
 "Manipal University Jaipur,AP03",SBC13611C,Student Branch Chapter,Manipal University Jaipur,AP03,0,6,No,0,0,0,2,No,Yes,,Yes,No,Yes,No,No,Met,1/3,Not Met
 "Manipal University Jaipur,C16",SBC13611A,Student Branch Chapter,Manipal University Jaipur,C16,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Manipal University Jaipur,CAS04",SBC13611G,Student Branch Chapter,Manipal University Jaipur,CAS04,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Manipal University Jaipur,CIS11",SBC13611I,Student Branch Chapter,Manipal University Jaipur,CIS11,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Manipal University Jaipur,CIS11",SBC13611I,Student Branch Chapter,Manipal University Jaipur,CIS11,0,6,No,0,0,3,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Manipal University Jaipur,EMC27",SBC13611H,Student Branch Chapter,Manipal University Jaipur,EMC27,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Manipal University Jaipur,GRS29",SBC13611J,Student Branch Chapter,Manipal University Jaipur,GRS29,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Manipal University Jaipur,MTT17",SBC13611B,Student Branch Chapter,Manipal University Jaipur,MTT17,0,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
@@ -339,8 +339,8 @@ YMCA University of Science & Tech-Faridabad,STB04901,Student Branch,"J.C. Bose U
 "NIMS Institute of Engineering and Technology,AES10",SBC60228126,Student Branch Chapter,NIMS Institute of Engineering and Technology,AES10,4,6,No,3,1,1,2,No,No,,No,No,Yes,Yes,No,Not Met,0/3,Not Met
 "NIMS University,RA24",SBC60105669,Student Branch Chapter,NIMS University,RA24,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "NIMS University,SP01",SBC60105669A,Student Branch Chapter,NIMS University,SP01,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"National Institute of Technology - Srinagar,AP03",SBC11543A,Student Branch Chapter,National Institute of Technology - Srinagar,AP03,12,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"National Institute of Technology - Srinagar,ED15",SBC11543,Student Branch Chapter,National Institute of Technology - Srinagar,ED15,16,6,Yes,3,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"National Institute of Technology - Srinagar,AP03",SBC11543A,Student Branch Chapter,National Institute of Technology - Srinagar,AP03,10,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"National Institute of Technology - Srinagar,ED15",SBC11543,Student Branch Chapter,National Institute of Technology - Srinagar,ED15,12,6,Yes,3,1,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "National Institute of Technology Delhi,AP03",SBC15741A,Student Branch Chapter,National Institute of Technology Delhi,AP03,20,6,Yes,3,3,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "National Institute of Technology Delhi,TEM14",SBC15741,Student Branch Chapter,National Institute of Technology Delhi,TEM14,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Netaji Subhas Institute of Technology,IA34",SBC34811,Student Branch Chapter,Netaji Subhas University of Technology,IA34,34,6,Yes,1,1,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
@@ -366,11 +366,11 @@ YMCA University of Science & Tech-Faridabad,STB04901,Student Branch,"J.C. Bose U
 "Shri Mata Vaishno Devi Unviersity,C16",SBC60019871,Student Branch Chapter,Shri Mata Vaishno Devi Unviersity,C16,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Swami Keshvanand Inst of Tech Mgmt Gramothan,C16",SBC02691A,Student Branch Chapter,Swami Keshvanand Inst of Tech Mgmt Gramothan,C16,32,6,Yes,2,2,0,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 "Swami Keshvanand Inst of Tech Mgmt Gramothan,MTT17",SBC026911,Student Branch Chapter,Swami Keshvanand Inst of Tech Mgmt Gramothan,MTT17,25,6,Yes,7,6,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Swami Keshvanand Inst of Tech Mgt Gramothan,TEC802",SBC02691B,Student Branch Chapter,Swami Keshvanand Inst of Tech Mgmt Gramothan,TEC802,3,6,No,3,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Swami Keshvanand Inst of Tech Mgt Gramothan,TEC802",SBC02691B,Student Branch Chapter,Swami Keshvanand Inst of Tech Mgmt Gramothan,TEC802,12,6,Yes,3,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Thapar Institute of Engineering & Tech,IA34/PE31",SBC01861B,Student Branch Chapter,Thapar Institute of Engineering & Technology,IA34/PE31,18,6,Yes,14,7,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Thapar Institute of Engineering & Technology,AP03",SBC01861E,Student Branch Chapter,Thapar Institute of Engineering & Technology,AP03,7,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Thapar Institute of Engineering & Technology,PEL35",SBC01861C,Student Branch Chapter,Thapar Institute of Engineering & Technology,PEL35,12,6,Yes,14,7,2,2,Yes,Yes,,Yes,Yes,No,No,Yes,Met,3/3,Met
-"Thapar Institute of Engineering & Technology,SYS45",SBC01861D,Student Branch Chapter,Thapar Institute of Engineering & Technology,SYS45,1,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
+"Thapar Institute of Engineering & Technology,SYS45",SBC01861D,Student Branch Chapter,Thapar Institute of Engineering & Technology,SYS45,12,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "The Northcap University,C16",SBC11841,Student Branch Chapter,SCHOOL OF ENGINEERING-THE NORTHCAP UNIVERSITY,C16,3,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "The Northcap University,IA34",SBC11841C,Student Branch Chapter,SCHOOL OF ENGINEERING-THE NORTHCAP UNIVERSITY,IA34,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "The Northcap University,PE31",SBC11841A,Student Branch Chapter,SCHOOL OF ENGINEERING-THE NORTHCAP UNIVERSITY,PE31,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
@@ -380,7 +380,7 @@ YMCA University of Science & Tech-Faridabad,STB04901,Student Branch,"J.C. Bose U
 "Univ of Engineering & Management-Jaipur,C16",SBC10055C,Student Branch Chapter,Univ of Engineering & Management-Jaipur,C16,3,6,No,1,1,0,2,No,Yes,,No,Yes,Yes,Yes,Yes,Partial,0/3,Not Met
 "Univ of Engineering & Management-Jaipur,EMC27",SBC10055B,Student Branch Chapter,Univ of Engineering & Management-Jaipur,EMC27,10,6,Yes,4,4,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "Univ of Engineering & Management-Jaipur,MTT17",SBC10055,Student Branch Chapter,Univ of Engineering & Management-Jaipur,MTT17,10,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
-"University of Delhi South Campus,AP03",SBC60239350,Student Branch Chapter,University of Delhi South Campus,AP03,17,6,Yes,1,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"University of Delhi South Campus,AP03",SBC60239350,Student Branch Chapter,University of Delhi South Campus,AP03,18,6,Yes,2,1,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "University of Delhi-Faculty of Technology,C16",SBC60239423,Student Branch Chapter,University of Delhi-Faculty of Technology,C16,6,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "University of Delhi-Faculty of Technology,RA24",SBC60239423A,Student Branch Chapter,University of Delhi-Faculty of Technology,RA24,6,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "YMCA Univ of Science & Tech-Faridabad,PE31/IA34",SBC04901A,Student Branch Chapter,"J.C. Bose University of Science and Tech, YMCA",PE31/IA34,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met

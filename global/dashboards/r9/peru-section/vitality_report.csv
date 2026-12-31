@@ -9,7 +9,7 @@ Universidad Catolica San Pablo WIE,SBA66271,Affinity Group,Universidad Catolica 
 "Universidad Catolica de Santa Maria, WIE",SBA04201,Affinity Group,Universidad Catolica de Santa Maria,WIE,8,6,Yes,6,,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 Universidad Nacional Federico Villarreal WIE,SBA64001,Affinity Group,Universidad Nacional Federico Villarreal,WIE,21,6,Yes,14,,0,2,Yes,Yes,,No,No,No,No,No,Partial,2/3,Not Met
 Universidad Nacional Mayor de San Marcos SB SIGHT,SBA03221S,Affinity Group,Universidad Nacional Mayor de San Marcos,SB SIGHT,26,6,Yes,0,,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Universidad Nacional Mayor de San Marcos, WIE",SBA03221,Affinity Group,Universidad Nacional Mayor de San Marcos,WIE,28,6,Yes,6,,3,2,Yes,Yes,,No,No,Yes,Yes,No,Partial,2/3,Not Met
+"Universidad Nacional Mayor de San Marcos, WIE",SBA03221,Affinity Group,Universidad Nacional Mayor de San Marcos,WIE,29,6,Yes,6,,3,2,Yes,Yes,,No,No,Yes,Yes,No,Partial,2/3,Not Met
 "Universidad Nacional Tecnologica de Lima Sur, WIE",SBA08771,Affinity Group,Universidad Nacional Tecnologica de Lima Sur,WIE,5,6,No,1,,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,1/3,Not Met
 "Universidad Nacional de Ingenieria Lima,WIE",SBA05821,Affinity Group,Universidad Nacional de Ingenieria Lima,WIE,10,6,Yes,3,,0,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
 "Universidad Nacional de Juliaca,WIE",SBA64612,Affinity Group,Universidad Nacional de Juliaca,WIE,5,6,No,2,,1,2,Yes,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
@@ -33,12 +33,12 @@ Universidad Peruana de Ciencias Aplicadas SB SIGHT,SBA60381S,Affinity Group,Univ
 Asociacion TECSUP,STB18551,Student Branch,Asociacion TECSUP,,8,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Inst Superior Tec Privado TECSUP,STB12001,Student Branch,Inst Superior Tec Privado TECSUP,,125,12,Yes,54,,1,4,Yes,Yes,No,,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
 La Universidad Nacional Agraria de la Selva,STB64287,Student Branch,La Universidad Nacional Agraria de la Selva,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Pontificia Universidad Catolica del Peru,STB03241,Student Branch,Pontificia Universidad Catolica del Peru,,119,12,Yes,246,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
+Pontificia Universidad Catolica del Peru,STB03241,Student Branch,Pontificia Universidad Catolica del Peru,,118,12,Yes,246,,0,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Universidad Andina del Cusco,STB10182,Student Branch,Universidad Andina del Cusco,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Autonoma del Peru,STB10180,Student Branch,Universidad Autonoma del Peru,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Catolica San Pablo,STB66271,Student Branch,Universidad Catolica San Pablo,,32,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Catolica Santo Toribio de Mogrovejo,STB04621,Student Branch,Universidad Catolica Santo Toribio de Mogrovejo,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad Catolica de Santa Maria,STB04201,Student Branch,Universidad Catolica de Santa Maria,,16,12,Yes,1,,1,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Universidad Catolica de Santa Maria,STB04201,Student Branch,Universidad Catolica de Santa Maria,,16,12,Yes,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Cesar Vallejo-Piura,STB09241,Student Branch,Universidad Cesar Vallejo-Piura,,4,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Continental de Ciencias e Ingenieria,STB12011,Student Branch,Universidad Continental de Ciencias e Ingenieria,,15,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Universidad Continental-Arequipa Campus,STB60209374,Student Branch,Universidad Continental-Arequipa Campus,,15,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
@@ -47,7 +47,7 @@ Universidad Nacional Hermilio Valdizan,STB60211650,Student Branch,Universidad Na
 Universidad Nacional Jorge Basadre Grohmann,STB60045248,Student Branch,Universidad Nacional Jorge Basadre Grohmann,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Universidad Nacional Mayor de San Marcos,STB03221,Student Branch,Universidad Nacional Mayor de San Marcos,,165,12,Yes,38,,10,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Universidad Nacional Pedro Ruiz Gallo,STB60531,Student Branch,Universidad Nacional Pedro Ruiz Gallo,,0,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-Universidad Nacional San Antonio Abad del Cusco,STB11731,Student Branch,Universidad Nacional San Antonio Abad del Cusco,,100,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+Universidad Nacional San Antonio Abad del Cusco,STB11731,Student Branch,Universidad Nacional San Antonio Abad del Cusco,,101,12,Yes,1,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Nacional Tecnologica de Lima Sur,STB08771,Student Branch,Universidad Nacional Tecnologica de Lima Sur,,28,12,Yes,0,,0,4,No,Yes,Yes,,No,Yes,Yes,Yes,Met,2/3,Not Met
 Universidad Nacional de Ingenieria Lima,STB05821,Student Branch,Universidad Nacional de Ingenieria Lima,,119,12,Yes,5,,33,4,Yes,Yes,Yes,,Yes,Yes,Yes,No,Met,3/3,Met
 Universidad Nacional de Juliaca,STB64612,Student Branch,Universidad Nacional de Juliaca,,9,12,No,2,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,1/3,Not Met
@@ -103,7 +103,7 @@ Universidad del Pacifico,STB64265,Student Branch,Universidad del Pacifico,,26,12
 "Univ Nacional San Antonio Abad del Cusco,EMB18",SBC11731D,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,EMB18,3,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Univ Nacional San Antonio Abad del Cusco,SSC37",SBC11731J,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,SSC37,12,6,Yes,6,3,3,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
 "Univ Nacional San Antonio Abad del Cusco,TEM14",SBC11731G,Student Branch Chapter,Universidad Nacional San Antonio Abad del Cusco,TEM14,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Univ San Ignacio De Loyola,CS/NANO/SYS/TEC",SBC17421D,Student Branch Chapter,Universidad San Ignacio De Loyola,CS/NANO/SYS/TEC,3,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Univ San Ignacio De Loyola,CS/NANO/SYS/TEC",SBC17421D,Student Branch Chapter,Universidad San Ignacio De Loyola,CS/NANO/SYS/TEC,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Catolica San Pablo,C16",SBC66271A,Student Branch Chapter,Universidad Catolica San Pablo,C16,12,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Catolica San Pablo,COM19",SBC662711,Student Branch Chapter,Universidad Catolica San Pablo,COM19,6,6,Yes,8,8,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Catolica San Pablo,MTT17",SBC66271B,Student Branch Chapter,Universidad Catolica San Pablo,MTT17,9,6,Yes,1,1,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
@@ -112,7 +112,7 @@ Universidad del Pacifico,STB64265,Student Branch,Universidad del Pacifico,,26,12
 "Universidad Catolica de Santa Maria, COM19",SBC04201,Student Branch Chapter,Universidad Catolica de Santa Maria,COM19,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Catolica de Santa Maria, IA34",SBC04201A,Student Branch Chapter,Universidad Catolica de Santa Maria,IA34,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Catolica de Santa Maria, PE31",SBC04201E,Student Branch Chapter,Universidad Catolica de Santa Maria,PE31,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Universidad Catolica de Santa Maria, RA24",SBC04201C,Student Branch Chapter,Universidad Catolica de Santa Maria,RA24,10,6,Yes,1,0,2,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Universidad Catolica de Santa Maria, RA24",SBC04201C,Student Branch Chapter,Universidad Catolica de Santa Maria,RA24,10,6,Yes,5,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Catolica de Santa Maria,EMB18",SBC04201F,Student Branch Chapter,Universidad Catolica de Santa Maria,EMB18,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Nacional Federico Villarreal, C16",SBC64001B,Student Branch Chapter,Universidad Nacional Federico Villarreal,C16,7,6,Yes,4,4,0,2,Yes,No,,No,No,No,No,No,Not Met,2/3,Not Met
 "Universidad Nacional Federico Villarreal, COM19",SBC640011,Student Branch Chapter,Universidad Nacional Federico Villarreal,COM19,5,6,No,7,6,1,2,Yes,No,,No,No,No,No,No,Not Met,1/3,Not Met
@@ -128,7 +128,7 @@ Universidad del Pacifico,STB64265,Student Branch,Universidad del Pacifico,,26,12
 "Universidad Nacional Mayor de San Marcos,COM19",SBC03221A,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,COM19,20,6,Yes,23,20,5,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Nacional Mayor de San Marcos,ED15",SBC03221K,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,ED15,36,6,Yes,0,0,1,2,No,Yes,,No,Yes,No,No,No,Partial,1/3,Not Met
 "Universidad Nacional Mayor de San Marcos,EMB18",SBC03221E,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,EMB18,30,6,Yes,105,44,20,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
-"Universidad Nacional Mayor de San Marcos,IA34",SBC03221F,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,IA34,4,6,No,1,1,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,1/3,Not Met
+"Universidad Nacional Mayor de San Marcos,IA34",SBC03221F,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,IA34,5,6,No,1,1,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,1/3,Not Met
 "Universidad Nacional Mayor de San Marcos,NPS05",SBC03221J,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,NPS05,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Nacional Mayor de San Marcos,PE31",SBC03221D,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,PE31,10,6,Yes,53,44,8,2,Yes,Yes,,Yes,Yes,Yes,Yes,No,Met,3/3,Met
 "Universidad Nacional Mayor de San Marcos,RA24",SBC03221B,Student Branch Chapter,Universidad Nacional Mayor de San Marcos,RA24,23,6,Yes,16,7,10,2,Yes,Yes,,No,Yes,Yes,Yes,Yes,Partial,2/3,Not Met
@@ -149,7 +149,7 @@ Universidad del Pacifico,STB64265,Student Branch,Universidad del Pacifico,,26,12
 "Universidad Nacional de Ingenieria Lima,CAS4",SBC05821E,Student Branch Chapter,Universidad Nacional de Ingenieria Lima,CAS4,15,6,Yes,2,1,18,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Universidad Nacional de Ingenieria Lima,CIS11",SBC05821K,Student Branch Chapter,Universidad Nacional de Ingenieria Lima,CIS11,10,6,Yes,64,23,1,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
 "Universidad Nacional de Ingenieria Lima,COM19",SBC05821B,Student Branch Chapter,Universidad Nacional de Ingenieria Lima,COM19,9,6,Yes,10,7,1,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
-"Universidad Nacional de Ingenieria Lima,PE31",SBC05821A,Student Branch Chapter,Universidad Nacional de Ingenieria Lima,PE31,23,6,Yes,28,27,4,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
+"Universidad Nacional de Ingenieria Lima,PE31",SBC05821A,Student Branch Chapter,Universidad Nacional de Ingenieria Lima,PE31,23,6,Yes,44,43,1,2,Yes,Yes,,No,Yes,Yes,Yes,No,Partial,2/3,Not Met
 "Universidad Nacional de Ingenieria Lima,PHO36",SBC05821I,Student Branch Chapter,Universidad Nacional de Ingenieria Lima,PHO36,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Nacional de Ingenieria Lima,RA24",SBC05821H,Student Branch Chapter,Universidad Nacional de Ingenieria Lima,RA24,9,6,Yes,0,0,2,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
 "Universidad Nacional de Ingenieria Lima,TEM14",SBC05821G,Student Branch Chapter,Universidad Nacional de Ingenieria Lima,TEM14,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
@@ -176,7 +176,7 @@ Universidad del Pacifico,STB64265,Student Branch,Universidad del Pacifico,,26,12
 "Universidad Nacional del Callao, CS23",SBC21571D,Student Branch Chapter,Universidad Nacional del Callao,CS23,5,6,No,3,3,4,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Nacional del Callao, EMB18",SBC2157E,Student Branch Chapter,Universidad Nacional del Callao,EMB18,13,6,Yes,6,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Nacional del Callao, IA34",SBC21571G,Student Branch Chapter,Universidad Nacional del Callao,IA34,8,6,Yes,5,3,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Universidad Nacional del Callao, PE31",SBC21571,Student Branch Chapter,Universidad Nacional del Callao,PE31,12,6,Yes,44,40,15,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
+"Universidad Nacional del Callao, PE31",SBC21571,Student Branch Chapter,Universidad Nacional del Callao,PE31,12,6,Yes,45,41,14,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Universidad Nacional del Callao,RA24",SBC2157B,Student Branch Chapter,Universidad Nacional del Callao,RA24,10,6,Yes,2,0,0,2,No,Yes,,Yes,No,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Nacional del Centro del Peru,C16",SBC16851,Student Branch Chapter,Universidad Nacional del Centro del Peru,C16,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Nacional del Centro del Peru,PE31",SBC16851A,Student Branch Chapter,Universidad Nacional del Centro del Peru,PE31,6,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
@@ -189,7 +189,7 @@ Universidad del Pacifico,STB64265,Student Branch,Universidad del Pacifico,,26,12
 "Universidad Particular Ricardo Palma, EMB18",SBC40501,Student Branch Chapter,Universidad Particular Ricardo Palma,EMB18,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Particular Ricardo Palma, IA34",SBC40501A,Student Branch Chapter,Universidad Particular Ricardo Palma,IA34,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Particular Ricardo Palma, RA24",SBC405011,Student Branch Chapter,Universidad Particular Ricardo Palma,RA24,9,6,Yes,0,0,5,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
-"Universidad Particular Ricardo Palma,C16",SBC40501D,Student Branch Chapter,Universidad Particular Ricardo Palma,C16,4,6,No,3,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Universidad Particular Ricardo Palma,C16",SBC40501D,Student Branch Chapter,Universidad Particular Ricardo Palma,C16,4,6,No,3,2,2,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Universidad Particular Ricardo Palma,TEM14",SBC40501B,Student Branch Chapter,Universidad Particular Ricardo Palma,TEM14,5,6,No,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,1/3,Not Met
 "Universidad Peruana Cayetano Heredia,EMB18",SBC11477,Student Branch Chapter,Universidad Peruana Cayetano Heredia,EMB18,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Universidad Peruana de Ciencias Aplicadas,AES10",SBC60381E,Student Branch Chapter,Universidad Peruana de Ciencias Aplicadas,AES10,9,6,Yes,1,0,0,2,No,Yes,,Yes,Yes,Yes,No,No,Met,2/3,Not Met

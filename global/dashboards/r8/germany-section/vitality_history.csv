@@ -152,3 +152,41 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-30,SBC2515683A,Student Branch Chapter,RheinMain University of Applied Sciences,MTT17,4,0,No,No,Partial,Not Met
 2026-12-30,SBC14471A,Student Branch Chapter,Technical University of Munich,EMB18,15,2,Yes,No,Met,Not Met
 2026-12-30,SBC32061,Student Branch Chapter,University of Passau,C16,1,0,No,No,Not Met,Not Met
+2026-12-31,SBA66501,Affinity Group,Hamburg University of Technology,WIE,8,2,Yes,No,Met,Not Met
+2026-12-31,SBA32061,Affinity Group,University of Passau,WIE,2,0,No,No,Not Met,Not Met
+2026-12-31,STB02661,Student Branch,RWTH Aachen University,,146,1,Yes,No,Partial,Not Met
+2026-12-31,STB60096369,Student Branch,Brandenburg University of Tech Cottbus-Senftenberg,,23,2,Yes,No,Met,Not Met
+2026-12-31,STB29121,Student Branch,Kiel University,,22,2,Yes,No,Met,Not Met
+2026-12-31,STB60108489,Student Branch,TUD Dresden University of Technology,,113,2,Yes,No,Met,Not Met
+2026-12-31,STB07841,Student Branch,Fachhochschule Bielefeld,,103,3,Yes,Yes,Met,Met
+2026-12-31,STB29951,Student Branch,Fachhochschule Furtwangen,,0,0,No,No,Not Met,Not Met
+2026-12-31,STB66501,Student Branch,Hamburg University of Technology,,49,3,Yes,Yes,Met,Met
+2026-12-31,STB15341,Student Branch,Ilmenau University of Technology,,34,2,Yes,Yes,Not Met,Not Met
+2026-12-31,STB66401,Student Branch,Constructor University,,7,0,No,No,Not Met,Not Met
+2026-12-31,STB02641,Student Branch,Karlsruhe Institute of Technology,,161,3,Yes,Yes,Met,Met
+2026-12-31,STB02651,Student Branch,Leibniz University Hannover,,51,2,Yes,No,Met,Not Met
+2026-12-31,STB15291,Student Branch,Otto von Guericke University Magdeburg,,66,2,Yes,No,Met,Not Met
+2026-12-31,STB15441,Student Branch,RPTU University Kaiserslautern-Landau,,32,1,Yes,No,Not Met,Not Met
+2026-12-31,STB15631,Student Branch,Regensburg University of Applied Sciences,,13,1,Yes,No,Not Met,Not Met
+2026-12-31,STB2515683,Student Branch,RheinMain University of Applied Sciences,,8,1,No,No,Met,Not Met
+2026-12-31,STB28451,Student Branch,Ruhr University Bochum,,59,1,Yes,No,Not Met,Not Met
+2026-12-31,STB60214309,Student Branch,SRH University of Applied Sciences Heidelberg,,15,2,Yes,No,Met,Not Met
+2026-12-31,STB59201,Student Branch,University of Stuttgart,,99,1,Yes,No,Partial,Not Met
+2026-12-31,STB99376,Student Branch,Technical University of Darmstadt,,82,1,Yes,No,Partial,Not Met
+2026-12-31,STB14471,Student Branch,Technical University of Munich,,364,1,Yes,No,Partial,Not Met
+2026-12-31,STB99106,Student Branch,Technische Hochschule Mittelhessen,,8,1,No,No,Met,Not Met
+2026-12-31,STB19101,Student Branch,Technische Universitat Berlin,,105,1,Yes,No,Partial,Not Met
+2026-12-31,STB16271,Student Branch,Technische Universitat Chemnitz,,20,3,Yes,Yes,Met,Met
+2026-12-31,STB28311,Student Branch,University of Duisburg-Essen,,33,2,Yes,No,Met,Not Met
+2026-12-31,STB32061,Student Branch,University of Passau,,12,2,Yes,No,Met,Not Met
+2026-12-31,STB07111,Student Branch,University of Bonn,,27,1,Yes,No,Partial,Not Met
+2026-12-31,STB60206807,Student Branch,University of Europe for Applied Sciences,,21,2,Yes,No,Met,Not Met
+2026-12-31,SBC026611,Student Branch Chapter,RWTH Aachen University,PEL35/IA34/PE31,38,1,Yes,No,Not Met,Not Met
+2026-12-31,SBC15341A,Student Branch Chapter,Ilmenau University of Technology,EMB18,5,1,No,No,Met,Not Met
+2026-12-31,SBC15341,Student Branch Chapter,Ilmenau University of Technology,PE31,4,1,No,Yes,Not Met,Not Met
+2026-12-31,SBC15291A,Student Branch Chapter,Otto von Guericke University Magdeburg,EMB18,12,1,Yes,No,Partial,Not Met
+2026-12-31,SBC15291B,Student Branch Chapter,Otto von Guericke University Magdeburg,PE31,2,0,No,No,Not Met,Not Met
+2026-12-31,SBC2515683,Student Branch Chapter,RheinMain University of Applied Sciences,AP03,4,0,No,No,Not Met,Not Met
+2026-12-31,SBC2515683A,Student Branch Chapter,RheinMain University of Applied Sciences,MTT17,4,0,No,No,Partial,Not Met
+2026-12-31,SBC14471A,Student Branch Chapter,Technical University of Munich,EMB18,15,2,Yes,No,Met,Not Met
+2026-12-31,SBC32061,Student Branch Chapter,University of Passau,C16,1,0,No,No,Not Met,Not Met

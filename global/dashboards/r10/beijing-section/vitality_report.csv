@@ -3,13 +3,13 @@ Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Memb
 "Central South University,WIE",SBA2539363,Affinity Group,Central South University,WIE,9,6,Yes,0,,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Univ of Chinese Academy of Sciences-Beijing, WIE",SBA00021,Affinity Group,Univ of Chinese Academy of Sciences - Beijing,WIE,2,6,No,0,,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 Bangor College China,STB10133,Student Branch,Bangor College China,,0,12,No,0,,0,4,No,No,Yes,,No,No,No,No,Partial,0/3,Not Met
-Beihang University,STB09031,Student Branch,Beihang University,,573,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
-Beijing Institute of Technology,STB14021,Student Branch,Beijing Institute of Technology,,341,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
+Beihang University,STB09031,Student Branch,Beihang University,,574,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
+Beijing Institute of Technology,STB14021,Student Branch,Beijing Institute of Technology,,343,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Beijing Jiaotong University,STB62281,Student Branch,Beijing Jiaotong University,,333,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Beijing University of Chemical Technology,STB11451,Student Branch,Beijing University of Chemical Technology,,18,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Beijing University of Posts and Telecommunications,STB60671,Student Branch,Beijing University of Posts and Telecommunications,,897,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Beijing University of Technology,STB10161,Student Branch,Beijing University of Technology,,114,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
-Central South University,STB2539363,Student Branch,Central South University,,193,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
+Central South University,STB2539363,Student Branch,Central South University,,194,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Changsha University of Science and Technology,STB95000094,Student Branch,Changsha University of Science and Technology,,67,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
 China Agricultural University,STB60188267,Student Branch,China Agricultural University,,25,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 China Electric Power Research Institute,STB64606,Student Branch,China Electric Power Research Institute,,6,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
@@ -28,13 +28,13 @@ North China Electric Power Univ-Baoding Campus,STB20226,Student Branch,North Chi
 North China Electric Power University,STB16061,Student Branch,North China Electric Power University,,246,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 North China University of Technology,STB16601,Student Branch,North China University of Technology,,17,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
 Northwest Minzu University,STB60237255,Student Branch,Northwest Minzu University,,12,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-Peking University,STB65691,Student Branch,Peking University,,400,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
+Peking University,STB65691,Student Branch,Peking University,,401,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Peking University Shenzhen Graduate School,STB06961,Student Branch,Peking University Shenzhen Graduate School,,64,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,No,Yes,Met,2/3,Not Met
 Shenzhen Institutes of Advanced Technology,STB17881,Student Branch,Shenzhen Institutes of Advanced Technology,,17,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 South University of Science & Technology of China,STB16111,Student Branch,South University of Science & Technology of China,,86,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-Southern University of Science & Technology,STB60150628,Student Branch,Southern University of Science & Technology,,183,12,Yes,0,,0,4,No,Yes,No,,No,No,No,No,Partial,1/3,Not Met
+Southern University of Science & Technology,STB60150628,Student Branch,Southern University of Science & Technology,,184,12,Yes,0,,0,4,No,Yes,No,,No,No,No,No,Partial,1/3,Not Met
 Sun Yat-Sen University,STB05731,Student Branch,Sun Yat-Sen University,,259,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
-Tianjin University,STB07321,Student Branch,Tianjin University,,511,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
+Tianjin University,STB07321,Student Branch,Tianjin University,,512,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Tsinghua University,STB29841,Student Branch,Tsinghua University,,867,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Univ of Chinese Academy of Sciences - Beijing,STB00021,Student Branch,Univ of Chinese Academy of Sciences - Beijing,,252,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 University of Science & Tech Beijing,STB60131726,Student Branch,University of Science & Tech. Beijing,,19,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
@@ -54,7 +54,7 @@ Zhengzhou University,STB14121,Student Branch,Zhengzhou University,,96,12,Yes,0,,
 "Central South University,EP21",SBC2539363,Student Branch Chapter,Central South University,EP21,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Changsha University of Science and Tech,GRS29",SBC95000094,Student Branch Chapter,Changsha University of Science and Technology,GRS29,6,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Fuzhou University,MTT17",SBC99099,Student Branch Chapter,Fuzhou University,MTT17,13,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,No,No,No,Met,2/3,Not Met
-"Hebei University of Technology,PEL35/TEC802/SYS45",SBC60129089,Student Branch Chapter,Hebei University of Technology,PEL35/TEC802/SYS45,7,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
+"Hebei University of Technology,PEL35/TEC802/SYS45",SBC60129089,Student Branch Chapter,Hebei University of Technology,PEL35/TEC802/SYS45,8,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Hunan University,IA34",SBC10029,Student Branch Chapter,Hunan University,IA34,1,6,No,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
 "North China Electric Power Univ-Baoding,IA34",SBC20226,Student Branch Chapter,North China Electric Power Univ-Baoding Campus,IA34,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "North China Electric Power University, IA34",SBC16061,Student Branch Chapter,North China Electric Power University,IA34,6,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
@@ -67,7 +67,7 @@ Zhengzhou University,STB14121,Student Branch,Zhengzhou University,,96,12,Yes,0,,
 "Peking University Shenzhen Graduate School,PHO36",SBC06961,Student Branch Chapter,Peking University Shenzhen Graduate School,PHO36,15,6,Yes,3,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
 "Peking University,CAS04",SBC65691C,Student Branch Chapter,Peking University,CAS04,20,6,Yes,10,9,0,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
 "Peking University,CT08",SBC65691A,Student Branch Chapter,Peking University,CT08,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
-"Peking University,ED15",SBC65691,Student Branch Chapter,Peking University,ED15,15,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"Peking University,ED15",SBC65691,Student Branch Chapter,Peking University,ED15,16,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Peking University,IA34",SBC65691B,Student Branch Chapter,Peking University,IA34,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Peking University,PE31",SBC65691E,Student Branch Chapter,Peking University,PE31,11,6,Yes,0,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Peking University,SSC37",SBC65691D,Student Branch Chapter,Peking University,SSC37,22,6,Yes,8,7,5,2,Yes,No,,No,Yes,Yes,Yes,No,Not Met,2/3,Not Met
