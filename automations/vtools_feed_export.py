@@ -46,6 +46,8 @@ FEED = "https://events.vtools.ieee.org/feeds/v8/c/R9_desc.csv"
 ALL_FEED = "https://events.vtools.ieee.org/RST/events/api/public/v8/events/list.csv"
 PAGE_SIZE = 500  # ~21 s per page; 5000-row CSV pages time out
 PARALLEL = 8
+SPLIT = {500: 50, 50: 5, 5: 1}  # page sizes to fall back to when the server fails on a page
+MAX_SKIPPED = 5  # more unreadable events than this means an outage, not bad records
 
 COLUMNS = [
     "Id", "Event Title", "Event Date", "Cancelled", "Region", "Section",
@@ -72,12 +74,33 @@ def drop_unknown_spoids(spoids: list[str]) -> list[str]:
         return [s for s in spoids if s not in bad]
 
 
-def fetch_page(span: str, page: int, spoids: list[str], feed: str = FEED) -> list[dict]:
-    url = f"{feed}?span={span}&limit={PAGE_SIZE}&page={page}"
+def fetch_page(
+    span: str, page: int, spoids: list[str], feed: str = FEED, size: int = PAGE_SIZE, skipped: list[int] | None = None,
+) -> list[dict]:
+    """One page of events. A single broken event record makes vTools answer
+    HTTP 500 for its whole page, so a failing page is split down to the event,
+    whose position goes into `skipped`."""
+    skipped = [] if skipped is None else skipped
+    url = f"{feed}?span={span}&limit={size}&page={page}"
     if spoids:
         url += "&spoid=" + ",".join(spoids)
-    with urllib.request.urlopen(url, timeout=300) as resp:
-        text = resp.read().decode("utf-8-sig")
+    try:
+        with urllib.request.urlopen(url, timeout=300) as resp:
+            text = resp.read().decode("utf-8-sig")
+    except urllib.error.HTTPError as e:
+        if e.code != 500:
+            raise
+        if size == 1:
+            skipped.append(page)
+            print(f"  WARNING: vTools cannot return event #{page} of the list; skipped", file=sys.stderr)
+            if len(skipped) > MAX_SKIPPED:
+                raise
+            return []
+        k = size // SPLIT[size]
+        return [
+            row for sub in range((page - 1) * k + 1, page * k + 1)
+            for row in fetch_page(span, sub, spoids, feed, SPLIT[size], skipped)
+        ]
     return list(csv.DictReader(io.StringIO(text)))
 
 
@@ -124,11 +147,12 @@ def main() -> None:
 
     feed = ALL_FEED if args.all else FEED
     rows: list[dict] = []
+    skipped: list[int] = []
     page = 1
     with ThreadPoolExecutor(PARALLEL) as pool:
         # past the last page the feed returns a header-only CSV, not an error
         while True:
-            batch = list(pool.map(lambda p: fetch_page(args.span, p, spoids, feed), range(page, page + PARALLEL)))
+            batch = list(pool.map(lambda p: fetch_page(args.span, p, spoids, feed, skipped=skipped), range(page, page + PARALLEL)))
             for chunk in batch:
                 rows.extend(chunk)
             if not all(batch):
@@ -143,7 +167,7 @@ def main() -> None:
         w = csv.DictWriter(f, fieldnames=COLUMNS)
         w.writeheader()
         w.writerows(unique)
-    print(f"Wrote {len(unique)} events to {args.out}")
+    print(f"Wrote {len(unique)} events to {args.out}" + (f" ({len(skipped)} unreadable, skipped)" if skipped else ""))
 
 
 if __name__ == "__main__":
