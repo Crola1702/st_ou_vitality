@@ -3,6 +3,10 @@ changes they rely on. Synthetic data only.
 
 Run from the repo root: python3 -m unittest discover tests
 """
+import json
+import re
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -100,6 +104,31 @@ class ScopesTest(unittest.TestCase):
             self.assertIn(needle, page)
         # the "no council" placeholder sorts after the real councils
         self.assertLess(page.index("Andean Council"), page.index("Region 9 - No Council"))
+
+    def test_explore_page_embeds_every_unit_once(self):
+        chapter = gvr.OU("Demo U,C16/COM019", "SBC1", "Student Branch Chapter", "Demo U", 5, council="Andean Council",
+                         section="Colombia Section", region="Latin America - Region 9")
+        regions = ggv.build_region_scopes(self.units + [chapter])
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "explore" / "index.html"
+            ggv.build_explore(regions, path)
+            page = path.read_text(encoding="utf-8")
+            if shutil.which("node"):
+                js = Path(d) / "inline.js"
+                js.write_text(re.search(r"<script>(.*?)</script>", page, re.S).group(1), encoding="utf-8")
+                result = subprocess.run(["node", "--check", str(js)], capture_output=True, text=True)
+                self.assertEqual(result.returncode, 0, result.stderr)
+        data = json.loads(re.search(r"const DATA = (.*);\n", page).group(1))
+        self.assertEqual(sorted(u[1] for u in data["units"]), ["SBC1", "STB1", "STB2", "STB3"])
+        row = next(u for u in data["units"] if u[1] == "SBC1")
+        self.assertEqual(row[4], ["C16", "COM19"])
+        self.assertEqual(data["places"][row[3]][3], "r9/colombia-section")
+        self.assertIn(["C16", "IEEE Computer Society (C16)"], data["societies"])
+
+    def test_society_codes(self):
+        self.assertEqual(ggv.society_codes("Nagpur,CIS011"), ["CIS11"])
+        self.assertEqual(ggv.society_codes("SB SIGHT Group"), ["SIGHT"])
+        self.assertEqual(ggv.society_codes(""), [])
 
     def test_nav_points_at_sibling_directories(self):
         r9, sections = self.regions[0]

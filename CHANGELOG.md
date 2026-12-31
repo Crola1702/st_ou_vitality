@@ -4,6 +4,20 @@ Notable changes to this project. Format loosely follows
 [Keep a Changelog](https://keepachangelog.com/), dated by day rather than by
 version since this project doesn't cut releases.
 
+## 2026-12-30
+
+### Added
+
+- **Filter all units worldwide** (`global/dashboards/explore/`): one light page
+  over every Student Branch, Chapter and Affinity Group. Choose Region,
+  Council, Section, Society, OU type or Vitality; each table lists 100 units
+  at a time, and the matching ones download as CSV.
+
+### Fixed
+
+- The events download no longer stops when vTools fails on a broken event
+  record: it skips that event with a warning, and still stops on an outage.
+
 ## 2026-12-29
 
 ### Added

@@ -1084,6 +1084,27 @@ def render_asset(name: str, **values: object) -> str:
     return text
 
 
+# "Requirements & resources" panel, shared with global/'s explore page.
+RESOURCES_HTML = """    <details class="resources">
+      <summary>Requirements &amp; resources for students</summary>
+      <div class="resources-body">
+        <h3>Vitality rules</h3>
+        <ul>
+          <li><strong>Rama Estudiantil (Student Branch):</strong> &ge;12 miembros, &ge;4 eventos, Chair y Counselor</li>
+          <li><strong>Capítulo Estudiantil (Chapter):</strong> &ge;6 miembros, &ge;2 eventos técnicos, Chair y Advisor</li>
+          <li><strong>Grupo de Afinidad (Affinity Group):</strong> &ge;6 miembros, &ge;2 eventos, Chair y Advisor</li>
+        </ul>
+        <h3>How to meet them</h3>
+        <ul>
+          <li><a href="https://kb.ieee.org/vtools/blog/kb/creating-an-event/" target="_blank" rel="noopener">Cómo reportar eventos</a></li>
+          <li><a href="https://kb.ieee.org/vtools/blog/kb/adding-an-officer-to-an-organizational-unit/" target="_blank" rel="noopener">Cómo reportar officers (junta directiva)</a></li>
+          <li><a href="https://docs.google.com/presentation/d/1fWFIQsnbMlWU6ntJnggUviMP9IQuYSa6_9Kpz6CVN6E/edit?usp=drive_link" target="_blank" rel="noopener">Cómo atraer miembros</a></li>
+        </ul>
+      </div>
+    </details>
+"""
+
+
 def build_dashboard(
     units: list[OU],
     path: Path,
@@ -1641,24 +1662,7 @@ def build_dashboard(
     <p class="subtitle">Vitality {VITALITY_YEAR}. Generated from local vTools exports. Events source: {html.escape(events_path.name)}.</p>
 {nav_html}
 
-    <details class="resources">
-      <summary>Requirements &amp; resources for students</summary>
-      <div class="resources-body">
-        <h3>Vitality rules</h3>
-        <ul>
-          <li><strong>Rama Estudiantil (Student Branch):</strong> &ge;12 miembros, &ge;4 eventos, Chair y Counselor</li>
-          <li><strong>Capítulo Estudiantil (Chapter):</strong> &ge;6 miembros, &ge;2 eventos técnicos, Chair y Advisor</li>
-          <li><strong>Grupo de Afinidad (Affinity Group):</strong> &ge;6 miembros, &ge;2 eventos, Chair y Advisor</li>
-        </ul>
-        <h3>How to meet them</h3>
-        <ul>
-          <li><a href="https://kb.ieee.org/vtools/blog/kb/creating-an-event/" target="_blank" rel="noopener">Cómo reportar eventos</a></li>
-          <li><a href="https://kb.ieee.org/vtools/blog/kb/adding-an-officer-to-an-organizational-unit/" target="_blank" rel="noopener">Cómo reportar officers (junta directiva)</a></li>
-          <li><a href="https://docs.google.com/presentation/d/1fWFIQsnbMlWU6ntJnggUviMP9IQuYSa6_9Kpz6CVN6E/edit?usp=drive_link" target="_blank" rel="noopener">Cómo atraer miembros</a></li>
-        </ul>
-      </div>
-    </details>
-
+{RESOURCES_HTML}
     <div class="tiles">
       {tiles_html}
     </div>

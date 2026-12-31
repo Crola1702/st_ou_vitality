@@ -327,8 +327,10 @@ Councils and their Sections), one dashboard per Region in
 the R9 ones. A Council has no directory of its own: its name in the picker
 opens the Region dashboard with the Council filter preselected
 (`r9/index.html?council=Andean+Council`), so filters and "Export current
-view" work on it. There is no single whole-world dashboard (it would be a
-page of about 40 MB). PDFs, the Drive upload and the SAC sheet remain
+view" work on it. A full whole-world dashboard would be a page of about
+40 MB, so `global/dashboards/explore/` is a lighter one: filter by Region,
+Council, Section, Society, OU type or Vitality; each table shows 100 units at a
+time, and the matching ones download as CSV. PDFs, the Drive upload and the SAC sheet remain
 R9-only. The Pages workflow publishes the folder under `/beta_global/`.
 
 Each run rewrites about 160 MB of generated files and appends about 24,000

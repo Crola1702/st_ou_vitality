@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IEEE Student OU Vitality: Worldwide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@@dashboard_css@@
+  .filter-row .filter-reset { margin-top: 0; padding: 8px 12px; }
+  .more { margin-top: 8px; }
+  td.name-cell { max-width: 320px; }
+  td.name-cell a { color: inherit; }
+</style>
+</head>
+<body>
+<div class="viz-root">
+  <div class="container">
+    <p class="byline"><a href="https://www.linkedin.com/in/cristobalarroyo/" target="_blank" rel="noopener">By Cristóbal Arroyo</a> <a href="https://github.com/Crola1702/st_ou_vitality" target="_blank" rel="noopener">See on GitHub</a> <span class="generated-at">Generated at @@generated_at@@</span></p>
+    <h1>IEEE Student OU Vitality: Worldwide</h1>
+    <p class="subtitle">Vitality @@year@@. Generated from local vTools exports. Each table starts with its first 100 units; a unit's name opens it in its Section dashboard.</p>
+    <div class="scope-nav"><a href="../index.html">&larr; All regions</a></div>
+
+@@resources_html@@
+    <div class="tiles" aria-live="polite">
+      <div class="tile"><div class="tile-label">Total OUs</div><div class="tile-value" id="n-total"></div></div>
+      <div class="tile"><div class="tile-label">Meeting Full Vitality (3/3)</div><div class="tile-value" id="n-met" style="color:@@good@@"></div></div>
+      <div class="tile"><div class="tile-label">Student Branch</div><div class="tile-value" id="n-branch"></div></div>
+      <div class="tile"><div class="tile-label">Student Branch Chapter</div><div class="tile-value" id="n-chapter"></div></div>
+      <div class="tile"><div class="tile-label">Affinity Group</div><div class="tile-value" id="n-ag"></div></div>
+    </div>
+
+    <div class="filter-row">
+      <input id="search" type="text" aria-label="Search" placeholder="Filter by unit name or SPO ID…">
+      <select id="region" aria-label="Region"><option value="">All Regions</option></select>
+      <select id="council" aria-label="Council"><option value="">All Councils</option></select>
+      <select id="section" aria-label="Section"><option value="">All Sections</option></select>
+      <select id="society" aria-label="Society"><option value="">All Societies</option></select>
+      <select id="status" aria-label="Requirements">
+        <option value="">Any status</option>
+        <option value="met">Meeting all requirements</option>
+        <option value="notmet">Not meeting them all</option>
+        <option value="one">Missing one requirement</option>
+        <option value="two">Missing two or more</option>
+      </select>
+      <span class="type-filter" id="type-filter" role="group" aria-label="OU types">
+        <label><input type="checkbox" value="branch" checked> Student Branches</label>
+        <label><input type="checkbox" value="chapter" checked> Chapters</label>
+        <label><input type="checkbox" value="ag" checked> Affinity Groups</label>
+      </span>
+      <button type="button" class="filter-reset" id="reset">Clear filters</button>
+      <button type="button" class="export-view-btn" id="csv">Download CSV</button>
+    </div>
+
+    <div class="member-summary">
+      <div class="tile"><div class="tile-label">Student Branch Members</div><div class="tile-value" id="m-branch"></div></div>
+      <div class="tile"><div class="tile-label">Student Branch Chapter Members</div><div class="tile-value" id="m-chapter"></div></div>
+      <div class="tile"><div class="tile-label">Affinity Group Members</div><div class="tile-value" id="m-ag"></div></div>
+    </div>
+
+    <div id="results"></div>
+  </div>
+</div>
+<script>
+(() => {
+  const DATA = @@data_json@@;
+  const PAGE = 100;
+  const { types: TYPES, colors: C } = DATA;
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const num = n => n.toLocaleString();
+  const stat = (text, color) => `<span class="stat" style="color:${color}"><span class="dot" style="background:${color}"></span>${text}</span>`;
+  const SELECTS = ['region', 'council', 'section', 'society', 'status'];
+  const typeBoxes = [...document.querySelectorAll('#type-filter input')];
+  const units = DATA.units.map(([n, id, t, place, codes, m, events, officers, rq, miss]) => {
+    const [region, council, section, slug] = DATA.places[place];
+    return { n, id, t, region, council, section, slug, codes, m, events, officers, rq, miss,
+      e: events[TYPES[t].technical ? 1 : 0], text: `${n} ${id}`.toLowerCase() };
+  });
+  let view = [];
+  let descending = true;  // units come sorted by members, most first
+
+  function fill(id, options) {
+    const sel = $(id), old = sel.value;
+    sel.length = 1;
+    options.forEach(([value, label]) => sel.add(new Option(label, value)));
+    sel.value = options.some(o => o[0] === old) ? old : '';
+  }
+  const names = (places, i) => [...new Set(places.map(p => p[i]))].map(v => [v, v || 'Unnamed']);
+  const byLabel = (a, b) => a[1].localeCompare(b[1]);
+  function cascade() {
+    const inRegion = DATA.places.filter(p => !$('region').value || p[0] === $('region').value);
+    fill('council', names(inRegion, 1).sort(byLabel));
+    fill('section', names(inRegion.filter(p => !$('council').value || p[1] === $('council').value), 2).sort(byLabel));
+  }
+
+  // Same cells and expandable details as the Overview tables of build_dashboard().
+  function rowHtml(u) {
+    const T = TYPES[u.t], [general, technical, unreported, unreportedTech] = u.events;
+    const required = Number(u.officers[0]) + Number(u.officers[1]);
+    const chips = T.roles.map((role, i) => `<span class="chip">${stat(role, u.officers[i] === '1' ? C.good : i < 2 ? C.critical : C.warning)}`
+      + `<span class="chip-tag">${i < 2 ? 'required' : 'optional'}</span></span>`).join('');
+    const detail = `Reported general events: <strong>${general}</strong> &nbsp;&middot;&nbsp; Reported technical events${T.technical ? '' : ' (informational)'}: <strong>${technical}</strong>`
+      + ` &nbsp;&middot;&nbsp; Required: &ge; ${T.events} reported ${T.technical ? 'technical events' : 'events, any category'}`
+      + (unreported ? `<div class="unreported-note">⚠ ${unreported} unreported event${unreported === 1 ? '' : 's'}${unreportedTech ? ` (${unreportedTech} technical)` : ''}: submit the post-event report to have them count.</div>` : '');
+    return `<tr class="ou-row"><td class="name-cell"><a href="../${esc(u.slug)}/index.html?q=${encodeURIComponent(u.id)}">${esc(u.n)}</a></td>`
+      + `<td class="mono">${esc(u.id)}</td><td>${esc(u.section)}</td>`
+      + `<td>${stat(u.m, u.m >= T.members ? C.good : C.critical)}</td>`
+      + `<td class="clickable" data-detail="1">${stat(`${u.e} ▸`, u.e >= T.events ? C.good : C.critical)}${unreported ? `<span class="sub-note">+${unreported} unreported</span>` : ''}</td>`
+      + `<td class="clickable" data-detail="2">${stat(`${['Not Met', 'Partial', 'Met'][required]} ▸`, [C.critical, C.warning, C.good][required])}</td>`
+      + `<td>${stat(`${u.rq}/3 · ${DATA.levels[u.rq]}`, C.levels[u.rq])}</td></tr>`
+      + `<tr class="detail-row" hidden><td colspan="7"><div class="detail-panel">${detail}</div></td></tr>`
+      + `<tr class="detail-row" hidden><td colspan="7"><div class="detail-panel"><div class="chip-row">${chips}</div></div></td></tr>`;
+  }
+
+  function show() {
+    $('results').innerHTML = view.length ? '' : '<p class="empty">No units match the current filters.</p>';
+    Object.entries(TYPES).forEach(([t, T]) => {
+      const rows = view.filter(u => u.t === t);
+      if (!descending) rows.reverse();
+      if (!rows.length) return;
+      const sec = document.createElement('section');
+      sec.className = 'ou-section';
+      sec.innerHTML = `<h2>${T.name} <span class="req-note">(≥${T.members} members, ≥${T.events} ${T.technical ? 'technical events' : 'events'}; Chair &amp; ${T.roles[1]} required)</span></h2>`
+        + `<div class="table-wrap"><table><thead><tr><th>Unit Name</th><th>SPO ID</th><th>Section</th><th class="sortable">Members <span class="sort-arrow">${descending ? '▼' : '▲'}</span></th><th>Events</th><th>Officers</th><th>Requirements Met</th></tr></thead><tbody></tbody></table></div>`
+        + '<button type="button" class="filter-toggle more"></button>';
+      const more = sec.querySelector('.more');
+      let drawn = 0;
+      const draw = () => {
+        sec.querySelector('tbody').insertAdjacentHTML('beforeend', rows.slice(drawn, drawn + PAGE).map(rowHtml).join(''));
+        drawn = Math.min(drawn + PAGE, rows.length);
+        more.hidden = drawn === rows.length;
+        more.textContent = `Show more (${num(drawn)} of ${num(rows.length)})`;
+      };
+      more.addEventListener('click', draw);
+      draw();
+      $('results').append(sec);
+    });
+  }
+
+  function update() {
+    const f = Object.fromEntries(SELECTS.map(k => [k, $(k).value]));
+    const q = $('search').value.trim();
+    const types = typeBoxes.filter(b => b.checked).map(b => b.value);
+    view = units.filter(u => (!q || u.text.includes(q.toLowerCase())) && types.includes(u.t)
+      && (!f.region || u.region === f.region) && (!f.council || u.council === f.council) && (!f.section || u.section === f.section)
+      && (!f.society || u.codes.includes(f.society))
+      && (!f.status || (f.status === 'met' ? u.rq === 3 : f.status === 'notmet' ? u.rq < 3 : f.status === 'one' ? u.rq === 2 : u.rq <= 1)));
+    const pct = (a, b) => (b ? Math.round(a / b * 100) : 0);
+    const met = list => list.filter(u => u.rq === 3).length;
+    $('n-total').textContent = num(view.length);
+    $('n-met').textContent = `${num(met(view))} (${pct(met(view), view.length)}%)`;
+    Object.keys(TYPES).forEach(t => {
+      const list = view.filter(u => u.t === t);
+      $(`n-${t}`).textContent = `${num(met(list))}/${num(list.length)} (${pct(met(list), list.length)}%)`;
+      $(`m-${t}`).textContent = num(list.reduce((sum, u) => sum + u.m, 0));
+    });
+    show();
+    const params = new URLSearchParams(Object.entries({ q, ...f }).filter(([, v]) => v));
+    if (types.length < typeBoxes.length) params.set('types', types.join(','));
+    history.replaceState(null, '', params.toString() ? `?${params}` : location.pathname);
+  }
+
+  function downloadCsv() {
+    const cell = v => (/[",\n;]/.test(v) ? `"${String(v).replace(/"/g, '""')}"` : v);
+    const yes = b => (b === '1' ? 'Yes' : 'No');
+    const rows = [['Unit Name', 'SPO ID', 'Unit Type', 'Region', 'Council', 'Section', 'Member Count', 'Members Required',
+      'Events (Reported)', 'Events Required', 'Chair', 'Counselor / Advisor', 'Requirements Met', 'Overall Vitality', 'Missing'],
+    ...view.map(u => [u.n, u.id, TYPES[u.t].name, u.region, u.council, u.section, u.m, TYPES[u.t].members, u.e, TYPES[u.t].events,
+      yes(u.officers[0]), yes(u.officers[1]), `${u.rq}/3`, u.rq === 3 ? 'Met' : 'Not Met', u.miss])];
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob(['\ufeff' + rows.map(r => r.map(cell).join(',')).join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' }));
+    a.download = 'worldwide-units.csv';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }
+
+  fill('region', names(DATA.places, 0));
+  fill('society', DATA.societies);
+  const params = new URLSearchParams(location.search);
+  const restore = k => { if (params.has(k)) { $(k).value = params.get(k); if ($(k).selectedIndex === -1) $(k).value = ''; } };
+  $('search').value = params.get('q') || '';
+  const wanted = (params.get('types') || '').split(',');
+  if (typeBoxes.some(b => wanted.includes(b.value))) typeBoxes.forEach(b => { b.checked = wanted.includes(b.value); });
+  // Region decides the Council options and Council the Section ones, so restore in that order.
+  ['region', 'society', 'status'].forEach(restore);
+  cascade(); restore('council');
+  cascade(); restore('section');
+  update();
+
+  $('search').addEventListener('input', update);
+  SELECTS.forEach(k => $(k).addEventListener('change', () => { cascade(); update(); }));
+  typeBoxes.forEach(b => b.addEventListener('change', () => {
+    if (!typeBoxes.some(x => x.checked)) b.checked = true;  // keep at least one type
+    update();
+  }));
+  $('csv').addEventListener('click', downloadCsv);
+  $('reset').addEventListener('click', () => {
+    $('search').value = '';
+    SELECTS.forEach(k => { $(k).value = ''; });
+    typeBoxes.forEach(b => { b.checked = true; });
+    cascade(); update();
+  });
+  $('results').addEventListener('click', e => {
+    if (e.target.closest('.sortable')) { descending = !descending; show(); return; }
+    const cell = e.target.closest('[data-detail]');
+    if (!cell) return;
+    const events = cell.parentElement.nextElementSibling;
+    const row = cell.dataset.detail === '1' ? events : events.nextElementSibling;
+    row.hidden = !row.hidden;
+  });
+})();
+</script>
+</body>
+</html>
