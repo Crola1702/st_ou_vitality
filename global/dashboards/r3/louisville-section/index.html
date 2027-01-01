@@ -354,9 +354,9 @@
 <body>
 <div class="viz-root">
   <div class="container">
-    <p class="byline"><a href="https://www.linkedin.com/in/cristobalarroyo/" target="_blank" rel="noopener">By Cristóbal Arroyo</a> <a href="https://github.com/Crola1702/st_ou_vitality" target="_blank" rel="noopener">See on GitHub</a> <span class="generated-at">Generated at 2026-12-31 16:15 -05</span></p>
+    <p class="byline"><a href="https://www.linkedin.com/in/cristobalarroyo/" target="_blank" rel="noopener">By Cristóbal Arroyo</a> <a href="https://github.com/Crola1702/st_ou_vitality" target="_blank" rel="noopener">See on GitHub</a> <span class="generated-at">Generated at 2027-01-01 12:35 -05</span></p>
     <h1>IEEE Student OU Vitality: Louisville Section</h1>
-    <p class="subtitle">Vitality 2026. Generated from local vTools exports. Events source: IEEE_vTools_Events_All.csv.</p>
+    <p class="subtitle">Vitality 2027. Generated from local vTools exports. Events source: IEEE_vTools_Events_All.csv.</p>
     <div class="scope-nav"><a href="../../index.html">← All regions</a> <a href="../index.html">Southeastern USA - Region 3</a> <select id="scope-select" aria-label="Section" onchange="location.href=this.value"><option value="../alabama-section/index.html">Alabama Section</option><option value="../atlanta-section/index.html">Atlanta Section</option><option value="../broward-section/index.html">Broward Section</option><option value="../central-georgia-section/index.html">Central Georgia Section</option><option value="../central-north-carolina-section/index.html">Central North Carolina Section</option><option value="../central-tennessee-section/index.html">Central Tennessee Section</option><option value="../central-virginia-section/index.html">Central Virginia Section</option><option value="../charlotte-section/index.html">Charlotte Section</option><option value="../chattanooga-section/index.html">Chattanooga Section</option><option value="../coastal-south-carolina-section/index.html">Coastal South Carolina Section</option><option value="../columbia-section/index.html">Columbia Section</option><option value="../daytona-section/index.html">Daytona Section</option><option value="../east-tennessee-section/index.html">East Tennessee Section</option><option value="../eastern-north-carolina-section/index.html">Eastern North Carolina Section</option><option value="../evansville-owensboro-section/index.html">Evansville-Owensboro Section</option><option value="../florida-west-coast-section/index.html">Florida West Coast Section</option><option value="../gainesville-section/index.html">Gainesville Section</option><option value="../hampton-roads-section/index.html">Hampton Roads Section</option><option value="../huntsville-section/index.html">Huntsville Section</option><option value="../jacksonville-section/index.html">Jacksonville Section</option><option value="../jamaica-section/index.html">Jamaica Section</option><option value="../lexington-section/index.html">Lexington Section</option><option value="../louisville-section/index.html" selected>Louisville Section</option><option value="../melbourne-section/index.html">Melbourne Section</option><option value="../memphis-section/index.html">Memphis Section</option><option value="../miami-section/index.html">Miami Section</option><option value="../mississippi-section/index.html">Mississippi Section</option><option value="../mobile-section/index.html">Mobile Section</option><option value="../northwest-florida-section/index.html">Northwest Florida Section</option><option value="../orlando-section/index.html">Orlando Section</option><option value="../palm-beach-section/index.html">Palm Beach Section</option><option value="../piedmont-section/index.html">Piedmont Section</option><option value="../richmond-section/index.html">Richmond Section</option><option value="../savannah-section/index.html">Savannah Section</option><option value="../tallahassee-area-section/index.html">Tallahassee Area Section</option><option value="../tri-cities-section/index.html">Tri Cities Section</option><option value="../virginia-mountain-section/index.html">Virginia Mountain Section</option><option value="../western-north-carolina-section/index.html">Western North Carolina Section</option></select></div>
 
     <details class="resources">
@@ -384,11 +384,11 @@
         </div>
 <div class="tile" data-tile="met">
           <div class="tile-label">Meeting Full Vitality (3/3)</div>
-          <div class="tile-value" style="color:#0ca30c">1 (50%)</div>
+          <div class="tile-value" style="color:#0ca30c">0 (0%)</div>
         </div>
 <div class="tile" data-tile="branch">
           <div class="tile-label">Student Branch</div>
-          <div class="tile-value">1/2 (50%)</div>
+          <div class="tile-value">0/2 (0%)</div>
         </div>
 <div class="tile" data-tile="chapter">
           <div class="tile-label">Student Branch Chapter</div>
@@ -450,6 +450,12 @@
     </dialog>
 
 
+    <div class="notice" id="rebate-popup" data-year="2027" role="status" hidden>
+      <button type="button" class="notice-close" aria-label="Close">&times;</button>
+      <strong>Do you want to see the 2027 Rebates?</strong>
+      <p>They are not the same as vitality: Student Branches only, with 2026 members and events, current officers and the 2027 Annual Plan.</p>
+      <button type="button" class="notice-open">See Rebates 2027</button>
+    </div>
     <div class="member-summary">
       <div class="tile" id="members-stb">
           <div class="tile-label">Student Branch Members</div>
@@ -467,7 +473,9 @@
 
     <div class="tabs">
       <button class="tab-btn active" data-tab="overview" onclick="showTab('overview')">Overview</button>
-      <button class="tab-btn" data-tab="quick-wins" onclick="showTab('quick-wins')">Quick Wins <span class="tab-badge">0</span></button>
+      <button class="tab-btn" data-tab="quick-wins" onclick="showTab('quick-wins')">Quick Wins <span class="tab-badge">1</span></button>
+      <button class="tab-btn" data-tab="rebates-2027" onclick="showTab('rebates-2027')">Rebates 2027</button>
+      <button class="tab-btn" data-tab="rebate-wins-2027" onclick="showTab('rebate-wins-2027')">Rebate Quick Wins <span class="tab-badge">1</span></button>
       <button class="tab-btn" data-tab="by-group" onclick="showTab('by-group')">By Group</button>
       <button class="tab-btn" data-tab="trends" onclick="showTab('trends')">Trends</button>
     </div>
@@ -480,15 +488,15 @@
           <table id="table-stb">
             <thead><tr><th>Unit Name</th><th>SPO ID</th><th class="sortable" onclick="sortByMembers('table-stb', this)" data-dir="desc">Members <span class="sort-arrow">▼</span></th><th>Events</th><th>Officers</th><th>Requirements Met</th></tr></thead>
             <tbody>
-              <tr class="ou-row" data-name="university of louisville" data-spoid="stb00931" data-university="university of louisville" data-society="" data-members="49" data-type="branch" data-req="3" data-section="Louisville Section" data-council="Region 3 - No Council">
+              <tr class="ou-row" data-name="university of louisville" data-spoid="stb00931" data-university="university of louisville" data-society="" data-members="49" data-type="branch" data-req="2" data-section="Louisville Section" data-council="Region 3 - No Council">
                   <td class="name-cell">University of Louisville</td>
                   <td class="mono">STB00931</td>
                   <td><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>49</span></td>
-                  <td class="clickable" onclick="toggleRow('ev-1')"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>10 ▸</span><span class="sub-note">+2 unreported</span></td>
+                  <td class="clickable" onclick="toggleRow('ev-1')"><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>0 ▸</span></td>
                   <td class="clickable" onclick="toggleRow('of-1')"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Met ▸</span></td>
-                  <td><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>3/3 · Full</span></td>
+                  <td><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>2/3 · Partial</span></td>
                 </tr>
-                <tr class="detail-row" id="ev-1" style="display:none"><td colspan="6"><div class="detail-panel">Reported general events: <strong>10</strong> &nbsp;&middot;&nbsp; Reported technical events (informational): <strong>4</strong> &nbsp;&middot;&nbsp; Required: &ge; 4 reported events, any category<div class="unreported-note">⚠ 2 unreported events (2 technical) — scheduled in vTools but not yet reported; submit the post-event report to have them count.</div></div></td></tr>
+                <tr class="detail-row" id="ev-1" style="display:none"><td colspan="6"><div class="detail-panel">Reported general events: <strong>0</strong> &nbsp;&middot;&nbsp; Reported technical events (informational): <strong>0</strong> &nbsp;&middot;&nbsp; Required: &ge; 4 reported events, any category</div></td></tr>
                 <tr class="detail-row" id="of-1" style="display:none"><td colspan="6"><div class="detail-panel"><div class="chip-row"><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Chair</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Counselor</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Vice Chair</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Secretary</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Treasurer</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Webmaster</span><span class="chip-tag">optional</span></span></div></div></td></tr><tr class="ou-row" data-name="western kentucky univ" data-spoid="stb87101" data-university="western kentucky univ" data-society="" data-members="9" data-type="branch" data-req="0" data-section="Louisville Section" data-council="Region 3 - No Council">
                   <td class="name-cell">Western Kentucky Univ</td>
                   <td class="mono">STB87101</td>
@@ -535,10 +543,71 @@
 
     <div id="tab-quick-wins" class="tab-panel" hidden>
       <p class="req-note">Units missing exactly one requirement (Members, Events, or Officers) — the fastest path to full vitality, sorted by smallest gap first.</p>
-      <p class="empty">No units are one requirement away right now.</p>
+      
+        <div class="table-wrap">
+        <table id="table-quick-wins">
+          <thead><tr><th>Unit Name</th><th>Type</th><th>SPO ID</th><th>Missing</th><th>Detail</th></tr></thead>
+          <tbody><tr class="ou-row" data-name="university of louisville" data-spoid="stb00931" data-university="university of louisville" data-society="" data-members="49" data-type="branch" data-req="2" data-section="Louisville Section" data-council="Region 3 - No Council">
+              <td class="name-cell">University of Louisville</td>
+              <td>Student Branch</td>
+              <td class="mono">STB00931</td>
+              <td><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Events</span></td>
+              <td>4 more events (0/4)</td>
+            </tr></tbody>
+        </table>
+        </div>
+        
     </div>
 
 
+    <div id="tab-rebates-2027" class="tab-panel" hidden>
+      <h2>Rebates 2027: <span class="rebate-count">0 of 2</span> Student Branches eligible</h2>
+      <p class="req-note">Student Branches only. Needs &ge;12 members on 31 December 2026,
+      &ge;4 reported events held in 2026, Chair and Counselor, and the 2027 Annual Plan submitted.
+      Deadline: 15 March 2027. Data from 2027-01-01. Follows the filters above.</p>
+      <div class="table-wrap">
+      <table id="table-rebates-2027">
+        <thead><tr><th>Unit Name</th><th>SPO ID</th><th class="sortable" onclick="sortByMembers('table-rebates-2027', this)" data-dir="asc">Members <span class="sort-arrow"></span></th><th>Events 2026</th><th>Officers</th><th>Annual Plan 2027</th><th>Requirements Met</th></tr></thead>
+        <tbody><tr class="ou-row" data-name="university of louisville" data-spoid="stb00931" data-university="university of louisville" data-society="" data-members="49" data-type="branch" data-req="2" data-section="Louisville Section" data-council="Region 3 - No Council">
+                  <td class="name-cell">University of Louisville</td>
+                  <td class="mono">STB00931</td>
+                  <td><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>49</span></td>
+                  <td><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>10</span><span class="sub-note">+2 unreported</span></td>
+                  <td class="clickable" onclick="toggleRow('rebate-2027-0')"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Met ▸</span></td>
+                  <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Not submitted</span></td>
+                  <td><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>3/4 · Not yet</span></td>
+                </tr>
+                <tr class="detail-row" id="rebate-2027-0" style="display:none"><td colspan="7"><div class="detail-panel"><div class="chip-row"><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Chair</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Counselor</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Vice Chair</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Secretary</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Treasurer</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Webmaster</span><span class="chip-tag">optional</span></span></div></div></td></tr><tr class="ou-row" data-name="western kentucky univ" data-spoid="stb87101" data-university="western kentucky univ" data-society="" data-members="9" data-type="branch" data-req="0" data-section="Louisville Section" data-council="Region 3 - No Council">
+                  <td class="name-cell">Western Kentucky Univ</td>
+                  <td class="mono">STB87101</td>
+                  <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>9</span></td>
+                  <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>0</span></td>
+                  <td class="clickable" onclick="toggleRow('rebate-2027-1')"><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Not Met ▸</span></td>
+                  <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Not submitted</span></td>
+                  <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>0/4 · Not yet</span></td>
+                </tr>
+                <tr class="detail-row" id="rebate-2027-1" style="display:none"><td colspan="7"><div class="detail-panel"><div class="chip-row"><span class="chip"><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Chair</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Counselor</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Vice Chair</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Secretary</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Treasurer</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Webmaster</span><span class="chip-tag">optional</span></span></div></div></td></tr>
+          <tr class="filtered-empty" hidden><td colspan="7" class="empty">No units match the current filters.</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <div id="tab-rebate-wins-2027" class="tab-panel" hidden>
+      <p class="req-note">Student Branches missing exactly one requirement for the 2027 rebate, smallest gap first. Deadline: 15 March 2027.</p>
+      <div class="table-wrap">
+      <table id="table-rebate-wins-2027">
+        <thead><tr><th>Unit Name</th><th>SPO ID</th><th>Missing</th><th>Detail</th></tr></thead>
+        <tbody><tr class="ou-row" data-name="university of louisville" data-spoid="stb00931" data-university="university of louisville" data-society="" data-members="49" data-type="branch" data-req="2" data-section="Louisville Section" data-council="Region 3 - No Council">
+              <td class="name-cell">University of Louisville</td>
+              <td class="mono">STB00931</td>
+              <td><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Annual Plan</span></td>
+              <td>Submit the 2027 Annual Plan</td>
+            </tr>
+          <tr class="filtered-empty" hidden><td colspan="4" class="empty">No Student Branches are one requirement away in this view.</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
     <div id="tab-by-group" class="tab-panel" hidden>
       <p class="req-note">Share of units at full vitality (all 3 requirements), grouped by the chosen filter. Follows the filters above.</p>
       <label class="group-by">Group by <select id="group-by-select"></select></label>
@@ -552,7 +621,7 @@
       <p class="empty">No history yet — place Member Detail View.csv in the project directory and re-run the script on a later date to start building this trend.</p>
 
       <h3 class="trend-heading">OU Vitality</h3>
-      <p class="req-note">% of OUs meeting full vitality (3/3) during 2026, by type. Builds up as you re-run the script — currently 5 dates recorded.</p>
+      <p class="req-note">% of OUs meeting full vitality (3/3) during 2027, by type. Builds up as you re-run the script — currently 1 date recorded.</p>
       
         <div class="trend-card">
           <div class="trend-legend"><span class="legend-item"><span class="legend-swatch" style="background:var(--series-1)"></span>Student Branch</span><span class="legend-item"><span class="legend-swatch" style="background:var(--series-2)"></span>Chapter</span><span class="legend-item"><span class="legend-swatch" style="background:var(--series-3)"></span>Affinity Group</span></div>
@@ -579,7 +648,7 @@
       <span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Partial</span> = only one present &nbsp;
       <span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Not Met</span> = neither present.
       In the detail panel, required officer chips (Chair, Counselor/Advisor) show red when missing; optional officer chips (Vice Chair, Secretary, Treasurer, Webmaster) show yellow when missing.
-      Event counts include events co-hosted with other OUs, held in 2026, excluding cancelled events.
+      Event counts include events co-hosted with other OUs, held in 2027, excluding cancelled events.
       Only <strong>reported</strong> events (post-event report submitted in vTools) count toward the Events requirement; unreported events appear as a "+N unreported" note and in the Events detail panel, but don't count until reported.
     </footer>
   </div>
@@ -886,7 +955,7 @@
     if (!seen && !closed && !/\/20\d\d\//.test(location.pathname)) { rebatePopup.hidden = false; wait(); }
   }
 
-  const trendData = {"dates": ["2026-11-13", "2026-11-27", "2026-12-21", "2026-12-30", "2026-12-31"], "series": {"Student Branch": [50.0, 50.0, 50.0, 50.0, 50.0], "Student Branch Chapter": [null, null, null, null, null], "Affinity Group": [null, null, null, null, null]}};
+  const trendData = {"dates": ["2027-01-01"], "series": {"Student Branch": [0.0], "Student Branch Chapter": [null], "Affinity Group": [null]}};
   const trendSeriesDefs = [["Student Branch", "var(--series-1)", "Student Branch"], ["Student Branch Chapter", "var(--series-2)", "Chapter"], ["Affinity Group", "var(--series-3)", "Affinity Group"]];
   const societyTrendData = {"dates": [], "series": {}, "labels": {}, "default_codes": []};
   const societyAllDefs = [];
@@ -1316,7 +1385,7 @@
   }
 </script>
 <!-- "Export current view": the visible rows, in their on-screen order, as PDFs / CSV / print. -->
-<script id="export-data" type="application/json">{"scope":"Louisville Section","generated":"2026-12-31","colors":{"3":"#0ca30c","2":"#fab219","1":"#ec835a","0":"#d03b3b"},"ous":[{"n":"University of Louisville","id":"STB00931","t":"branch","u":"University of Louisville","s":"","sd":"","se":"Louisville Section","co":"Region 3 - No Council","m":49,"mm":12,"mo":true,"e":10,"em":4,"eo":true,"tech":false,"ch":true,"r2":"Counselor","cn":true,"rq":3,"ok":true,"miss":[]},{"n":"Western Kentucky Univ","id":"STB87101","t":"branch","u":"Western Kentucky Univ","s":"","sd":"","se":"Louisville Section","co":"Region 3 - No Council","m":9,"mm":12,"mo":false,"e":0,"em":4,"eo":false,"tech":false,"ch":false,"r2":"Counselor","cn":false,"rq":0,"ok":false,"miss":["Members 9/12","Reported events 0/4","Chair","Counselor"]}]}</script>
+<script id="export-data" type="application/json">{"scope":"Louisville Section","generated":"2027-01-01","colors":{"3":"#0ca30c","2":"#fab219","1":"#ec835a","0":"#d03b3b"},"ous":[{"n":"University of Louisville","id":"STB00931","t":"branch","u":"University of Louisville","s":"","sd":"","se":"Louisville Section","co":"Region 3 - No Council","m":49,"mm":12,"mo":true,"e":0,"em":4,"eo":false,"tech":false,"ch":true,"r2":"Counselor","cn":true,"rq":2,"ok":false,"miss":["Reported events 0/4"]},{"n":"Western Kentucky Univ","id":"STB87101","t":"branch","u":"Western Kentucky Univ","s":"","sd":"","se":"Louisville Section","co":"Region 3 - No Council","m":9,"mm":12,"mo":false,"e":0,"em":4,"eo":false,"tech":false,"ch":false,"r2":"Counselor","cn":false,"rq":0,"ok":false,"miss":["Members 9/12","Reported events 0/4","Chair","Counselor"]}]}</script>
 <div id="export-pages" class="export-pages" aria-hidden="true"></div>
 <script>
 // Batch PDF export for the dashboard's "Export current view". Inlined by

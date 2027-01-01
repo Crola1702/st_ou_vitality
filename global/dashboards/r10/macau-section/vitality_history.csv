@@ -29,3 +29,9 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-31,SBC37931,Student Branch Chapter,University of Macau,IA34,0,2,No,Yes,Met,Not Met
 2026-12-31,SBC37931A,Student Branch Chapter,University of Macau,PE31,6,2,Yes,Yes,Partial,Not Met
 2026-12-31,SBC37931B,Student Branch Chapter,University of Macau,PEL35,7,3,Yes,Yes,Met,Met
+2027-01-01,STB60211850,Student Branch,City University of Macau,,28,2,Yes,No,Met,Not Met
+2027-01-01,STB66451,Student Branch,Macau University of Science & Technology,,134,2,Yes,No,Met,Not Met
+2027-01-01,STB37931,Student Branch,University of Macau,,146,2,Yes,No,Met,Not Met
+2027-01-01,SBC37931,Student Branch Chapter,University of Macau,IA34,0,1,No,No,Met,Not Met
+2027-01-01,SBC37931A,Student Branch Chapter,University of Macau,PE31,6,1,Yes,No,Not Met,Not Met
+2027-01-01,SBC37931B,Student Branch Chapter,University of Macau,PEL35,7,2,Yes,No,Met,Not Met

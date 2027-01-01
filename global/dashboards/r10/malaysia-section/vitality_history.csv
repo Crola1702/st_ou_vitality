@@ -318,3 +318,67 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-31,SBC02611B,Student Branch Chapter,University of Malaya,CAS04,6,2,Yes,No,Met,Not Met
 2026-12-31,SBC02611A,Student Branch Chapter,University of Malaya,EP21,7,3,Yes,Yes,Met,Met
 2026-12-31,SBC13111,Student Branch Chapter,University of Nottingham - Malaysia Campus,EP21,8,2,Yes,No,Met,Not Met
+2027-01-01,SBA66611,Affinity Group,Curtin University - Sarawak,WIE,80,2,Yes,No,Met,Not Met
+2027-01-01,SBA65471,Affinity Group,Multimedia University,WIE,27,1,Yes,No,Partial,Not Met
+2027-01-01,SBA61821,Affinity Group,Putra Malaysia Univ,WIE,17,1,Yes,No,Partial,Not Met
+2027-01-01,SBA03001,Affinity Group,Universiti Sains Malaysia,WIE,24,1,Yes,No,Partial,Not Met
+2027-01-01,SBA02611,Affinity Group,University of Malaya,WIE,10,1,Yes,No,Partial,Not Met
+2027-01-01,STB60244666,Student Branch,Albukhary International University,,13,2,Yes,No,Met,Not Met
+2027-01-01,STB15571,Student Branch,Asia Pacific Univ of Tech and Innovation,,13,1,Yes,No,Not Met,Not Met
+2027-01-01,STB66611,Student Branch,Curtin University - Sarawak,,114,2,Yes,No,Met,Not Met
+2027-01-01,STB99400,Student Branch,Geomatika University College,,0,0,No,No,Not Met,Not Met
+2027-01-01,STB16101,Student Branch,INTI International University,,9,0,No,No,Not Met,Not Met
+2027-01-01,STB65011,Student Branch,International Islamic University Malaysia,,11,0,No,No,Not Met,Not Met
+2027-01-01,STB65871,Student Branch,Monash Univ Sunway Campus,,37,1,Yes,No,Partial,Not Met
+2027-01-01,STB65471,Student Branch,Multimedia University,,126,1,Yes,No,Partial,Not Met
+2027-01-01,STB61821,Student Branch,Putra Malaysia Univ,,50,1,Yes,No,Partial,Not Met
+2027-01-01,STB60056015,Student Branch,Sunway University,,15,2,Yes,No,Met,Not Met
+2027-01-01,STB10075,Student Branch,Swinburne University of Technology-Kuching,,31,1,Yes,No,Partial,Not Met
+2027-01-01,STB66422,Student Branch,Taylors University,,7,0,No,No,Not Met,Not Met
+2027-01-01,STB10144,Student Branch,UCSI University,,18,1,Yes,No,Partial,Not Met
+2027-01-01,STB33471,Student Branch,Universiti Kebangsaan Malaysia,,61,2,Yes,No,Met,Not Met
+2027-01-01,STB20231,Student Branch,Universiti Kuala Lumpur,,9,0,No,No,Partial,Not Met
+2027-01-01,STB18921,Student Branch,Universiti Malaysia Perlis,,27,2,Yes,No,Met,Not Met
+2027-01-01,STB65461,Student Branch,Universiti Malaysia Sabah,,125,2,Yes,No,Met,Not Met
+2027-01-01,STB60019981,Student Branch,Universiti Malaysia Sarawak,,42,2,Yes,No,Met,Not Met
+2027-01-01,STB11745,Student Branch,Universiti Pendidikan Sultan Idris,,3,0,No,No,Partial,Not Met
+2027-01-01,STB60049645,Student Branch,Universiti Pertahanan Nasional Malaysia,,19,2,Yes,No,Met,Not Met
+2027-01-01,STB03001,Student Branch,Universiti Sains Malaysia,,63,1,Yes,No,Partial,Not Met
+2027-01-01,STB01004,Student Branch,Universiti Teknikal Malaysia Melaka,,27,1,Yes,No,Not Met,Not Met
+2027-01-01,STB18561,Student Branch,Universiti Teknologi Malaysia-Johor bahru,,45,1,Yes,No,Not Met,Not Met
+2027-01-01,STB99085,Student Branch,Universiti Teknologi Malaysia-Kuala Lumpur,,19,1,Yes,No,Not Met,Not Met
+2027-01-01,STB61561,Student Branch,Universiti Teknologi Mara,,66,2,Yes,No,Met,Not Met
+2027-01-01,STB64401,Student Branch,Petronas Universiti Teknologi,,25,1,Yes,No,Not Met,Not Met
+2027-01-01,STB07451,Student Branch,Universiti Tenaga Nasional,,32,2,Yes,No,Met,Not Met
+2027-01-01,STB64293,Student Branch,Universiti Tun Hussein Onn Malaysia,,20,2,Yes,No,Met,Not Met
+2027-01-01,STB03271,Student Branch,University Tunku Abdul Rahman,,10,0,No,No,Not Met,Not Met
+2027-01-01,STB14801,Student Branch,Univ Utara Malaysia,,2,0,No,No,Partial,Not Met
+2027-01-01,STB02611,Student Branch,University of Malaya,,57,1,Yes,No,Partial,Not Met
+2027-01-01,STB13111,Student Branch,University of Nottingham - Malaysia Campus,,17,2,Yes,No,Met,Not Met
+2027-01-01,STB60202286,Student Branch,University of Southampton Malaysia,,33,1,Yes,No,Partial,Not Met
+2027-01-01,STB60206270,Student Branch,University of Technology Sarawak,,5,1,No,No,Met,Not Met
+2027-01-01,STB99064,Student Branch,Xiamen University Malaysia,,51,2,Yes,No,Met,Not Met
+2027-01-01,SBC15571A,Student Branch Chapter,Asia Pacific Univ of Tech and Innovation,C16,2,0,No,No,Partial,Not Met
+2027-01-01,SBC15571,Student Branch Chapter,Asia Pacific Univ of Tech and Innovation,CIS11,1,0,No,No,Not Met,Not Met
+2027-01-01,SBC15571B,Student Branch Chapter,Asia Pacific Univ of Tech and Innovation,COM19,0,0,No,No,Not Met,Not Met
+2027-01-01,SBC66611A,Student Branch Chapter,Curtin University - Sarawak,EMB18,5,1,No,No,Met,Not Met
+2027-01-01,SBC66611,Student Branch Chapter,Curtin University - Sarawak,IA34,5,1,No,No,Met,Not Met
+2027-01-01,SBC16101A,Student Branch Chapter,INTI International University,C16,1,0,No,No,Not Met,Not Met
+2027-01-01,SBC16101B,Student Branch Chapter,INTI International University,COM19,0,0,No,No,Partial,Not Met
+2027-01-01,SBC33471B,Student Branch Chapter,Universiti Kebangsaan Malaysia,ED15,38,2,Yes,No,Met,Not Met
+2027-01-01,SBC33471A,Student Branch Chapter,Universiti Kebangsaan Malaysia,IA34,0,0,No,No,Partial,Not Met
+2027-01-01,SBC33471,Student Branch Chapter,Universiti Kebangsaan Malaysia,PE31,33,2,Yes,No,Met,Not Met
+2027-01-01,SBC18561A,Student Branch Chapter,Universiti Teknologi Malaysia-Johor bahru,PE31,1,0,No,No,Not Met,Not Met
+2027-01-01,SBC65471,Student Branch Chapter,Multimedia University,PE31,114,2,Yes,No,Met,Not Met
+2027-01-01,SBC61821A,Student Branch Chapter,Putra Malaysia Univ,CAS04,15,2,Yes,No,Met,Not Met
+2027-01-01,SBC61821,Student Branch Chapter,Putra Malaysia Univ,PE31,16,1,Yes,No,Partial,Not Met
+2027-01-01,SBC10144C,Student Branch Chapter,UCSI University,C16,1,0,No,No,Not Met,Not Met
+2027-01-01,SBC99085,Student Branch Chapter,Universiti Teknologi Malaysia-Kuala Lumpur,PEL35,1,0,No,No,Partial,Not Met
+2027-01-01,SBC61561B,Student Branch Chapter,Universiti Teknologi Mara,C16,15,2,Yes,No,Met,Not Met
+2027-01-01,SBC61561A,Student Branch Chapter,Universiti Teknologi Mara,PE31,15,1,Yes,No,Not Met,Not Met
+2027-01-01,SBC07451,Student Branch Chapter,Universiti Tenaga Nasional,PE31,28,2,Yes,No,Met,Not Met
+2027-01-01,SBC03271,Student Branch Chapter,University Tunku Abdul Rahman,EMB18,0,0,No,No,Partial,Not Met
+2027-01-01,SBC02611,Student Branch Chapter,University of Malaya,C16,11,2,Yes,No,Met,Not Met
+2027-01-01,SBC02611B,Student Branch Chapter,University of Malaya,CAS04,6,2,Yes,No,Met,Not Met
+2027-01-01,SBC02611A,Student Branch Chapter,University of Malaya,EP21,7,2,Yes,No,Met,Not Met
+2027-01-01,SBC13111,Student Branch Chapter,University of Nottingham - Malaysia Campus,EP21,8,2,Yes,No,Met,Not Met

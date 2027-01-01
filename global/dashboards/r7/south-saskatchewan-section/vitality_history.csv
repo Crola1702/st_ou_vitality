@@ -9,3 +9,5 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-30,STB08581,Student Branch,University of Regina,,19,3,Yes,Yes,Met,Met
 2026-12-31,STB09202,Student Branch,Saskatchewan Polytechnic,,5,1,No,Yes,Not Met,Not Met
 2026-12-31,STB08581,Student Branch,University of Regina,,19,3,Yes,Yes,Met,Met
+2027-01-01,STB09202,Student Branch,Saskatchewan Polytechnic,,5,0,No,No,Not Met,Not Met
+2027-01-01,STB08581,Student Branch,University of Regina,,19,2,Yes,No,Met,Not Met

@@ -14,3 +14,6 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-31,STB18661,Student Branch,Okanagan College,,9,1,No,Yes,Partial,Not Met
 2026-12-31,STB60099029,Student Branch,Thompson Rivers University,,22,3,Yes,Yes,Met,Met
 2026-12-31,STB05251,Student Branch,University of British Columbia - Okanagan,,36,3,Yes,Yes,Met,Met
+2027-01-01,STB18661,Student Branch,Okanagan College,,9,0,No,No,Not Met,Not Met
+2027-01-01,STB60099029,Student Branch,Thompson Rivers University,,22,2,Yes,No,Met,Not Met
+2027-01-01,STB05251,Student Branch,University of British Columbia - Okanagan,,36,2,Yes,No,Met,Not Met

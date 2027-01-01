@@ -39,3 +39,11 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-31,SBC06021B,Student Branch Chapter,University of California-Davis,EP12,6,2,Yes,No,Met,Not Met
 2026-12-31,SBC06021A,Student Branch Chapter,University of California-Davis,MTT17,3,0,No,No,Partial,Not Met
 2026-12-31,SBC05711,Student Branch Chapter,University of the Pacific,C16,1,0,No,No,Not Met,Not Met
+2027-01-01,STB04931,Student Branch,California State University-Chico,,15,1,Yes,No,Partial,Not Met
+2027-01-01,STB01701,Student Branch,California State University-Sacramento,,39,2,Yes,No,Met,Not Met
+2027-01-01,STB06021,Student Branch,University of California-Davis,,96,2,Yes,No,Met,Not Met
+2027-01-01,STB05711,Student Branch,University of the Pacific,,7,0,No,No,Not Met,Not Met
+2027-01-01,SBC01701,Student Branch Chapter,California State University-Sacramento,C16,1,0,No,No,Not Met,Not Met
+2027-01-01,SBC06021B,Student Branch Chapter,University of California-Davis,EP12,6,2,Yes,No,Met,Not Met
+2027-01-01,SBC06021A,Student Branch Chapter,University of California-Davis,MTT17,3,0,No,No,Partial,Not Met
+2027-01-01,SBC05711,Student Branch Chapter,University of the Pacific,C16,1,0,No,No,Not Met,Not Met

@@ -514,3 +514,106 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-31,SBC10110C,Student Branch Chapter,University of Nairobi,GRS29,13,2,Yes,No,Met,Not Met
 2026-12-31,SBC10110A,Student Branch Chapter,University of Nairobi,MTT17,9,1,Yes,No,Partial,Not Met
 2026-12-31,SBC10110,Student Branch Chapter,University of Nairobi,RA24,9,1,Yes,No,Partial,Not Met
+2027-01-01,SBA60210474,Affinity Group,Dedan Kimathi University of Technology,WIE,39,2,Yes,No,Met,Not Met
+2027-01-01,SBA10128S,Affinity Group,Jomo Kenyatta University of Agriculture & Tech,SIGHT,32,2,Yes,No,Met,Not Met
+2027-01-01,SBA10128,Affinity Group,Jomo Kenyatta University of Agriculture & Tech,WIE,20,1,Yes,No,Partial,Not Met
+2027-01-01,SBA11560S,Affinity Group,Kenyatta University,SB SIGHT,42,1,Yes,No,Partial,Not Met
+2027-01-01,SBA11560,Affinity Group,Kenyatta University,WIE,37,1,Yes,No,Partial,Not Met
+2027-01-01,SBA10163,Affinity Group,Masinde Muliro University of Science & Technology,WIE,7,1,Yes,No,Not Met,Not Met
+2027-01-01,SBA60226496,Affinity Group,Meru University of Science and Technology,WIE,10,1,Yes,No,Not Met,Not Met
+2027-01-01,SBA10102,Affinity Group,Moi University,WIE,12,1,Yes,No,Partial,Not Met
+2027-01-01,SBA60052951,Affinity Group,Multimedia University of Kenya,WIE,19,1,Yes,No,Partial,Not Met
+2027-01-01,SBA60221106S,Affinity Group,South Eastern Kenya University,SB SIGHT,45,1,Yes,No,Partial,Not Met
+2027-01-01,SBA11733,Affinity Group,Strathmore University,WIE,51,2,Yes,No,Met,Not Met
+2027-01-01,SBA99364S,Affinity Group,Technical University of Kenya,SB SIGHT,31,1,Yes,No,Partial,Not Met
+2027-01-01,SBA99364,Affinity Group,Technical University of Kenya,WIE,16,1,Yes,No,Not Met,Not Met
+2027-01-01,SBA60101803S,Affinity Group,Technical University of Mombasa,SB SIGHT,14,1,Yes,No,Not Met,Not Met
+2027-01-01,SBA60101803,Affinity Group,Technical University of Mombasa,WIE,11,2,Yes,No,Met,Not Met
+2027-01-01,SBA60104095S,Affinity Group,University of Eldoret,SB SIGHT,19,2,Yes,No,Met,Not Met
+2027-01-01,SBA60104095,Affinity Group,University of Eldoret,WIE,17,1,Yes,No,Partial,Not Met
+2027-01-01,SBA10110,Affinity Group,University of Nairobi,WIE,13,1,Yes,No,Partial,Not Met
+2027-01-01,STB60225827,Student Branch,Co-operative University of Kenya,,30,2,Yes,No,Met,Not Met
+2027-01-01,STB60210474,Student Branch,Dedan Kimathi University of Technology,,111,2,Yes,No,Met,Not Met
+2027-01-01,STB10128,Student Branch,Jomo Kenyatta University of Agriculture & Tech,,72,2,Yes,No,Met,Not Met
+2027-01-01,STB11560,Student Branch,Kenyatta University,,136,2,Yes,No,Met,Not Met
+2027-01-01,STB10163,Student Branch,Masinde Muliro University of Science & Technology,,17,1,Yes,No,Not Met,Not Met
+2027-01-01,STB60226496,Student Branch,Meru University of Science and Technology,,19,1,Yes,No,Partial,Not Met
+2027-01-01,STB10102,Student Branch,Moi University,,21,2,Yes,No,Met,Not Met
+2027-01-01,STB60052951,Student Branch,Multimedia University of Kenya,,52,2,Yes,No,Met,Not Met
+2027-01-01,STB60212517,Student Branch,Muranga University of Technology,,7,0,No,No,Partial,Not Met
+2027-01-01,STB60221106,Student Branch,South Eastern Kenya University,,61,1,Yes,No,Partial,Not Met
+2027-01-01,STB11733,Student Branch,Strathmore University,,113,2,Yes,No,Met,Not Met
+2027-01-01,STB99364,Student Branch,Technical University of Kenya,,70,2,Yes,No,Met,Not Met
+2027-01-01,STB60101803,Student Branch,Technical University of Mombasa,,35,2,Yes,No,Met,Not Met
+2027-01-01,STB60240569,Student Branch,Tharaka University,,21,2,Yes,No,Met,Not Met
+2027-01-01,STB45894110,Student Branch,United States International University Africa,,7,0,No,No,Not Met,Not Met
+2027-01-01,STB60104095,Student Branch,University of Eldoret,,23,2,Yes,No,Met,Not Met
+2027-01-01,STB10110,Student Branch,University of Nairobi,,69,2,Yes,No,Met,Not Met
+2027-01-01,SBC60225827,Student Branch Chapter,Co-operative University of Kenya,IE13,0,1,No,No,Met,Not Met
+2027-01-01,SBC60210474A,Student Branch Chapter,Dedan Kimathi University of Technology,PH036,4,0,No,No,Partial,Not Met
+2027-01-01,SBC60210474C,Student Branch Chapter,Dedan Kimathi University of Technology,AP03,47,1,Yes,No,Partial,Not Met
+2027-01-01,SBC60210474E,Student Branch Chapter,Dedan Kimathi University of Technology,C16,30,1,Yes,No,Not Met,Not Met
+2027-01-01,SBC60210474B,Student Branch Chapter,Dedan Kimathi University of Technology,CAS04,18,2,Yes,No,Met,Not Met
+2027-01-01,SBC60210474,Student Branch Chapter,Dedan Kimathi University of Technology,PE31,15,2,Yes,No,Met,Not Met
+2027-01-01,SBC60210474D,Student Branch Chapter,Dedan Kimathi University of Technology,RA24,22,1,Yes,No,Not Met,Not Met
+2027-01-01,SBC60210474F,Student Branch Chapter,Dedan Kimathi University of Technology,SP01,11,2,Yes,No,Met,Not Met
+2027-01-01,SBC10128B,Student Branch Chapter,Jomo Kenyatta University of Agriculture & Tech,C16,12,2,Yes,No,Met,Not Met
+2027-01-01,SBC10128C,Student Branch Chapter,Jomo Kenyatta University of Agriculture & Tech,CAS04,13,1,Yes,No,Partial,Not Met
+2027-01-01,SBC10128,Student Branch Chapter,Jomo Kenyatta University of Agriculture & Tech,PE31,9,1,Yes,No,Partial,Not Met
+2027-01-01,SBC10128A,Student Branch Chapter,Jomo Kenyatta University of Agriculture & Tech,PHO36,0,0,No,No,Partial,Not Met
+2027-01-01,SBC11560H,Student Branch Chapter,Kenyatta University,AES10,11,1,Yes,No,Partial,Not Met
+2027-01-01,SBC11560N,Student Branch Chapter,Kenyatta University,AP03,54,2,Yes,No,Met,Not Met
+2027-01-01,SBC11560E,Student Branch Chapter,Kenyatta University,C16,26,1,Yes,No,Partial,Not Met
+2027-01-01,SBC11560D,Student Branch Chapter,Kenyatta University,CAS04,11,2,Yes,No,Met,Not Met
+2027-01-01,SBC11560A,Student Branch Chapter,Kenyatta University,COM19,28,1,Yes,No,Not Met,Not Met
+2027-01-01,SBC11560C,Student Branch Chapter,Kenyatta University,EMB18,33,1,Yes,No,Partial,Not Met
+2027-01-01,SBC11560O,Student Branch Chapter,Kenyatta University,EMC27,8,2,Yes,No,Met,Not Met
+2027-01-01,SBC11560J,Student Branch Chapter,Kenyatta University,GRS29,15,1,Yes,No,Partial,Not Met
+2027-01-01,SBC11560I,Student Branch Chapter,Kenyatta University,IA34,31,1,Yes,No,Partial,Not Met
+2027-01-01,SBC11560G,Student Branch Chapter,Kenyatta University,IE13,31,1,Yes,No,Partial,Not Met
+2027-01-01,SBC11560K,Student Branch Chapter,Kenyatta University,MTT17,20,2,Yes,No,Met,Not Met
+2027-01-01,SBC11560B,Student Branch Chapter,Kenyatta University,PE31,19,1,Yes,No,Partial,Not Met
+2027-01-01,SBC11560,Student Branch Chapter,Kenyatta University,PHO36,3,0,No,No,Partial,Not Met
+2027-01-01,SBC11560L,Student Branch Chapter,Kenyatta University,RA24,12,2,Yes,No,Met,Not Met
+2027-01-01,SBC11560F,Student Branch Chapter,Kenyatta University,SEN39,53,2,Yes,No,Met,Not Met
+2027-01-01,SBC11560M,Student Branch Chapter,Kenyatta University,SP01,2,1,No,No,Met,Not Met
+2027-01-01,SBC10163,Student Branch Chapter,Masinde Muliro University of Science & Technology,COM19,8,2,Yes,No,Met,Not Met
+2027-01-01,SBC60226496,Student Branch Chapter,Meru University of Science and Technology,CAS04,4,1,No,No,Met,Not Met
+2027-01-01,SBC10102A,Student Branch Chapter,Moi University,C16,4,0,No,No,Not Met,Not Met
+2027-01-01,SBC10102B,Student Branch Chapter,Moi University,COM19,14,2,Yes,No,Met,Not Met
+2027-01-01,SBC10102,Student Branch Chapter,Moi University,PE31,13,1,Yes,No,Partial,Not Met
+2027-01-01,SBC60052951A,Student Branch Chapter,Multimedia University of Kenya,C16,7,1,Yes,No,Partial,Not Met
+2027-01-01,SBC60052951D,Student Branch Chapter,Multimedia University of Kenya,IA34,11,1,Yes,No,Partial,Not Met
+2027-01-01,SBC60052951,Student Branch Chapter,Multimedia University of Kenya,PE31,5,0,No,No,Not Met,Not Met
+2027-01-01,SBC60052951B,Student Branch Chapter,Multimedia University of Kenya,PHO36,2,0,No,No,Not Met,Not Met
+2027-01-01,SBC60052951C,Student Branch Chapter,Multimedia University of Kenya,SEN39,14,2,Yes,No,Met,Not Met
+2027-01-01,SBC60221106,Student Branch Chapter,South Eastern Kenya University,AP03,53,1,Yes,No,Partial,Not Met
+2027-01-01,SBC60221106B,Student Branch Chapter,South Eastern Kenya University,EMB18,26,1,Yes,No,Not Met,Not Met
+2027-01-01,SBC60221106D,Student Branch Chapter,South Eastern Kenya University,EP21,10,2,Yes,No,Met,Not Met
+2027-01-01,SBC60221106C,Student Branch Chapter,South Eastern Kenya University,MTT17,44,1,Yes,No,Partial,Not Met
+2027-01-01,SBC60221106A,Student Branch Chapter,South Eastern Kenya University,PE31,25,1,Yes,No,Partial,Not Met
+2027-01-01,SBC11733,Student Branch Chapter,Strathmore University,AP03,34,1,Yes,No,Not Met,Not Met
+2027-01-01,SBC11733A,Student Branch Chapter,Strathmore University,C16,45,2,Yes,No,Met,Not Met
+2027-01-01,SBC11733D,Student Branch Chapter,Strathmore University,IA34,32,2,Yes,No,Met,Not Met
+2027-01-01,SBC11733C,Student Branch Chapter,Strathmore University,IE13,22,2,Yes,No,Met,Not Met
+2027-01-01,SBC11733B,Student Branch Chapter,Strathmore University,MTT17,11,2,Yes,No,Met,Not Met
+2027-01-01,SBC99364E,Student Branch Chapter,Technical University of Kenya,AES10,4,0,No,No,Not Met,Not Met
+2027-01-01,SBC99364G,Student Branch Chapter,Technical University of Kenya,AP03,11,1,Yes,No,Not Met,Not Met
+2027-01-01,SBC99364H,Student Branch Chapter,Technical University of Kenya,CIS11,4,0,No,No,Not Met,Not Met
+2027-01-01,SBC99364,Student Branch Chapter,Technical University of Kenya,COM19,9,1,Yes,No,Partial,Not Met
+2027-01-01,SBC99364C,Student Branch Chapter,Technical University of Kenya,ED15,4,0,No,No,Not Met,Not Met
+2027-01-01,SBC99364K,Student Branch Chapter,Technical University of Kenya,GRS29,19,2,Yes,No,Met,Not Met
+2027-01-01,SBC99364L,Student Branch Chapter,Technical University of Kenya,IA34,11,1,Yes,No,Partial,Not Met
+2027-01-01,SBC99364A,Student Branch Chapter,Technical University of Kenya,"IE13,C16",16,2,Yes,No,Met,Not Met
+2027-01-01,SBC99364J,Student Branch Chapter,Technical University of Kenya,ITSS38,2,0,No,No,Partial,Not Met
+2027-01-01,SBC99364I,Student Branch Chapter,Technical University of Kenya,MTT17,4,0,No,No,Not Met,Not Met
+2027-01-01,SBC99364D,Student Branch Chapter,Technical University of Kenya,PE31,12,1,Yes,No,Partial,Not Met
+2027-01-01,SBC99364B,Student Branch Chapter,Technical University of Kenya,"PHO36, CAS04, SP01",4,0,No,No,Not Met,Not Met
+2027-01-01,SBC99364F,Student Branch Chapter,Technical University of Kenya,RA24,5,0,No,No,Not Met,Not Met
+2027-01-01,SBC60101803,Student Branch Chapter,Technical University of Mombasa,EMB18,11,2,Yes,No,Met,Not Met
+2027-01-01,SBC60104095,Student Branch Chapter,University of Eldoret,C16,14,2,Yes,No,Met,Not Met
+2027-01-01,SBC10110D,Student Branch Chapter,University of Nairobi,AP03,4,0,No,No,Not Met,Not Met
+2027-01-01,SBC10110B,Student Branch Chapter,University of Nairobi,CAS04,10,1,Yes,No,Partial,Not Met
+2027-01-01,SBC10110C,Student Branch Chapter,University of Nairobi,GRS29,13,2,Yes,No,Met,Not Met
+2027-01-01,SBC10110A,Student Branch Chapter,University of Nairobi,MTT17,9,1,Yes,No,Partial,Not Met
+2027-01-01,SBC10110,Student Branch Chapter,University of Nairobi,RA24,9,1,Yes,No,Partial,Not Met

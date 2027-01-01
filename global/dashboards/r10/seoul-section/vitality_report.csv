@@ -4,9 +4,9 @@ Catholic University of Korea,STB65971,Student Branch,Catholic University of Kore
 Chung-Ang Univ,STB79001,Student Branch,Chung-ang Univ,,95,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Dankook University,STB85201,Student Branch,Dankook Univ,,34,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Ewha Womans University,STB66101,Student Branch,Ewha Womans University,,42,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
-Gachon University,STB60099272,Student Branch,Gachon University,,17,12,Yes,2,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
+Gachon University,STB60099272,Student Branch,Gachon University,,17,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Hanyang University,STB86051,Student Branch,Hanyang University,,238,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
-Hongik University,STB01010,Student Branch,Hongik University,,42,12,Yes,0,,0,4,No,Yes,Yes,,No,Yes,No,No,Met,2/3,Not Met
+Hongik University,STB01010,Student Branch,Hongik University,,42,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Inha Univ,STB03901,Student Branch,Inha Univ,,67,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Kon-Kuk Univ,STB16571,Student Branch,Kon-Kuk Univ,,1,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Korea Advanced Institute of Science and Technology,STB98701,Student Branch,Korea Advanced Institute of Science and Technology,,574,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
@@ -19,7 +19,7 @@ Soongsil Univ,STB65841,Student Branch,Soongsil University,,63,12,Yes,0,,0,4,No,N
 Sungkyunkwan Univ,STB14441,Student Branch,Sungkyunkwan Univ,,269,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Yonsei University,STB98371,Student Branch,Yonsei University,,267,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Yonsei University Mirae Campus,STB60222105,Student Branch,Yonsei University Mirae Campus,,6,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
-"Gachon University,SEN39",SBC60099272,Student Branch Chapter,Gachon University,SEN39,1,6,No,1,1,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"Gachon University,SEN39",SBC60099272,Student Branch Chapter,Gachon University,SEN39,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Hanyang University,C16",SBC86051,Student Branch Chapter,Hanyang University,C16,8,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Hanyang University,CAS04",SBC8605B,Student Branch Chapter,Hanyang University,CAS04,31,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Hanyang University,COM19",SBC8605A,Student Branch Chapter,Hanyang University,COM19,13,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met

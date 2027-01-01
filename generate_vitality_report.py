@@ -56,7 +56,7 @@ ANNUAL_PLANS_FILE = BASE_DIR / "global" / "data" / "Annual Plans.csv"
 
 # The year every dashboard measures. Bump it each January, after close_year.py
 # has archived the finished year.
-VITALITY_YEAR = 2026
+VITALITY_YEAR = 2027
 # Local time for the event year cutoff: Colombia, and close enough for the
 # rest of Region 9 (UTC-3 to UTC-6). The worldwide run passes UTC instead.
 EVENT_TIMEZONE = ZoneInfo("America/Bogota")

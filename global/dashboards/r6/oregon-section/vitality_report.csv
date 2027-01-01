@@ -3,11 +3,11 @@ Unit Name,SPO ID,Unit Type,University,Society,Member Count,Members Required,Memb
 Oregon Institute of Technology,STB10083,Student Branch,Oregon Institute of Technology,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Oregon Institute of Technology - Portland,STB07631,Student Branch,Oregon Institute of Technology - Portland,,2,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Oregon State University,STB01451,Student Branch,Oregon State University,,119,12,Yes,0,,0,4,No,Yes,No,,No,Yes,No,No,Partial,1/3,Not Met
-Portland State University,STB03311,Student Branch,Portland State University,,54,12,Yes,6,,2,4,Yes,Yes,Yes,,Yes,Yes,Yes,Yes,Met,3/3,Met
+Portland State University,STB03311,Student Branch,Portland State University,,54,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 University of Portland,STB01531,Student Branch,University of Portland,,3,12,No,0,,0,4,No,No,No,,No,No,No,No,Not Met,0/3,Not Met
 Washington State Univ - Vancouver,STB64921,Student Branch,Washington State Univ - Vancouver,,15,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 "Oregon State University,PE31/PEL35",SBC01451A,Student Branch Chapter,Oregon State University,PE31/PEL35,13,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,No,Yes,No,Met,2/3,Not Met
-"Oregon State University,SSC37",SBC01451,Student Branch Chapter,Oregon State University,SSC37,15,6,Yes,4,4,0,2,Yes,Yes,,Yes,No,No,No,No,Met,3/3,Met
+"Oregon State University,SSC37",SBC01451,Student Branch Chapter,Oregon State University,SSC37,15,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Portland State University, AES10",SBC0331A,Student Branch Chapter,Portland State University,AES10,1,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Portland State University, C16",SBC03311,Student Branch Chapter,Portland State University,C16,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Portland State University, PE31",SBC03311A,Student Branch Chapter,Portland State University,PE31,2,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met

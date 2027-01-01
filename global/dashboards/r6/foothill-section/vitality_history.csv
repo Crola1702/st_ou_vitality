@@ -49,3 +49,13 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-31,SBC0295B,Student Branch Chapter,California State Polytechnic University-Pomona,COM19,37,3,Yes,Yes,Met,Met
 2026-12-31,SBC0295C,Student Branch Chapter,California State Polytechnic University-Pomona,PE31,9,1,Yes,No,Not Met,Not Met
 2026-12-31,SBC038511,Student Branch Chapter,University of California-Riverside,ED15,1,0,No,No,Partial,Not Met
+2027-01-01,SBA02591,Affinity Group,California State University-San Bernardino,WIE,5,0,No,No,Partial,Not Met
+2027-01-01,STB06251,Student Branch,California Baptist University,,6,1,No,No,Met,Not Met
+2027-01-01,STB02951,Student Branch,California State Polytechnic University-Pomona,,146,2,Yes,No,Met,Not Met
+2027-01-01,STB02591,Student Branch,California State University-San Bernardino,,28,2,Yes,No,Met,Not Met
+2027-01-01,STB61901,Student Branch,DeVry University - Southern California,,3,0,No,No,Partial,Not Met
+2027-01-01,STB03851,Student Branch,University of California-Riverside,,66,1,Yes,No,Partial,Not Met
+2027-01-01,SBC02951,Student Branch Chapter,California State Polytechnic University-Pomona,C16,3,0,No,No,Partial,Not Met
+2027-01-01,SBC0295B,Student Branch Chapter,California State Polytechnic University-Pomona,COM19,37,2,Yes,No,Met,Not Met
+2027-01-01,SBC0295C,Student Branch Chapter,California State Polytechnic University-Pomona,PE31,9,1,Yes,No,Not Met,Not Met
+2027-01-01,SBC038511,Student Branch Chapter,University of California-Riverside,ED15,1,0,No,No,Partial,Not Met

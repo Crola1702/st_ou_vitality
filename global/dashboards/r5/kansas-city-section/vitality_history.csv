@@ -53,3 +53,13 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-31,SBC00811,Student Branch Chapter,Kansas State Univ,PE31,3,0,No,No,Partial,Not Met
 2026-12-31,SBC12171A,Student Branch Chapter,Missouri Univ Of-Kansas City,CIS11,1,1,No,No,Met,Not Met
 2026-12-31,SBC12171,Student Branch Chapter,Missouri Univ Of-Kansas City,MTT17,4,2,No,Yes,Met,Not Met
+2027-01-01,STB57901,Student Branch,Central Missouri State Univ,,0,0,No,No,Not Met,Not Met
+2027-01-01,STB00352,Student Branch,Devry Insitute Of Tech-Kansas City,,0,0,No,No,Not Met,Not Met
+2027-01-01,STB00811,Student Branch,Kansas State Univ,,32,1,Yes,No,Partial,Not Met
+2027-01-01,STB12171,Student Branch,Missouri Univ Of-Kansas City,,37,1,Yes,No,Not Met,Not Met
+2027-01-01,STB28471,Student Branch,Pittsburg State Univ,,11,0,No,No,Not Met,Not Met
+2027-01-01,STB00821,Student Branch,University of Kansas,,68,2,Yes,No,Met,Not Met
+2027-01-01,SBC0081C,Student Branch Chapter,Kansas State Univ,IA34/PEL35/PE31,3,0,No,No,Partial,Not Met
+2027-01-01,SBC00811,Student Branch Chapter,Kansas State Univ,PE31,3,0,No,No,Partial,Not Met
+2027-01-01,SBC12171A,Student Branch Chapter,Missouri Univ Of-Kansas City,CIS11,1,1,No,No,Met,Not Met
+2027-01-01,SBC12171,Student Branch Chapter,Missouri Univ Of-Kansas City,MTT17,4,1,No,No,Met,Not Met

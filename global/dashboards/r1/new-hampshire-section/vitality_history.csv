@@ -34,3 +34,10 @@ Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members M
 2026-12-31,STB60053906,Student Branch,Southern New Hampshire University,,32,3,Yes,Yes,Met,Met
 2026-12-31,STB01261,Student Branch,Univ of New Hampshire,,15,1,Yes,No,Not Met,Not Met
 2026-12-31,SBC00481,Student Branch Chapter,Dartmouth College,EMB18,0,2,No,Yes,Met,Not Met
+2027-01-01,STB00481,Student Branch,Dartmouth College,,59,1,Yes,No,Partial,Not Met
+2027-01-01,STB66191,Student Branch,Nashua Community College,,18,2,Yes,No,Met,Not Met
+2027-01-01,STB11502,Student Branch,New Hampshire Technical Inst,,0,0,No,No,Partial,Not Met
+2027-01-01,STB63271,Student Branch,New Hampshire Univ Of-Manchester,,0,0,No,No,Not Met,Not Met
+2027-01-01,STB60053906,Student Branch,Southern New Hampshire University,,32,2,Yes,No,Met,Not Met
+2027-01-01,STB01261,Student Branch,Univ of New Hampshire,,15,1,Yes,No,Not Met,Not Met
+2027-01-01,SBC00481,Student Branch Chapter,Dartmouth College,EMB18,0,1,No,No,Met,Not Met

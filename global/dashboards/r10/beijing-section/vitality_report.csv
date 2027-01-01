@@ -33,7 +33,7 @@ Peking University Shenzhen Graduate School,STB06961,Student Branch,Peking Univer
 Shenzhen Institutes of Advanced Technology,STB17881,Student Branch,Shenzhen Institutes of Advanced Technology,,17,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 South University of Science & Technology of China,STB16111,Student Branch,South University of Science & Technology of China,,86,12,Yes,0,,0,4,No,Yes,Yes,,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 Southern University of Science & Technology,STB60150628,Student Branch,Southern University of Science & Technology,,184,12,Yes,0,,0,4,No,Yes,No,,No,No,No,No,Partial,1/3,Not Met
-Sun Yat-Sen University,STB05731,Student Branch,Sun Yat-Sen University,,259,12,Yes,0,,0,4,No,Yes,Yes,,No,No,No,No,Met,2/3,Not Met
+Sun Yat-Sen University,STB05731,Student Branch,Sun Yat-Sen University,,259,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Tianjin University,STB07321,Student Branch,Tianjin University,,512,12,Yes,0,,0,4,No,No,Yes,,No,No,No,No,Partial,1/3,Not Met
 Tsinghua University,STB29841,Student Branch,Tsinghua University,,867,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
 Univ of Chinese Academy of Sciences - Beijing,STB00021,Student Branch,Univ of Chinese Academy of Sciences - Beijing,,252,12,Yes,0,,0,4,No,No,No,,No,No,No,No,Not Met,1/3,Not Met
@@ -45,12 +45,12 @@ Zhengzhou University,STB14121,Student Branch,Zhengzhou University,,96,12,Yes,0,,
 "Beihang University,PHO36",SBC09031,Student Branch Chapter,Beihang University,PHO36,2,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Beijing Institute of Technology,PEL35",SBC14021,Student Branch Chapter,Beijing Institute of Technology,PEL35,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Beijing Jiaotong University,IE13",SBC62281B,Student Branch Chapter,Beijing Jiaotong University,IE13,2,6,No,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,1/3,Not Met
-"Beijing Jiaotong University,PE31",SBC62281C,Student Branch Chapter,Beijing Jiaotong University,PE31,118,6,Yes,0,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
+"Beijing Jiaotong University,PE31",SBC62281C,Student Branch Chapter,Beijing Jiaotong University,PE31,118,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,No,Met,2/3,Not Met
 "Beijing Jiaotong University,PEL35",SBC62281A,Student Branch Chapter,Beijing Jiaotong University,PEL35,66,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Beijing Univ Of Posts & Telecomm,EMB18",SBC60671,Student Branch Chapter,Beijing University of Posts and Telecommunications,EMB18,2,6,No,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
 "Beijing Univ of Posts & Telecomm,C16",SBC60671A,Student Branch Chapter,Beijing University of Posts and Telecommunications,C16,7,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Beijing Univ of Posts & Telecomm,MTT17",SBC60671B,Student Branch Chapter,Beijing University of Posts and Telecommunications,MTT17,7,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Beijing University of Posts and Telecomm,AP03",SBC60671C,Student Branch Chapter,Beijing University of Posts and Telecommunications,AP03,49,6,Yes,1,1,1,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
+"Beijing University of Posts and Telecomm,AP03",SBC60671C,Student Branch Chapter,Beijing University of Posts and Telecommunications,AP03,49,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Central South University,EP21",SBC2539363,Student Branch Chapter,Central South University,EP21,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Changsha University of Science and Tech,GRS29",SBC95000094,Student Branch Chapter,Changsha University of Science and Technology,GRS29,6,6,Yes,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,1/3,Not Met
 "Fuzhou University,MTT17",SBC99099,Student Branch Chapter,Fuzhou University,MTT17,13,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,No,No,No,Met,2/3,Not Met
@@ -58,33 +58,33 @@ Zhengzhou University,STB14121,Student Branch,Zhengzhou University,,96,12,Yes,0,,
 "Hunan University,IA34",SBC10029,Student Branch Chapter,Hunan University,IA34,1,6,No,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
 "North China Electric Power Univ-Baoding,IA34",SBC20226,Student Branch Chapter,North China Electric Power Univ-Baoding Campus,IA34,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "North China Electric Power University, IA34",SBC16061,Student Branch Chapter,North China Electric Power University,IA34,6,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
-"North China Electric Power University,PE31",SBC16061B,Student Branch Chapter,North China Electric Power University,PE31,133,6,Yes,0,0,1,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
+"North China Electric Power University,PE31",SBC16061B,Student Branch Chapter,North China Electric Power University,PE31,133,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
 "North China Electric Power University,PEL35",SBC16061A,Student Branch Chapter,North China Electric Power University,PEL35,3,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "North China University of Technology,PEL35",SBC16601,Student Branch Chapter,North China University of Technology,PEL35,0,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Northwest Minzu University,AP03",SBC60237255,Student Branch Chapter,Northwest Minzu University,AP03,12,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Northwest Minzu University,MTT17",SBC60237255A,Student Branch Chapter,Northwest Minzu University,MTT17,12,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
 "Peking University Shenzhen Graduate School,ED15",SBC06961A,Student Branch Chapter,Peking University Shenzhen Graduate School,ED15,14,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
-"Peking University Shenzhen Graduate School,PHO36",SBC06961,Student Branch Chapter,Peking University Shenzhen Graduate School,PHO36,15,6,Yes,3,2,0,2,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Met,3/3,Met
-"Peking University,CAS04",SBC65691C,Student Branch Chapter,Peking University,CAS04,20,6,Yes,10,9,0,2,Yes,Yes,,No,Yes,Yes,No,No,Partial,2/3,Not Met
+"Peking University Shenzhen Graduate School,PHO36",SBC06961,Student Branch Chapter,Peking University Shenzhen Graduate School,PHO36,15,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Peking University,CAS04",SBC65691C,Student Branch Chapter,Peking University,CAS04,20,6,Yes,0,0,0,2,No,Yes,,No,Yes,Yes,No,No,Partial,1/3,Not Met
 "Peking University,CT08",SBC65691A,Student Branch Chapter,Peking University,CT08,0,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Peking University,ED15",SBC65691,Student Branch Chapter,Peking University,ED15,16,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Peking University,IA34",SBC65691B,Student Branch Chapter,Peking University,IA34,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"Peking University,PE31",SBC65691E,Student Branch Chapter,Peking University,PE31,11,6,Yes,0,0,1,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
-"Peking University,SSC37",SBC65691D,Student Branch Chapter,Peking University,SSC37,22,6,Yes,8,7,5,2,Yes,No,,No,Yes,Yes,Yes,No,Not Met,2/3,Not Met
+"Peking University,PE31",SBC65691E,Student Branch Chapter,Peking University,PE31,11,6,Yes,0,0,0,2,No,Yes,,Yes,Yes,Yes,Yes,Yes,Met,2/3,Not Met
+"Peking University,SSC37",SBC65691D,Student Branch Chapter,Peking University,SSC37,22,6,Yes,0,0,0,2,No,No,,No,Yes,Yes,Yes,No,Not Met,1/3,Not Met
 "Shenzhen Institutes of Advanced Technology,UFFC20",SBC17881A,Student Branch Chapter,Shenzhen Institutes of Advanced Technology,UFFC20,1,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "South University of Science & Tech of China,MTT17",SBC16111A,Student Branch Chapter,South University of Science & Technology of China,MTT17,5,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
-"South University of Science & Tech of China,PHO36",SBC16111,Student Branch Chapter,South University of Science & Technology of China,PHO36,3,6,No,0,0,4,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
+"South University of Science & Tech of China,PHO36",SBC16111,Student Branch Chapter,South University of Science & Technology of China,PHO36,3,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Sun Yat-Sen University,AP03",SBC05731A,Student Branch Chapter,Sun Yat-Sen University,AP03,11,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Sun Yat-Sen University,MTT17",SBC05731,Student Branch Chapter,Sun Yat-Sen University,MTT17,28,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Tianjin University,IE13",SBC07321A,Student Branch Chapter,Tianjin University,IE13,4,6,No,0,0,0,2,No,No,,No,No,No,No,No,Not Met,0/3,Not Met
 "Tianjin University,MTT17",SBC07321B,Student Branch Chapter,Tianjin University,MTT17,239,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Tianjin University,PE31",SBC07321C,Student Branch Chapter,Tianjin University,PE31,30,6,Yes,1,1,0,2,No,Yes,,Yes,No,Yes,Yes,Yes,Met,2/3,Not Met
+"Tianjin University,PE31",SBC07321C,Student Branch Chapter,Tianjin University,PE31,30,6,Yes,0,0,0,2,No,Yes,,Yes,No,Yes,Yes,Yes,Met,2/3,Not Met
 "Tianjin University,PHO36",SBC07321,Student Branch Chapter,Tianjin University,PHO36,3,6,No,0,0,0,2,No,Yes,,No,No,No,No,No,Partial,0/3,Not Met
 "Tsinghua University,ED15",SBC29841,Student Branch Chapter,Tsinghua University,ED15,5,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Tsinghua University,EP21",SBC29841B,Student Branch Chapter,Tsinghua University,EP21,3,6,No,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,0/3,Not Met
 "Tsinghua University,IA34",SBC29841D,Student Branch Chapter,Tsinghua University,IA34,6,6,Yes,0,0,0,2,No,No,,Yes,No,No,No,No,Partial,1/3,Not Met
 "Tsinghua University,MTT17",SBC29841F,Student Branch Chapter,Tsinghua University,MTT17,13,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
-"Tsinghua University,PE31",SBC29841E,Student Branch Chapter,Tsinghua University,PE31,253,6,Yes,0,0,1,2,No,Yes,,Yes,No,Yes,No,No,Met,2/3,Not Met
+"Tsinghua University,PE31",SBC29841E,Student Branch Chapter,Tsinghua University,PE31,253,6,Yes,0,0,0,2,No,Yes,,Yes,No,No,No,No,Met,2/3,Not Met
 "Tsinghua University,PEL35",SBC29841A,Student Branch Chapter,Tsinghua University,PEL35,232,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Tsinghua University,SSC37",SBC29841C,Student Branch Chapter,Tsinghua University,SSC37,25,6,Yes,0,0,0,2,No,No,,No,No,No,No,No,Not Met,1/3,Not Met
 "Univ of Chinese Academy of Sciences-Beijing, GRS29",SBC00021A,Student Branch Chapter,Univ of Chinese Academy of Sciences - Beijing,GRS29,15,6,Yes,0,0,0,2,No,Yes,,No,Yes,No,No,No,Partial,1/3,Not Met
