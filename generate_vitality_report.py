@@ -467,7 +467,9 @@ def events_start_year(today: date) -> int:
 
 def evaluate_rebate(members: int, events: int, chair: bool, counselor: bool, annual_plan: str) -> dict:
     """Student Branches only: 12 members, 4 reported events in the previous
-    year, Chair and Counselor, and a submitted Annual Plan."""
+    year, Chair and Counselor, and a submitted Annual Plan. The members (as of
+    31 December) decide who is eligible: without them nothing else can earn the
+    rebate. "complete" is an eligible branch that meets everything."""
     criteria = CRITERIA["Student Branch"]
     met = {
         "members": members >= criteria["min_members"],
@@ -475,7 +477,7 @@ def evaluate_rebate(members: int, events: int, chair: bool, counselor: bool, ann
         "officers": chair and counselor,
         "plan": annual_plan.startswith("Submitted"),
     }
-    return {**met, "requirements_met": sum(met.values()), "eligible": all(met.values())}
+    return {**met, "requirements_met": sum(met.values()), "eligible": met["members"], "complete": all(met.values())}
 
 
 def rebate_row(ou: OU, year: int, members: int, annual_plan: str, updated: date) -> dict:
@@ -1388,14 +1390,15 @@ def build_dashboard(
         """The "Rebates <year>" and "Rebate Quick Wins" tab panels, from the
         rebates_<year>.csv rows, and how many quick wins there are."""
         criteria = CRITERIA["Student Branch"]
-        body, wins, updated, eligible = [], [], "", 0
+        body, wins, updated = [], [], ""
         shown = [(ou, rows[ou.spoid]) for ou in by_type["Student Branch"] if ou.spoid in rows]
-        for ou, row in sorted(shown, key=lambda s: (-int(s[1]["Requirements Met"][0]), s[0].name)):
+        for ou, row in sorted(
+            shown, key=lambda s: (int(s[1]["Members"]) < criteria["min_members"], -int(s[1]["Requirements Met"][0]), s[0].name)
+        ):
             members, events, unreported = int(row["Members"]), int(row["Events"]), int(row["Events Unreported"])
             chair, counselor = row["Chair"] == "Yes", row["Counselor"] == "Yes"
             result = evaluate_rebate(members, events, chair, counselor, row["Annual Plan"])
             updated = max(updated, row["Updated"])
-            eligible += result["eligible"]
             officers_status = {0: "Not Met", 1: "Partial", 2: "Met"}[chair + counselor]
             officer_rows = [("Chair", chair, True), ("Counselor", counselor, True)]
             officer_rows += [(role, row[role] == "Yes", False) for role in OPTIONAL_OFFICERS]
@@ -1404,30 +1407,39 @@ def build_dashboard(
             level = max(0, result["requirements_met"] - 1)
             note = f'<span class="sub-note">+{unreported} unreported</span>' if unreported else ""
             color = {True: STATUS_GOOD, False: STATUS_CRITICAL}
-            verdict = "Eligible" if result["eligible"] else "Not yet"
-            if result["requirements_met"] == 3:
-                if not result["members"]:
-                    gap = criteria["min_members"] - members
-                    win = (gap, "Members", f"{gap} more member{'s' if gap != 1 else ''} ({members}/{criteria['min_members']})")
-                elif not result["events"]:
-                    gap = criteria["min_events"] - events
-                    win = (gap, "Events", f"{gap} more event{'s' if gap != 1 else ''} ({events}/{criteria['min_events']})"
+            gap = criteria["min_events"] - events
+            more_events = f"{gap} more event{'s' if gap != 1 else ''} held in {year - 1}"
+            roles = [role for role, met, required in officer_rows if required and not met]
+            if result["complete"]:
+                state, status = "complete", stat_span("Requirements complete · 4/4", STATUS_GOOD)
+            elif result["eligible"]:
+                needs = [] if result["events"] else [more_events]
+                needs += roles + ([] if result["plan"] else [f"{year} Annual Plan"])
+                state, status = "missing", (
+                    stat_span(f"Eligible · {result['requirements_met']}/4", STATUS_WARNING)
+                    + f'<div class="rebate-needs">Needs {html.escape(", ".join(needs))}</div>'
+                )
+            else:
+                state, status = "ineligible", stat_span(
+                    f"Not eligible · {members} of {criteria['min_members']} members", STATUS_CRITICAL)
+            if result["eligible"] and result["requirements_met"] == 3:
+                if not result["events"]:
+                    win = (gap, "Events", f"{more_events} ({events}/{criteria['min_events']})"
                            + (f", {unreported} waiting for the post-event report" if unreported else ""))
                 elif not result["officers"]:
-                    roles = [role for role, met, required in officer_rows if required and not met]
                     win = (len(roles), "Officers", f"Needs {' & '.join(roles)} reported in vTools")
                 else:
                     win = (1, "Annual Plan", f"Submit the {year} Annual Plan")
                 wins.append((*win, ou, members))
             body.append(
-                f'''<tr class="ou-row" {ou_row_attrs(ou, level, members)}>
+                f'''<tr class="ou-row" data-rebate="{state}" {ou_row_attrs(ou, level, members)}>
                   <td class="name-cell">{html.escape(ou.name)}</td>
                   <td class="mono">{html.escape(ou.spoid)}</td>
                   <td>{stat_span(members, color[result["members"]])}</td>
                   <td>{stat_span(events, color[result["events"]])}{note}</td>
                   <td class="clickable" onclick="toggleRow('{detail_id}')">{stat_span(f"{officers_status} ▸", OFFICER_STATUS_COLOR[officers_status])}</td>
                   <td>{stat_span(row["Annual Plan"], color[result["plan"]])}</td>
-                  <td>{stat_span(f"{result['requirements_met']}/4 · {verdict}", REQUIREMENTS_COLOR[level])}</td>
+                  <td>{status}</td>
                 </tr>
                 <tr class="detail-row" id="{detail_id}" style="display:none"><td colspan="7">{officer_chips(officer_rows)}</td></tr>'''
             )
@@ -1443,19 +1455,49 @@ def build_dashboard(
         )
         deadline_passed = date.today() > date(year, 3, 15)
         wins_note = (
-            f"The deadline (15 March {year}) has passed: these Student Branches missed the {year} rebate by one requirement."
+            f"The deadline (15 March {year}) has passed: these eligible Student Branches missed the {year} rebate by one requirement."
             if deadline_passed else
-            f"Student Branches missing exactly one requirement for the {year} rebate, smallest gap first. Deadline: 15 March {year}."
+            f"Eligible Student Branches missing exactly one requirement for the {year} rebate, smallest gap first. Deadline: 15 March {year}."
+        )
+
+        def export_buttons(what: str) -> str:
+            return '<span class="rebate-export">' + "".join(
+                f'<button type="button" data-rebate-export="{kind}" aria-label="Download {what} as {kind.upper()}">{kind.upper()}</button>'
+                for kind in ("jpg", "pdf")
+            ) + "</span>"
+
+        def stat_card(heading: str, shape: str, parts: list[tuple[str, str, str]]) -> str:
+            """One chart of the row above the table: (states it adds up, label, color)
+            per part. drawRebateStats() in dashboard.js fills in the numbers."""
+            legend = "".join(
+                f'<li data-part="{states}" data-color="{color}"><span class="dot" style="background:{color}"></span>{label} <strong></strong></li>'
+                for states, label, color in parts
+            )
+            return (f'<div class="rebate-card"><header><h3>{heading}</h3>{export_buttons(heading)}</header><div class="rebate-figure {shape}">'
+                    f'<div class="rebate-chart" aria-hidden="true"></div><ul>{legend}</ul></div></div>')
+
+        complete = ("complete", "Requirements complete", STATUS_GOOD)
+        stats = (
+            stat_card("All Student Branches", "bar", [
+                complete, ("missing", "Eligible, missing requirements", STATUS_WARNING), ("ineligible", "Not eligible", STATUS_CRITICAL)])
+            + stat_card("Eligible branches", "pie", [complete, ("missing", "Missing requirements", STATUS_WARNING)])
+            + stat_card("Who is eligible", "pie", [
+                ("complete missing", "Eligible", "var(--series-1)"), ("ineligible", "Not eligible", STATUS_CRITICAL)])
         )
         panels = f'''
     <div id="tab-rebates-{year}" class="tab-panel" hidden>
-      <h2>Rebates {year}: <span class="rebate-count">{eligible} of {len(shown)}</span> Student Branches eligible</h2>
-      <p class="req-note">Student Branches only. Needs &ge;{criteria["min_members"]} members on 31 December {year - 1},
-      &ge;{criteria["min_events"]} reported events held in {year - 1}, Chair and Counselor, and the {year} Annual Plan submitted.
-      Deadline: 15 March {year}. Data from {updated}. Follows the filters above.</p>
+      <h2>Rebates {year}: <span class="rebate-count"></span></h2>
+      <p class="req-note">Eligible: Student Branches with {criteria["min_members"]} or more members on 31 December {year - 1}; later changes in members don't matter.
+      To receive the rebate, an eligible branch also needs {criteria["min_events"]} reported events held in {year - 1}, a Chair and Counselor,
+      and the {year} Annual Plan, by 15 March {year}. Events held in {year - 1} can still be created and reported until then.
+      Data from {updated}. Follows the filters above.</p>
+      <div class="rebate-report" data-year="{year}" data-updated="{updated}" data-min-members="{criteria["min_members"]}">
+        <p class="req-note">Download the three charts {export_buttons("the three charts")}</p>
+        <div class="rebate-stats">{stats}</div>
+      </div>
       <div class="table-wrap">
       <table id="table-rebates-{year}">
-        <thead><tr><th>Unit Name</th><th>SPO ID</th><th class="sortable" onclick="sortByMembers('table-rebates-{year}', this)" data-dir="asc">Members <span class="sort-arrow"></span></th><th>Events {year - 1}</th><th>Officers</th><th>Annual Plan {year}</th><th>Requirements Met</th></tr></thead>
+        <thead><tr><th>Unit Name</th><th>SPO ID</th><th class="sortable" onclick="sortByMembers('table-rebates-{year}', this)" data-dir="asc">{year - 1} Members <span class="sort-arrow"></span></th><th>Events {year - 1}</th><th>Officers</th><th>Annual Plan {year}</th><th>Rebate Status</th></tr></thead>
         <tbody>{"".join(body)}
           <tr class="filtered-empty" hidden><td colspan="7" class="empty">No units match the current filters.</td></tr>
         </tbody>

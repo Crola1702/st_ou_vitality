@@ -174,6 +174,25 @@
   .group-bar-fill { display: block; height: 100%; background: var(--series-1); }
   .group-bar-value { font-variant-numeric: tabular-nums; text-align: right; }
 
+  .rebate-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin: 14px 0 20px; }
+  .rebate-card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .rebate-card header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .rebate-export button {
+    font: inherit; font-size: 0.72rem; cursor: pointer; padding: 2px 8px; margin-left: 4px; border-radius: 6px;
+    border: 1px solid var(--border); background: var(--page-plane); color: var(--text-secondary);
+  }
+  .rebate-export button:hover { color: var(--text-primary); }
+  .rebate-card h3 { font-size: 0.75rem; font-weight: 400; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.03em; margin: 0 0 12px; }
+  .rebate-figure ul { list-style: none; margin: 0; padding: 0; font-size: 0.85rem; color: var(--text-secondary); }
+  .rebate-figure li { display: flex; align-items: center; gap: 8px; padding: 3px 0; }
+  .rebate-figure strong { margin-left: auto; color: var(--text-primary); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .rebate-figure.pie { display: flex; align-items: center; gap: 20px; }
+  .rebate-figure.pie ul { flex: 1; }
+  .rebate-chart { background: var(--gridline); print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .bar .rebate-chart { height: 20px; border-radius: 4px; margin-bottom: 10px; }
+  .pie .rebate-chart { width: 96px; height: 96px; border-radius: 50%; flex: none; }
+  .rebate-needs { margin-top: 2px; font-size: 0.75rem; color: var(--text-secondary); white-space: normal; min-width: 180px; }
+
   .trend-heading { font-size: 1rem; margin: 20px 0 4px; }
   .trend-heading:first-of-type { margin-top: 0; }
   .trend-card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
@@ -354,7 +373,7 @@
 <body>
 <div class="viz-root">
   <div class="container">
-    <p class="byline"><a href="https://www.linkedin.com/in/cristobalarroyo/" target="_blank" rel="noopener">By Cristóbal Arroyo</a> <a href="https://github.com/Crola1702/st_ou_vitality" target="_blank" rel="noopener">See on GitHub</a> <span class="generated-at">Generated at 2027-01-01 12:35 -05</span></p>
+    <p class="byline"><a href="https://www.linkedin.com/in/cristobalarroyo/" target="_blank" rel="noopener">By Cristóbal Arroyo</a> <a href="https://github.com/Crola1702/st_ou_vitality" target="_blank" rel="noopener">See on GitHub</a> <span class="generated-at">Generated at 2027-01-01 13:16 -05</span></p>
     <h1>IEEE Student OU Vitality: New Brunswick Section</h1>
     <p class="subtitle">Vitality 2027. Generated from local vTools exports. Events source: IEEE_vTools_Events_All.csv.</p>
     <div class="scope-nav"><a href="../../index.html">← All regions</a> <a href="../index.html">Canada - Region 7</a> <select id="scope-select" aria-label="Section" onchange="location.href=this.value"><option value="../canadian-atlantic-section/index.html">Canadian Atlantic Section</option><option value="../hamilton-section/index.html">Hamilton Section</option><option value="../kingston-section/index.html">Kingston Section</option><option value="../kitchener-waterloo-section/index.html">Kitchener-Waterloo Section</option><option value="../london-section/index.html">London Section</option><option value="../montreal-section/index.html">Montreal Section</option><option value="../new-brunswick-section/index.html" selected>New Brunswick Section</option><option value="../newfoundland-labrador-section/index.html">Newfoundland-Labrador Section</option><option value="../north-saskatchewan-section/index.html">North Saskatchewan Section</option><option value="../northern-canada-section/index.html">Northern Canada Section</option><option value="../ottawa-section/index.html">Ottawa Section</option><option value="../quebec-section/index.html">Quebec Section</option><option value="../saint-maurice-section/index.html">Saint Maurice Section</option><option value="../south-saskatchewan-section/index.html">South Saskatchewan Section</option><option value="../southern-alberta-section/index.html">Southern Alberta Section</option><option value="../thompson-okanagan-section/index.html">Thompson Okanagan Section</option><option value="../toronto-section/index.html">Toronto Section</option><option value="../vancouver-section/index.html">Vancouver Section</option><option value="../victoria-section/index.html">Victoria Section</option><option value="../windsor-section/index.html">Windsor Section</option><option value="../winnipeg-section/index.html">Winnipeg Section</option></select></div>
@@ -588,30 +607,35 @@
 
 
     <div id="tab-rebates-2027" class="tab-panel" hidden>
-      <h2>Rebates 2027: <span class="rebate-count">0 of 2</span> Student Branches eligible</h2>
-      <p class="req-note">Student Branches only. Needs &ge;12 members on 31 December 2026,
-      &ge;4 reported events held in 2026, Chair and Counselor, and the 2027 Annual Plan submitted.
-      Deadline: 15 March 2027. Data from 2027-01-01. Follows the filters above.</p>
+      <h2>Rebates 2027: <span class="rebate-count"></span></h2>
+      <p class="req-note">Eligible: Student Branches with 12 or more members on 31 December 2026; later changes in members don't matter.
+      To receive the rebate, an eligible branch also needs 4 reported events held in 2026, a Chair and Counselor,
+      and the 2027 Annual Plan, by 15 March 2027. Events held in 2026 can still be created and reported until then.
+      Data from 2027-01-01. Follows the filters above.</p>
+      <div class="rebate-report" data-year="2027" data-updated="2027-01-01" data-min-members="12">
+        <p class="req-note">Download the three charts <span class="rebate-export"><button type="button" data-rebate-export="jpg" aria-label="Download the three charts as JPG">JPG</button><button type="button" data-rebate-export="pdf" aria-label="Download the three charts as PDF">PDF</button></span></p>
+        <div class="rebate-stats"><div class="rebate-card"><header><h3>All Student Branches</h3><span class="rebate-export"><button type="button" data-rebate-export="jpg" aria-label="Download All Student Branches as JPG">JPG</button><button type="button" data-rebate-export="pdf" aria-label="Download All Student Branches as PDF">PDF</button></span></header><div class="rebate-figure bar"><div class="rebate-chart" aria-hidden="true"></div><ul><li data-part="complete" data-color="#0ca30c"><span class="dot" style="background:#0ca30c"></span>Requirements complete <strong></strong></li><li data-part="missing" data-color="#fab219"><span class="dot" style="background:#fab219"></span>Eligible, missing requirements <strong></strong></li><li data-part="ineligible" data-color="#d03b3b"><span class="dot" style="background:#d03b3b"></span>Not eligible <strong></strong></li></ul></div></div><div class="rebate-card"><header><h3>Eligible branches</h3><span class="rebate-export"><button type="button" data-rebate-export="jpg" aria-label="Download Eligible branches as JPG">JPG</button><button type="button" data-rebate-export="pdf" aria-label="Download Eligible branches as PDF">PDF</button></span></header><div class="rebate-figure pie"><div class="rebate-chart" aria-hidden="true"></div><ul><li data-part="complete" data-color="#0ca30c"><span class="dot" style="background:#0ca30c"></span>Requirements complete <strong></strong></li><li data-part="missing" data-color="#fab219"><span class="dot" style="background:#fab219"></span>Missing requirements <strong></strong></li></ul></div></div><div class="rebate-card"><header><h3>Who is eligible</h3><span class="rebate-export"><button type="button" data-rebate-export="jpg" aria-label="Download Who is eligible as JPG">JPG</button><button type="button" data-rebate-export="pdf" aria-label="Download Who is eligible as PDF">PDF</button></span></header><div class="rebate-figure pie"><div class="rebate-chart" aria-hidden="true"></div><ul><li data-part="complete missing" data-color="var(--series-1)"><span class="dot" style="background:var(--series-1)"></span>Eligible <strong></strong></li><li data-part="ineligible" data-color="#d03b3b"><span class="dot" style="background:#d03b3b"></span>Not eligible <strong></strong></li></ul></div></div></div>
+      </div>
       <div class="table-wrap">
       <table id="table-rebates-2027">
-        <thead><tr><th>Unit Name</th><th>SPO ID</th><th class="sortable" onclick="sortByMembers('table-rebates-2027', this)" data-dir="asc">Members <span class="sort-arrow"></span></th><th>Events 2026</th><th>Officers</th><th>Annual Plan 2027</th><th>Requirements Met</th></tr></thead>
-        <tbody><tr class="ou-row" data-name="university of new brunswick" data-spoid="stb01251" data-university="university of new brunswick" data-society="" data-members="29" data-type="branch" data-req="0" data-section="New Brunswick Section" data-council="Region 7 - No Council">
+        <thead><tr><th>Unit Name</th><th>SPO ID</th><th class="sortable" onclick="sortByMembers('table-rebates-2027', this)" data-dir="asc">2026 Members <span class="sort-arrow"></span></th><th>Events 2026</th><th>Officers</th><th>Annual Plan 2027</th><th>Rebate Status</th></tr></thead>
+        <tbody><tr class="ou-row" data-rebate="missing" data-name="university of new brunswick" data-spoid="stb01251" data-university="university of new brunswick" data-society="" data-members="29" data-type="branch" data-req="0" data-section="New Brunswick Section" data-council="Region 7 - No Council">
                   <td class="name-cell">University of New Brunswick</td>
                   <td class="mono">STB01251</td>
                   <td><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>29</span></td>
                   <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>0</span><span class="sub-note">+2 unreported</span></td>
                   <td class="clickable" onclick="toggleRow('rebate-2027-0')"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Partial ▸</span></td>
                   <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Not submitted</span></td>
-                  <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>1/4 · Not yet</span></td>
+                  <td><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Eligible · 1/4</span><div class="rebate-needs">Needs 4 more events held in 2026, Chair, 2027 Annual Plan</div></td>
                 </tr>
-                <tr class="detail-row" id="rebate-2027-0" style="display:none"><td colspan="7"><div class="detail-panel"><div class="chip-row"><span class="chip"><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Chair</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Counselor</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Vice Chair</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Secretary</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Treasurer</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Webmaster</span><span class="chip-tag">optional</span></span></div></div></td></tr><tr class="ou-row" data-name="universite de moncton" data-spoid="stb10841" data-university="universite de moncton" data-society="" data-members="8" data-type="branch" data-req="0" data-section="New Brunswick Section" data-council="Region 7 - No Council">
+                <tr class="detail-row" id="rebate-2027-0" style="display:none"><td colspan="7"><div class="detail-panel"><div class="chip-row"><span class="chip"><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Chair</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Counselor</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Vice Chair</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Secretary</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Treasurer</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Webmaster</span><span class="chip-tag">optional</span></span></div></div></td></tr><tr class="ou-row" data-rebate="ineligible" data-name="universite de moncton" data-spoid="stb10841" data-university="universite de moncton" data-society="" data-members="8" data-type="branch" data-req="0" data-section="New Brunswick Section" data-council="Region 7 - No Council">
                   <td class="name-cell">Universite de Moncton</td>
                   <td class="mono">STB10841</td>
                   <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>8</span></td>
                   <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>0</span></td>
                   <td class="clickable" onclick="toggleRow('rebate-2027-1')"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Partial ▸</span></td>
                   <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Not submitted</span></td>
-                  <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>0/4 · Not yet</span></td>
+                  <td><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Not eligible · 8 of 12 members</span></td>
                 </tr>
                 <tr class="detail-row" id="rebate-2027-1" style="display:none"><td colspan="7"><div class="detail-panel"><div class="chip-row"><span class="chip"><span class="stat" style="color:#d03b3b"><span class="dot" style="background:#d03b3b"></span>Chair</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#0ca30c"><span class="dot" style="background:#0ca30c"></span>Counselor</span><span class="chip-tag">required</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Vice Chair</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Secretary</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Treasurer</span><span class="chip-tag">optional</span></span><span class="chip"><span class="stat" style="color:#fab219"><span class="dot" style="background:#fab219"></span>Webmaster</span><span class="chip-tag">optional</span></span></div></div></td></tr>
           <tr class="filtered-empty" hidden><td colspan="7" class="empty">No units match the current filters.</td></tr>
@@ -620,7 +644,7 @@
       </div>
     </div>
     <div id="tab-rebate-wins-2027" class="tab-panel" hidden>
-      <p class="req-note">Student Branches missing exactly one requirement for the 2027 rebate, smallest gap first. Deadline: 15 March 2027.</p>
+      <p class="req-note">Eligible Student Branches missing exactly one requirement for the 2027 rebate, smallest gap first. Deadline: 15 March 2027.</p>
       <div class="table-wrap">
       <table id="table-rebate-wins-2027">
         <thead><tr><th>Unit Name</th><th>SPO ID</th><th>Missing</th><th>Detail</th></tr></thead>
@@ -745,6 +769,33 @@
           || (status === 'one' && req === 2) || (status === 'two' && req <= 1));
   }
 
+  const pct = (m, n) => (n ? Math.round((m / n) * 100) : 0);
+
+  // The heading and the three charts above a Rebates table, for the rows in view.
+  function drawRebateStats(table) {
+    const n = { complete: 0, missing: 0, ineligible: 0 };
+    table.querySelectorAll('.ou-row').forEach(row => { if (row.style.display !== 'none') n[row.dataset.rebate]++; });
+    const panel = table.closest('.tab-panel');
+    const eligible = n.complete + n.missing;
+    panel.querySelector('.rebate-count').textContent =
+      `${eligible} of ${eligible + n.ineligible} Student Branches eligible, ${n.complete} with requirements complete`;
+    panel.querySelectorAll('.rebate-figure').forEach(figure => {
+      const parts = [...figure.querySelectorAll('[data-part]')];
+      const counts = parts.map(part => part.dataset.part.split(' ').reduce((sum, state) => sum + n[state], 0));
+      const total = counts.reduce((a, b) => a + b, 0);
+      let end = 0;
+      const stops = parts.map((part, i) => {
+        part.dataset.count = counts[i];
+        part.querySelector('strong').textContent = `${counts[i]} (${pct(counts[i], total)}%)`;
+        const start = end;
+        end += total ? (counts[i] / total) * 100 : 0;
+        return `${part.dataset.color} ${start}% ${end}%`;
+      });
+      const gradient = figure.classList.contains('pie') ? 'conic-gradient(' : 'linear-gradient(to right, ';
+      figure.querySelector('.rebate-chart').style.background = total ? `${gradient}${stops.join(', ')})` : '';
+    });
+  }
+
   function applyFilters() {
     const sums = { stb: 0, sbc: 0, sba: 0 };
     const counts = { branch: [0, 0], chapter: [0, 0], ag: [0, 0] };  // [met, total]
@@ -752,13 +803,11 @@
     document.querySelectorAll('table').forEach(table => {
       const slug = memberSlugByTable[table.id];
       let shown = 0;
-      let met = 0;
       table.querySelectorAll('.ou-row').forEach(row => {
         const match = rowMatches(row);
         row.style.display = match ? '' : 'none';
         if (match) {
           shown++;
-          if (row.dataset.req === '3') met++;
           if (slug) sums[slug] += parseInt(row.dataset.members, 10) || 0;
           if (typeOfTable[table.id]) {
             counts[row.dataset.type][1]++;
@@ -779,7 +828,7 @@
         if (badge) badge.textContent = shown;
       }
       if (table.id.startsWith('table-rebates-')) {
-        table.closest('.tab-panel').querySelector('.rebate-count').textContent = `${met} of ${shown}`;
+        drawRebateStats(table);
       }
     });
 
@@ -793,7 +842,6 @@
       if (el) el.textContent = sums[slug];
     });
 
-    const pct = (m, n) => (n ? Math.round((m / n) * 100) : 0);
     const met = counts.branch[0] + counts.chapter[0] + counts.ag[0];
     const total = counts.branch[1] + counts.chapter[1] + counts.ag[1];
     const setTile = (key, text) => { const el = document.querySelector(`.tile[data-tile="${key}"] .tile-value`); if (el) el.textContent = text; };
@@ -951,11 +999,13 @@
   // "Do you want to see the rebates?" notification: leaves after 20 seconds
   // (waiting while the pointer or focus is on it). Comes back on later visits
   // until it is answered or closed, or the rebate's 15 March deadline passes;
-  // never on an archived year's pages (/2026/...).
+  // never on an archived year's pages (/2026/...). Colombia, Region 9 and
+  // worldwide share one site, so each remembers its own answer.
   const rebatePopup = document.getElementById('rebate-popup');
   if (rebatePopup) {
     const year = rebatePopup.dataset.year;
-    const key = `rebate-popup-${year}`;
+    const site = location.pathname.match(/\/beta_(r9|global)\//);
+    const key = `rebate-popup-${year}${site ? `-${site[1]}` : ''}`;
     let seen = false;
     try { seen = !!localStorage.getItem(key); } catch (e) { /* storage blocked: just show it */ }
     let timer;
@@ -1838,6 +1888,33 @@
     if (page) saveBlob(new Blob([renderGroupPage(page)], { type: 'application/pdf' }), pdfName(page));
   };
 
+  // One JPEG on a landscape A4 page (the Rebates charts).
+  window.imagePdf = function (jpeg, width, height, title) {
+    const W = 842, H = 595, M = 36;
+    const scale = Math.min((W - 2 * M) / width, (H - 2 * M) / height);
+    const w = width * scale, h = height * scale;
+    const content = `q ${f3(w)} 0 0 ${f3(h)} ${f3((W - w) / 2)} ${f3(H - M - h)} cm /Im0 Do Q`;
+    const latin1 = s => Uint8Array.from(s, c => c.charCodeAt(0) & 0xFF);
+    const objs = [
+      ['<< /Type /Catalog /Pages 2 0 R >>'],
+      ['<< /Type /Pages /Kids [3 0 R] /Count 1 >>'],
+      [`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${W} ${H}] /Resources << /XObject << /Im0 5 0 R >> >> /Contents 4 0 R >>`],
+      [`<< /Length ${content.length} >>\nstream\n${content}\nendstream`],
+      [`<< /Type /XObject /Subtype /Image /Width ${width} /Height ${height} /ColorSpace /DeviceRGB /BitsPerComponent 8 `
+        + `/Filter /DCTDecode /Length ${jpeg.length} >>\nstream\n`, jpeg, '\nendstream'],
+      [`<< /Title (${esc(toWinAnsi(title))}) /Producer (IEEE Student OU Vitality) >>`],
+    ];
+    const chunks = [], offsets = [];
+    let size = 0;
+    const add = part => { const bytes = typeof part === 'string' ? latin1(part) : part; chunks.push(bytes); size += bytes.length; };
+    add('%PDF-1.4\n%âãÏÓ\n');
+    objs.forEach((parts, i) => { offsets.push(size); [`${i + 1} 0 obj\n`, ...parts, '\nendobj\n'].forEach(add); });
+    const xref = size;
+    add(`xref\n0 ${objs.length + 1}\n0000000000 65535 f \n` + offsets.map(o => `${String(o).padStart(10, '0')} 00000 n \n`).join('')
+      + `trailer\n<< /Size ${objs.length + 1} /Root 1 0 R /Info 6 0 R >>\nstartxref\n${xref}\n%%EOF\n`);
+    return new Blob(chunks, { type: 'application/pdf' });
+  };
+
   window.makeZip = makeZip;  // also used by the .xlsx export
 
   window.downloadAllPdfs = async function (zipName, button) {
@@ -2241,6 +2318,96 @@
   });
 
   // For automations/export_report_pdfs.py and tests.
+  // ---------- Rebates charts: one, or the three together, as JPG or PDF ----------
+  // Drawn light-themed from the numbers on screen, twice the size for print.
+  function rebateCanvas(report, cards, title) {
+    const PAD = 24, GAP = 16, CARD_H = 176, SCALE = 2;
+    const cardW = cards.length > 1 ? 400 : 560;
+    const W = 2 * PAD + cards.length * cardW + (cards.length - 1) * GAP;
+    const canvas = document.createElement('canvas');
+    const ctx = canvas.getContext('2d');
+    const wrapText = (text, font) => {
+      ctx.font = font;
+      const lines = [''];
+      text.split(' ').forEach(word => {
+        const next = `${lines[lines.length - 1]} ${word}`.trim();
+        if (ctx.measureText(next).width <= W - 2 * PAD) lines[lines.length - 1] = next;
+        else lines.push(word);
+      });
+      return lines.map(line => ({ line, font }));
+    };
+    const year = Number(report.dataset.year);
+    const filters = filterLine();
+    const head = [
+      ...wrapText(title, 'bold 20px sans-serif'),
+      ...wrapText(report.closest('.tab-panel').querySelector('.rebate-count').textContent, '14px sans-serif'),
+      ...(filters.length ? wrapText(`Includes only: ${filters.join(' · ')}`, '12px sans-serif') : []),
+    ];
+    const foot = wrapText(`Eligible: ${report.dataset.minMembers} or more members on 31 December ${year - 1}. Deadline to complete the requirements: 15 March ${year}. `
+      + `Data from ${report.dataset.updated}.`, '12px sans-serif');
+    const cardY = PAD + head.length * 24 + 10;
+    canvas.width = W * SCALE;
+    canvas.height = (cardY + CARD_H + 14 + foot.length * 18 + PAD) * SCALE;
+    ctx.scale(SCALE, SCALE);
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, W, canvas.height);
+    ctx.textBaseline = 'middle';
+    const text = (s, x, y, font, color, align = 'left') => {
+      ctx.font = font; ctx.fillStyle = color; ctx.textAlign = align;
+      ctx.fillText(s, x, y);
+    };
+    head.forEach((l, i) => text(l.line, PAD, PAD + i * 24 + 12, l.font, i ? '#52514e' : '#1a1a1a'));
+    foot.forEach((l, i) => text(l.line, PAD, cardY + CARD_H + 14 + i * 18 + 9, l.font, '#52514e'));
+    cards.forEach((card, c) => {
+      const x = PAD + c * (cardW + GAP), right = x + cardW - 16;
+      const pie = !!card.querySelector('.pie');
+      const parts = [...card.querySelectorAll('[data-part]')].map(el => ({
+        label: el.childNodes[1].textContent.trim(), value: el.querySelector('strong').textContent, count: Number(el.dataset.count),
+        color: el.dataset.color.startsWith('#') ? el.dataset.color : '#2a78d6',  // --series-1, light theme
+      }));
+      const total = parts.reduce((sum, p) => sum + p.count, 0);
+      ctx.strokeStyle = '#e1e0d9';
+      ctx.strokeRect(x, cardY, cardW, CARD_H);
+      text(card.querySelector('h3').textContent, x + 16, cardY + 22, 'bold 13px sans-serif', '#1a1a1a');
+      let done = 0;
+      const cx = x + 70, cy = cardY + 102, r = 54;
+      if (!total) {  // e.g. no eligible branch in the view
+        ctx.fillStyle = '#e1e0d9';
+        if (pie) { ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.fill(); }
+      }
+      parts.forEach((p, i) => {
+        const from = total ? done / total : 0, to = total ? (done + p.count) / total : 0;
+        done += p.count;
+        ctx.fillStyle = p.color;
+        if (pie && p.count) {
+          const angle = f => f * 2 * Math.PI - Math.PI / 2;
+          ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, r, angle(from), angle(to)); ctx.fill();
+        } else if (!pie) {
+          ctx.fillRect(x + 16 + from * (cardW - 32), cardY + 44, (to - from) * (cardW - 32), 22);
+        }
+        const y = pie ? cy - 13 + i * 26 : cardY + 92 + i * 26, legendX = pie ? x + 148 : x + 16;
+        ctx.beginPath(); ctx.arc(legendX + 4, y, 4, 0, 2 * Math.PI); ctx.fill();
+        text(p.label, legendX + 16, y, '13px sans-serif', '#52514e');
+        text(p.value, right, y, 'bold 13px sans-serif', '#1a1a1a', 'right');
+      });
+    });
+    return canvas;
+  }
+
+  document.querySelectorAll('[data-rebate-export]').forEach(button => button.addEventListener('click', () => {
+    const report = button.closest('.rebate-report');
+    if (![...report.querySelectorAll('[data-part]')].some(part => part.dataset.count !== '0')) return;  // nothing in view
+    const card = button.closest('.rebate-card');
+    const name = card ? card.querySelector('h3').textContent : 'Statistics';
+    const title = `Rebates ${report.dataset.year}: ${DATA.scope}`;
+    const canvas = rebateCanvas(report, card ? [card] : [...report.querySelectorAll('.rebate-card')], title);
+    const file = ['rebates', report.dataset.year, slug(DATA.scope), slug(name), report.dataset.updated].join('_');
+    canvas.toBlob(async jpg => {
+      if (button.dataset.rebateExport === 'jpg') saveFile(jpg, `${file}.jpg`);
+      else saveFile(window.imagePdf(new Uint8Array(await jpg.arrayBuffer()), canvas.width, canvas.height, title), `${file}.pdf`);
+    }, 'image/jpeg', 0.95);
+  }));
+
   window.__exportView = { render, viewRecords, makeGroups };
 })();
 

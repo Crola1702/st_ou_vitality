@@ -67,6 +67,33 @@
           || (status === 'one' && req === 2) || (status === 'two' && req <= 1));
   }
 
+  const pct = (m, n) => (n ? Math.round((m / n) * 100) : 0);
+
+  // The heading and the three charts above a Rebates table, for the rows in view.
+  function drawRebateStats(table) {
+    const n = { complete: 0, missing: 0, ineligible: 0 };
+    table.querySelectorAll('.ou-row').forEach(row => { if (row.style.display !== 'none') n[row.dataset.rebate]++; });
+    const panel = table.closest('.tab-panel');
+    const eligible = n.complete + n.missing;
+    panel.querySelector('.rebate-count').textContent =
+      `${eligible} of ${eligible + n.ineligible} Student Branches eligible, ${n.complete} with requirements complete`;
+    panel.querySelectorAll('.rebate-figure').forEach(figure => {
+      const parts = [...figure.querySelectorAll('[data-part]')];
+      const counts = parts.map(part => part.dataset.part.split(' ').reduce((sum, state) => sum + n[state], 0));
+      const total = counts.reduce((a, b) => a + b, 0);
+      let end = 0;
+      const stops = parts.map((part, i) => {
+        part.dataset.count = counts[i];
+        part.querySelector('strong').textContent = `${counts[i]} (${pct(counts[i], total)}%)`;
+        const start = end;
+        end += total ? (counts[i] / total) * 100 : 0;
+        return `${part.dataset.color} ${start}% ${end}%`;
+      });
+      const gradient = figure.classList.contains('pie') ? 'conic-gradient(' : 'linear-gradient(to right, ';
+      figure.querySelector('.rebate-chart').style.background = total ? `${gradient}${stops.join(', ')})` : '';
+    });
+  }
+
   function applyFilters() {
     const sums = { stb: 0, sbc: 0, sba: 0 };
     const counts = { branch: [0, 0], chapter: [0, 0], ag: [0, 0] };  // [met, total]
@@ -74,13 +101,11 @@
     document.querySelectorAll('table').forEach(table => {
       const slug = memberSlugByTable[table.id];
       let shown = 0;
-      let met = 0;
       table.querySelectorAll('.ou-row').forEach(row => {
         const match = rowMatches(row);
         row.style.display = match ? '' : 'none';
         if (match) {
           shown++;
-          if (row.dataset.req === '3') met++;
           if (slug) sums[slug] += parseInt(row.dataset.members, 10) || 0;
           if (typeOfTable[table.id]) {
             counts[row.dataset.type][1]++;
@@ -101,7 +126,7 @@
         if (badge) badge.textContent = shown;
       }
       if (table.id.startsWith('table-rebates-')) {
-        table.closest('.tab-panel').querySelector('.rebate-count').textContent = `${met} of ${shown}`;
+        drawRebateStats(table);
       }
     });
 
@@ -115,7 +140,6 @@
       if (el) el.textContent = sums[slug];
     });
 
-    const pct = (m, n) => (n ? Math.round((m / n) * 100) : 0);
     const met = counts.branch[0] + counts.chapter[0] + counts.ag[0];
     const total = counts.branch[1] + counts.chapter[1] + counts.ag[1];
     const setTile = (key, text) => { const el = document.querySelector(`.tile[data-tile="${key}"] .tile-value`); if (el) el.textContent = text; };
@@ -273,11 +297,13 @@
   // "Do you want to see the rebates?" notification: leaves after 20 seconds
   // (waiting while the pointer or focus is on it). Comes back on later visits
   // until it is answered or closed, or the rebate's 15 March deadline passes;
-  // never on an archived year's pages (/2026/...).
+  // never on an archived year's pages (/2026/...). Colombia, Region 9 and
+  // worldwide share one site, so each remembers its own answer.
   const rebatePopup = document.getElementById('rebate-popup');
   if (rebatePopup) {
     const year = rebatePopup.dataset.year;
-    const key = `rebate-popup-${year}`;
+    const site = location.pathname.match(/\/beta_(r9|global)\//);
+    const key = `rebate-popup-${year}${site ? `-${site[1]}` : ''}`;
     let seen = false;
     try { seen = !!localStorage.getItem(key); } catch (e) { /* storage blocked: just show it */ }
     let timer;

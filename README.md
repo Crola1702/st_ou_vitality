@@ -88,10 +88,17 @@ the next one is saved but not shown yet. After 15 March the tab keeps showing
 the last saved file. Without that year's Annual Plans
 (`global/data/Annual Plans.csv`, fetched by `./run_all.sh`), runs until 31
 December still save the member counts, and later ones leave the file as it was. Until 15 March a 20-second notification offers the tab
-on each visit, until the visitor opens or closes it.
+on each visit, until the visitor opens or closes it (asked separately on the
+Colombia, Region 9 and worldwide dashboards).
 
-**Rebate Quick Wins** lists the Student Branches one requirement away from that
-rebate. The first rebate shown is 2027's; 2026 pages have no rebates tabs.
+A Student Branch is **eligible** when it had 12 or more members on 31 December;
+gaining or losing members later changes nothing. Its requirements are
+**complete** once it also has the 4 reported events, Chair and Counselor, and
+the Annual Plan. Events held in the previous year can still be created and
+reported until 15 March.
+
+**Rebate Quick Wins** lists the eligible Student Branches one requirement away from
+that rebate. The first rebate shown is 2027's; 2026 pages have no rebates tabs.
 
 ### Closing a year
 

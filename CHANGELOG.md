@@ -4,6 +4,26 @@ Notable changes to this project. Format loosely follows
 [Keep a Changelog](https://keepachangelog.com/), dated by day rather than by
 version since this project doesn't cut releases.
 
+## 2027-01-01
+
+### Added
+
+- The Rebates tab opens with three charts that follow the filters: all Student
+  Branches by rebate status, eligible against not eligible, and how many
+  eligible branches have their requirements complete. Each chart, or the three
+  together, downloads as JPG or PDF with the scope, filters and data date.
+
+### Changed
+
+- In the Rebates tab, "eligible" now means having 12 or more members on 31
+  December, whatever else is missing. "Requirements Met" is now "Rebate
+  Status": requirements complete, eligible (with what it still needs) or not
+  eligible. The `Eligible` column of `rebates_<year>.csv` follows the same rule.
+- The Rebates members column names its year ("2026 Members"), and Rebate Quick
+  Wins lists only eligible branches.
+- The rebates notification is answered separately on the Colombia, Region 9 and
+  worldwide dashboards.
+
 ## 2026-12-30
 
 ### Added

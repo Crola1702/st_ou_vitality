@@ -370,5 +370,95 @@
   });
 
   // For automations/export_report_pdfs.py and tests.
+  // ---------- Rebates charts: one, or the three together, as JPG or PDF ----------
+  // Drawn light-themed from the numbers on screen, twice the size for print.
+  function rebateCanvas(report, cards, title) {
+    const PAD = 24, GAP = 16, CARD_H = 176, SCALE = 2;
+    const cardW = cards.length > 1 ? 400 : 560;
+    const W = 2 * PAD + cards.length * cardW + (cards.length - 1) * GAP;
+    const canvas = document.createElement('canvas');
+    const ctx = canvas.getContext('2d');
+    const wrapText = (text, font) => {
+      ctx.font = font;
+      const lines = [''];
+      text.split(' ').forEach(word => {
+        const next = `${lines[lines.length - 1]} ${word}`.trim();
+        if (ctx.measureText(next).width <= W - 2 * PAD) lines[lines.length - 1] = next;
+        else lines.push(word);
+      });
+      return lines.map(line => ({ line, font }));
+    };
+    const year = Number(report.dataset.year);
+    const filters = filterLine();
+    const head = [
+      ...wrapText(title, 'bold 20px sans-serif'),
+      ...wrapText(report.closest('.tab-panel').querySelector('.rebate-count').textContent, '14px sans-serif'),
+      ...(filters.length ? wrapText(`Includes only: ${filters.join(' · ')}`, '12px sans-serif') : []),
+    ];
+    const foot = wrapText(`Eligible: ${report.dataset.minMembers} or more members on 31 December ${year - 1}. Deadline to complete the requirements: 15 March ${year}. `
+      + `Data from ${report.dataset.updated}.`, '12px sans-serif');
+    const cardY = PAD + head.length * 24 + 10;
+    canvas.width = W * SCALE;
+    canvas.height = (cardY + CARD_H + 14 + foot.length * 18 + PAD) * SCALE;
+    ctx.scale(SCALE, SCALE);
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, W, canvas.height);
+    ctx.textBaseline = 'middle';
+    const text = (s, x, y, font, color, align = 'left') => {
+      ctx.font = font; ctx.fillStyle = color; ctx.textAlign = align;
+      ctx.fillText(s, x, y);
+    };
+    head.forEach((l, i) => text(l.line, PAD, PAD + i * 24 + 12, l.font, i ? '#52514e' : '#1a1a1a'));
+    foot.forEach((l, i) => text(l.line, PAD, cardY + CARD_H + 14 + i * 18 + 9, l.font, '#52514e'));
+    cards.forEach((card, c) => {
+      const x = PAD + c * (cardW + GAP), right = x + cardW - 16;
+      const pie = !!card.querySelector('.pie');
+      const parts = [...card.querySelectorAll('[data-part]')].map(el => ({
+        label: el.childNodes[1].textContent.trim(), value: el.querySelector('strong').textContent, count: Number(el.dataset.count),
+        color: el.dataset.color.startsWith('#') ? el.dataset.color : '#2a78d6',  // --series-1, light theme
+      }));
+      const total = parts.reduce((sum, p) => sum + p.count, 0);
+      ctx.strokeStyle = '#e1e0d9';
+      ctx.strokeRect(x, cardY, cardW, CARD_H);
+      text(card.querySelector('h3').textContent, x + 16, cardY + 22, 'bold 13px sans-serif', '#1a1a1a');
+      let done = 0;
+      const cx = x + 70, cy = cardY + 102, r = 54;
+      if (!total) {  // e.g. no eligible branch in the view
+        ctx.fillStyle = '#e1e0d9';
+        if (pie) { ctx.beginPath(); ctx.arc(cx, cy, r, 0, 2 * Math.PI); ctx.fill(); }
+      }
+      parts.forEach((p, i) => {
+        const from = total ? done / total : 0, to = total ? (done + p.count) / total : 0;
+        done += p.count;
+        ctx.fillStyle = p.color;
+        if (pie && p.count) {
+          const angle = f => f * 2 * Math.PI - Math.PI / 2;
+          ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, r, angle(from), angle(to)); ctx.fill();
+        } else if (!pie) {
+          ctx.fillRect(x + 16 + from * (cardW - 32), cardY + 44, (to - from) * (cardW - 32), 22);
+        }
+        const y = pie ? cy - 13 + i * 26 : cardY + 92 + i * 26, legendX = pie ? x + 148 : x + 16;
+        ctx.beginPath(); ctx.arc(legendX + 4, y, 4, 0, 2 * Math.PI); ctx.fill();
+        text(p.label, legendX + 16, y, '13px sans-serif', '#52514e');
+        text(p.value, right, y, 'bold 13px sans-serif', '#1a1a1a', 'right');
+      });
+    });
+    return canvas;
+  }
+
+  document.querySelectorAll('[data-rebate-export]').forEach(button => button.addEventListener('click', () => {
+    const report = button.closest('.rebate-report');
+    if (![...report.querySelectorAll('[data-part]')].some(part => part.dataset.count !== '0')) return;  // nothing in view
+    const card = button.closest('.rebate-card');
+    const name = card ? card.querySelector('h3').textContent : 'Statistics';
+    const title = `Rebates ${report.dataset.year}: ${DATA.scope}`;
+    const canvas = rebateCanvas(report, card ? [card] : [...report.querySelectorAll('.rebate-card')], title);
+    const file = ['rebates', report.dataset.year, slug(DATA.scope), slug(name), report.dataset.updated].join('_');
+    canvas.toBlob(async jpg => {
+      if (button.dataset.rebateExport === 'jpg') saveFile(jpg, `${file}.jpg`);
+      else saveFile(window.imagePdf(new Uint8Array(await jpg.arrayBuffer()), canvas.width, canvas.height, title), `${file}.pdf`);
+    }, 'image/jpeg', 0.95);
+  }));
+
   window.__exportView = { render, viewRecords, makeGroups };
 })();

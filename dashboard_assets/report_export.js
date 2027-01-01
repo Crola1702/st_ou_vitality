@@ -426,6 +426,33 @@
     if (page) saveBlob(new Blob([renderGroupPage(page)], { type: 'application/pdf' }), pdfName(page));
   };
 
+  // One JPEG on a landscape A4 page (the Rebates charts).
+  window.imagePdf = function (jpeg, width, height, title) {
+    const W = 842, H = 595, M = 36;
+    const scale = Math.min((W - 2 * M) / width, (H - 2 * M) / height);
+    const w = width * scale, h = height * scale;
+    const content = `q ${f3(w)} 0 0 ${f3(h)} ${f3((W - w) / 2)} ${f3(H - M - h)} cm /Im0 Do Q`;
+    const latin1 = s => Uint8Array.from(s, c => c.charCodeAt(0) & 0xFF);
+    const objs = [
+      ['<< /Type /Catalog /Pages 2 0 R >>'],
+      ['<< /Type /Pages /Kids [3 0 R] /Count 1 >>'],
+      [`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${W} ${H}] /Resources << /XObject << /Im0 5 0 R >> >> /Contents 4 0 R >>`],
+      [`<< /Length ${content.length} >>\nstream\n${content}\nendstream`],
+      [`<< /Type /XObject /Subtype /Image /Width ${width} /Height ${height} /ColorSpace /DeviceRGB /BitsPerComponent 8 `
+        + `/Filter /DCTDecode /Length ${jpeg.length} >>\nstream\n`, jpeg, '\nendstream'],
+      [`<< /Title (${esc(toWinAnsi(title))}) /Producer (IEEE Student OU Vitality) >>`],
+    ];
+    const chunks = [], offsets = [];
+    let size = 0;
+    const add = part => { const bytes = typeof part === 'string' ? latin1(part) : part; chunks.push(bytes); size += bytes.length; };
+    add('%PDF-1.4\n%âãÏÓ\n');
+    objs.forEach((parts, i) => { offsets.push(size); [`${i + 1} 0 obj\n`, ...parts, '\nendobj\n'].forEach(add); });
+    const xref = size;
+    add(`xref\n0 ${objs.length + 1}\n0000000000 65535 f \n` + offsets.map(o => `${String(o).padStart(10, '0')} 00000 n \n`).join('')
+      + `trailer\n<< /Size ${objs.length + 1} /Root 1 0 R /Info 6 0 R >>\nstartxref\n${xref}\n%%EOF\n`);
+    return new Blob(chunks, { type: 'application/pdf' });
+  };
+
   window.makeZip = makeZip;  // also used by the .xlsx export
 
   window.downloadAllPdfs = async function (zipName, button) {

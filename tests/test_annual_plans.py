@@ -87,17 +87,18 @@ class RebatesTest(unittest.TestCase):
         with mock.patch.object(gvr, "VITALITY_YEAR", 2027):
             self.assertEqual([gvr.events_start_year(date(2027, m, 1)) for m in (1, 6, 11)], [2026, 2027, 2027])
 
-    def test_each_requirement_is_needed(self):
+    def test_each_requirement_is_needed_but_only_members_make_it_eligible(self):
         ok = (12, 4, True, True, "Submitted, not signed")
-        self.assertTrue(gvr.evaluate_rebate(*ok)["eligible"])
+        self.assertTrue(gvr.evaluate_rebate(*ok)["complete"])
         for i, bad in enumerate((11, 3, False, False, "Not submitted")):
             result = gvr.evaluate_rebate(*ok[:i], bad, *ok[i + 1:])
-            self.assertEqual((result["requirements_met"], result["eligible"]), (3, False))
+            self.assertEqual((result["requirements_met"], result["complete"], result["eligible"]), (3, False, i != 0))
 
     def test_december_members_january_events_then_frozen(self):
         rows = self.update(2026, 12, 31)[2027]
         self.assertEqual(set(rows), {"STB1", "STB2"})  # branches only
-        self.assertEqual((rows["STB1"]["Events"], rows["STB1"]["Eligible"], rows["STB2"]["Eligible"]), ("4", "Yes", "No"))
+        self.assertEqual((rows["STB1"]["Events"], rows["STB1"]["Requirements Met"], rows["STB2"]["Requirements Met"]), ("4", "4/4", "3/4"))
+        self.assertEqual({row["Eligible"] for row in rows.values()}, {"Yes"})  # both had 12 members
         one = self.units["STB1"]
         one.member_count, one.events_by_year = 2, {2026: [5, 0]}  # a late report arrives
         row = self.update(2027, 1, 20)[2027]["STB1"]
@@ -139,12 +140,18 @@ class RebatesTest(unittest.TestCase):
         self.assertEqual(set(self.update(2027, 1, 2)), {2027})
 
     def test_quick_wins_list_branches_missing_one(self):
-        rebates = self.update(2026, 12, 31)  # STB1 eligible, STB2 only lacks the plan
+        # STB1 is complete, STB2 only lacks the plan, STB4 only lacks members so it isn't eligible
+        self.units["STB4"] = gvr.OU("Four", "STB4", "Student Branch", "U4", 11)
+        self.units["STB4"].officers = {"Chair", "Counselor"}
+        self.units["STB4"].events_by_year, self.units["STB4"].annual_plan = {2026: [4, 0]}, "Submitted, not signed"
+        rebates = self.update(2026, 12, 31)
+        self.assertEqual((rebates[2027]["STB4"]["Requirements Met"], rebates[2027]["STB4"]["Eligible"]), ("3/4", "No"))
         t = self.tmp
         gvr.build_dashboard(list(self.units.values()), t / "d.html", t / "e", t / "h", t / "s", t / "g", t / "p", rebates=rebates)
         panel = (t / "d.html").read_text(encoding="utf-8").split('id="tab-rebate-wins-2027"')[1].split('id="tab-by-group"')[0]
         self.assertIn('data-spoid="stb2"', panel)
         self.assertNotIn('data-spoid="stb1"', panel)
+        self.assertNotIn('data-spoid="stb4"', panel)
         self.assertIn("Submit the 2027 Annual Plan", panel)
 
     def test_tab(self):
@@ -156,6 +163,18 @@ class RebatesTest(unittest.TestCase):
             self.assertEqual("Submitted, signed by Chair" in page, bool(rebates))
             self.assertEqual('id="rebate-popup"' in page, bool(rebates))
             self.assertNotIn("rebates-2028", page)
+
+    def test_rebate_status_wording(self):
+        self.units["STB2"].events_by_year = {2026: [1, 0]}
+        self.units["STB4"] = gvr.OU("Four", "STB4", "Student Branch", "U4", 11)
+        rebates = self.update(2026, 12, 31)
+        t = self.tmp
+        gvr.build_dashboard(list(self.units.values()), t / "d.html", t / "e", t / "h", t / "s", t / "g", t / "p", rebates=rebates)
+        panel = (t / "d.html").read_text(encoding="utf-8").split('id="tab-rebates-2027"')[1].split('id="tab-rebate-wins-2027"')[0]
+        for text in ("2026 Members", "Requirements complete · 4/4", "Eligible · 2/4",
+                     "Needs 3 more events held in 2026, 2027 Annual Plan", "Not eligible · 11 of 12 members"):
+            self.assertIn(text, panel)
+        self.assertEqual([panel.count(f'data-rebate="{s}"') for s in ("complete", "missing", "ineligible")], [1, 1, 1])
 
     def test_tab_uses_the_stored_members_and_officers(self):
         rebates = self.update(2026, 12, 31)
