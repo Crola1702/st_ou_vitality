@@ -1,0 +1,1681 @@
+Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members Met,Events Met,Officers Status,Overall Vitality
+2026-09-21,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-09-21,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-09-21,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-09-21,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-09-21,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Not Met,Not Met
+2026-09-21,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-09-21,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-09-21,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-09-21,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-09-21,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-09-21,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,38,2,Yes,No,Met,Not Met
+2026-09-21,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-09-21,STB13251,Student Branch,National University of Entre Rios,,0,0,No,No,Not Met,Not Met
+2026-09-21,STB63731,Student Branch,National University of Rio Cuarto,,5,0,No,No,Not Met,Not Met
+2026-09-21,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-09-21,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-09-21,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-09-21,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-09-21,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-09-21,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-09-21,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-09-21,STB65051,Student Branch,Universidad Nacional de Catamarca,,1,0,No,No,Not Met,Not Met
+2026-09-21,STB28491,Student Branch,Universidad Nacional de Cordoba,,27,2,Yes,No,Met,Not Met
+2026-09-21,STB64623,Student Branch,Universidad Nacional de General San Martin,,3,0,No,No,Not Met,Not Met
+2026-09-21,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-09-21,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,24,3,Yes,Yes,Met,Met
+2026-09-21,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-09-21,STB13291,Student Branch,Universidad Nacional de San Juan,,19,3,Yes,Yes,Met,Met
+2026-09-21,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,5,0,No,No,Partial,Not Met
+2026-09-21,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,1,1,No,No,Met,Not Met
+2026-09-21,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,2,Yes,No,Met,Not Met
+2026-09-21,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-09-21,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-09-21,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,12,2,Yes,No,Met,Not Met
+2026-09-21,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-09-21,STB00231,Student Branch,Universidad de Buenos Aires,,34,2,Yes,No,Met,Not Met
+2026-09-21,STB08261,Student Branch,University of Palermo,,6,0,No,No,Not Met,Not Met
+2026-09-21,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-09-21,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,1,0,No,No,Not Met,Not Met
+2026-09-21,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-09-21,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-09-21,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-09-21,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,9,3,Yes,Yes,Met,Met
+2026-09-21,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-09-21,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-09-21,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-09-21,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,3,0,No,No,Not Met,Not Met
+2026-09-21,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,1,0,No,No,Not Met,Not Met
+2026-09-21,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,2,0,No,No,Not Met,Not Met
+2026-09-21,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,17,2,Yes,No,Met,Not Met
+2026-09-21,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-09-21,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-09-21,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,3,0,No,No,Not Met,Not Met
+2026-09-21,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,1,0,No,No,Not Met,Not Met
+2026-09-21,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,7,2,Yes,No,Met,Not Met
+2026-09-21,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-09-21,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-09-21,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-10-30,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-10-30,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-10-30,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-10-30,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,67,2,Yes,No,Met,Not Met
+2026-10-30,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-10-30,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-10-30,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-10-30,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-10-30,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-10-30,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-10-30,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-10-30,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-10-30,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-10-30,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-10-30,STB65051,Student Branch,Universidad Nacional de Catamarca,,1,0,No,No,Not Met,Not Met
+2026-10-30,STB28491,Student Branch,Universidad Nacional de Cordoba,,33,2,Yes,No,Met,Not Met
+2026-10-30,STB64623,Student Branch,Universidad Nacional de General San Martin,,3,0,No,No,Not Met,Not Met
+2026-10-30,STB02551,Student Branch,Universidad Nacional de La Plata,,11,0,No,No,Not Met,Not Met
+2026-10-30,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,25,3,Yes,Yes,Met,Met
+2026-10-30,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-10-30,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-10-30,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-10-30,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-10-30,STB04881,Student Branch,Universidad Nacional de Tucuman,,18,3,Yes,Yes,Met,Met
+2026-10-30,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-10-30,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-10-30,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,14,2,Yes,No,Met,Not Met
+2026-10-30,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-10-30,STB00231,Student Branch,Universidad de Buenos Aires,,53,2,Yes,No,Met,Not Met
+2026-10-30,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-10-30,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-10-30,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,0,No,No,Not Met,Not Met
+2026-10-30,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-10-30,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-10-30,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,2,0,No,No,Not Met,Not Met
+2026-10-30,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-10-30,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-10-30,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-10-30,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-10-30,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-10-30,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-10-30,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-10-30,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-10-30,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-10-30,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-10-30,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-10-30,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-10-30,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-10-30,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-10-30,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-10-30,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,6,1,Yes,No,Not Met,Not Met
+2026-10-30,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,1,0,No,No,Not Met,Not Met
+2026-10-30,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,9,3,Yes,Yes,Met,Met
+2026-10-30,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-10-30,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-10-30,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-04,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-04,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-04,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-04,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,67,2,Yes,No,Met,Not Met
+2026-11-04,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-04,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-04,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-04,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-04,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-04,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-04,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-04,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-04,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-04,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-04,STB65051,Student Branch,Universidad Nacional de Catamarca,,1,0,No,No,Not Met,Not Met
+2026-11-04,STB28491,Student Branch,Universidad Nacional de Cordoba,,33,2,Yes,No,Met,Not Met
+2026-11-04,STB64623,Student Branch,Universidad Nacional de General San Martin,,3,0,No,No,Not Met,Not Met
+2026-11-04,STB02551,Student Branch,Universidad Nacional de La Plata,,11,0,No,No,Not Met,Not Met
+2026-11-04,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,25,3,Yes,Yes,Met,Met
+2026-11-04,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-04,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-04,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-04,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-04,STB04881,Student Branch,Universidad Nacional de Tucuman,,18,3,Yes,Yes,Met,Met
+2026-11-04,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-04,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-04,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,14,2,Yes,No,Met,Not Met
+2026-11-04,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-04,STB00231,Student Branch,Universidad de Buenos Aires,,53,2,Yes,No,Met,Not Met
+2026-11-04,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-04,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-04,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-04,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-04,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-04,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,2,0,No,No,Not Met,Not Met
+2026-11-04,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-04,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-04,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-04,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-04,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-04,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-04,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-04,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-04,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-04,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-04,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-04,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-04,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-04,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-04,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-04,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,6,1,Yes,No,Not Met,Not Met
+2026-11-04,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,1,0,No,No,Not Met,Not Met
+2026-11-04,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,9,3,Yes,Yes,Met,Met
+2026-11-04,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-04,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-04,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-05,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-05,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-05,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-05,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-05,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-05,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-05,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-05,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-05,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-05,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-05,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,67,2,Yes,No,Met,Not Met
+2026-11-05,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-05,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-05,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-05,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-05,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-05,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-05,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-05,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-05,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-05,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-05,STB65051,Student Branch,Universidad Nacional de Catamarca,,1,0,No,No,Not Met,Not Met
+2026-11-05,STB28491,Student Branch,Universidad Nacional de Cordoba,,33,2,Yes,No,Met,Not Met
+2026-11-05,STB64623,Student Branch,Universidad Nacional de General San Martin,,3,0,No,No,Not Met,Not Met
+2026-11-05,STB02551,Student Branch,Universidad Nacional de La Plata,,11,0,No,No,Not Met,Not Met
+2026-11-05,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,25,3,Yes,Yes,Met,Met
+2026-11-05,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-05,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-05,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-05,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-05,STB04881,Student Branch,Universidad Nacional de Tucuman,,18,3,Yes,Yes,Met,Met
+2026-11-05,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-05,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-05,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,14,2,Yes,No,Met,Not Met
+2026-11-05,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-05,STB00231,Student Branch,Universidad de Buenos Aires,,53,2,Yes,No,Met,Not Met
+2026-11-05,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-05,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-05,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-05,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-05,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-05,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,2,0,No,No,Not Met,Not Met
+2026-11-05,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-05,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-05,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-05,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-05,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-05,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-05,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-05,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-05,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-05,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-05,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-05,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-05,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-05,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-05,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-05,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,6,1,Yes,No,Not Met,Not Met
+2026-11-05,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,1,0,No,No,Not Met,Not Met
+2026-11-05,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,9,3,Yes,Yes,Met,Met
+2026-11-05,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-05,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-05,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-06,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-06,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-06,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-06,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-06,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-06,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-06,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-06,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-06,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-06,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-06,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,67,2,Yes,No,Met,Not Met
+2026-11-06,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-06,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-06,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-06,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-06,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-06,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-06,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-06,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-06,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-06,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-06,STB65051,Student Branch,Universidad Nacional de Catamarca,,1,0,No,No,Not Met,Not Met
+2026-11-06,STB28491,Student Branch,Universidad Nacional de Cordoba,,32,2,Yes,No,Met,Not Met
+2026-11-06,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-06,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-06,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-11-06,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-06,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-06,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-06,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-06,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-06,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-06,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-06,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,19,2,Yes,No,Met,Not Met
+2026-11-06,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-06,STB00231,Student Branch,Universidad de Buenos Aires,,54,2,Yes,No,Met,Not Met
+2026-11-06,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-06,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-06,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-06,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-06,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-06,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,3,0,No,No,Not Met,Not Met
+2026-11-06,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-06,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-06,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-06,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-06,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-06,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-06,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-06,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-06,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-06,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-06,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-06,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-06,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-06,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-06,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-06,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,9,1,Yes,No,Not Met,Not Met
+2026-11-06,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-06,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-06,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-06,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-06,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-08,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-08,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-08,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-08,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-08,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-08,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-08,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-08,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-08,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-08,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-08,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,67,2,Yes,No,Met,Not Met
+2026-11-08,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-08,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-08,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-08,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-08,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-08,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-08,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-08,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-08,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-08,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-08,STB65051,Student Branch,Universidad Nacional de Catamarca,,1,0,No,No,Not Met,Not Met
+2026-11-08,STB28491,Student Branch,Universidad Nacional de Cordoba,,32,2,Yes,No,Met,Not Met
+2026-11-08,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-08,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-08,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-11-08,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-08,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-08,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-08,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-08,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-08,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-08,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-08,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,20,2,Yes,No,Met,Not Met
+2026-11-08,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-08,STB00231,Student Branch,Universidad de Buenos Aires,,54,2,Yes,No,Met,Not Met
+2026-11-08,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-08,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-08,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-08,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-08,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-08,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,3,0,No,No,Not Met,Not Met
+2026-11-08,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-08,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-08,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-08,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-08,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-08,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-08,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-08,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-08,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-08,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-08,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-08,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-08,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-08,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-08,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-08,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,9,2,Yes,No,Met,Not Met
+2026-11-08,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-08,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-08,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-08,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-08,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-11,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-11,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-11,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-11,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-11,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-11,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-11,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-11,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-11,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-11,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-11,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,67,2,Yes,No,Met,Not Met
+2026-11-11,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-11,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-11,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-11,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-11,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-11,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-11,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-11,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-11,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-11,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-11,STB65051,Student Branch,Universidad Nacional de Catamarca,,1,0,No,No,Not Met,Not Met
+2026-11-11,STB28491,Student Branch,Universidad Nacional de Cordoba,,32,2,Yes,No,Met,Not Met
+2026-11-11,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-11,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-11,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-11-11,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-11,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-11,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-11,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-11,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-11,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-11,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-11,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,20,2,Yes,No,Met,Not Met
+2026-11-11,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-11,STB00231,Student Branch,Universidad de Buenos Aires,,54,3,Yes,Yes,Met,Met
+2026-11-11,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-11,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-11,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-11,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-11,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-11,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,3,0,No,No,Not Met,Not Met
+2026-11-11,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-11,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-11,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-11,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-11,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-11,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-11,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-11,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-11,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-11,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-11,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-11,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-11,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-11,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-11,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-11,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,9,2,Yes,No,Met,Not Met
+2026-11-11,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-11,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-11,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-11,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-11,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-13,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-13,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-13,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-13,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-13,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-13,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-13,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-13,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-13,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-13,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-13,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,67,2,Yes,No,Met,Not Met
+2026-11-13,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-13,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-13,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-13,STB40000286,Student Branch,National University of the Northeast-Argentina,,39,1,Yes,No,Not Met,Not Met
+2026-11-13,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-13,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-13,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-13,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-13,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-13,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-13,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-13,STB65051,Student Branch,Universidad Nacional de Catamarca,,1,0,No,No,Not Met,Not Met
+2026-11-13,STB28491,Student Branch,Universidad Nacional de Cordoba,,32,2,Yes,No,Met,Not Met
+2026-11-13,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-13,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-13,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-11-13,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-13,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-13,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-13,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-13,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-13,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-13,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-13,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,20,2,Yes,No,Met,Not Met
+2026-11-13,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-13,STB00231,Student Branch,Universidad de Buenos Aires,,54,3,Yes,Yes,Met,Met
+2026-11-13,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-13,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-13,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,1,No,No,Met,Not Met
+2026-11-13,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-13,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-13,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,3,0,No,No,Not Met,Not Met
+2026-11-13,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-13,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-13,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-13,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-13,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-13,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-13,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-13,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-13,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-13,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-13,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-13,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-13,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-13,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-13,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-13,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,9,2,Yes,No,Met,Not Met
+2026-11-13,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-13,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-13,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-13,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-13,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-17,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-17,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-17,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-17,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-17,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-17,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-17,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-17,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-17,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-17,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-17,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,68,3,Yes,Yes,Met,Met
+2026-11-17,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-17,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-17,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-17,STB40000286,Student Branch,National University of the Northeast-Argentina,,39,2,Yes,No,Met,Not Met
+2026-11-17,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-17,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-17,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-17,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-17,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-17,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-17,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-17,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-11-17,STB28491,Student Branch,Universidad Nacional de Cordoba,,32,2,Yes,No,Met,Not Met
+2026-11-17,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-17,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-17,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-11-17,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-17,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-17,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-17,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-17,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-17,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-17,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-17,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,21,2,Yes,No,Met,Not Met
+2026-11-17,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-17,STB00231,Student Branch,Universidad de Buenos Aires,,55,3,Yes,Yes,Met,Met
+2026-11-17,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-17,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-17,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,1,No,No,Met,Not Met
+2026-11-17,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-17,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-17,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,3,0,No,No,Not Met,Not Met
+2026-11-17,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-17,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-17,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-17,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-17,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-17,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-17,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-17,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-17,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-17,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-17,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-17,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-17,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-17,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-17,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-17,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,9,2,Yes,No,Met,Not Met
+2026-11-17,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-17,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-17,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-17,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-17,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-18,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-18,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-18,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-18,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-18,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-18,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-18,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-18,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-18,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-18,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-18,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,68,3,Yes,Yes,Met,Met
+2026-11-18,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-18,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-18,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-18,STB40000286,Student Branch,National University of the Northeast-Argentina,,39,2,Yes,No,Met,Not Met
+2026-11-18,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-18,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-18,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-18,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-18,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-18,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-18,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-18,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-11-18,STB28491,Student Branch,Universidad Nacional de Cordoba,,32,2,Yes,No,Met,Not Met
+2026-11-18,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-18,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-18,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-11-18,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-18,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-18,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-18,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-18,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-18,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-18,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-18,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,22,2,Yes,No,Met,Not Met
+2026-11-18,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-18,STB00231,Student Branch,Universidad de Buenos Aires,,55,3,Yes,Yes,Met,Met
+2026-11-18,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-18,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-18,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,1,No,No,Met,Not Met
+2026-11-18,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-18,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-18,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,4,0,No,No,Not Met,Not Met
+2026-11-18,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-18,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-18,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-18,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-18,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-18,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-18,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-18,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-18,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-18,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-18,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-18,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-18,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-18,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-18,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-18,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,9,2,Yes,No,Met,Not Met
+2026-11-18,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-18,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-18,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-18,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-18,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-22,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-22,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-22,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-22,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-22,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-22,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-22,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-22,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-22,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-22,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-22,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,68,3,Yes,Yes,Met,Met
+2026-11-22,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-22,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-22,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-22,STB40000286,Student Branch,National University of the Northeast-Argentina,,39,2,Yes,No,Met,Not Met
+2026-11-22,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-22,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-22,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-22,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-22,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-22,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-22,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-22,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-11-22,STB28491,Student Branch,Universidad Nacional de Cordoba,,32,2,Yes,No,Met,Not Met
+2026-11-22,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-22,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-22,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-11-22,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-22,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-22,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-22,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-22,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-22,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-22,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-22,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,24,2,Yes,No,Met,Not Met
+2026-11-22,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-22,STB00231,Student Branch,Universidad de Buenos Aires,,56,3,Yes,Yes,Met,Met
+2026-11-22,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-22,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-22,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,1,No,No,Met,Not Met
+2026-11-22,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-22,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-22,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,4,0,No,No,Not Met,Not Met
+2026-11-22,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-22,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-22,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-22,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-22,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-22,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-22,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-22,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-22,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-22,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-22,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-22,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-22,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-22,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-22,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-22,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,9,2,Yes,No,Met,Not Met
+2026-11-22,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-22,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-22,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-22,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-22,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-23,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-23,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-23,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-23,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-23,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-23,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-23,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-23,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-23,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-23,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-23,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,68,3,Yes,Yes,Met,Met
+2026-11-23,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-23,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-23,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-23,STB40000286,Student Branch,National University of the Northeast-Argentina,,39,2,Yes,No,Met,Not Met
+2026-11-23,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-23,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-23,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-23,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-23,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-23,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-23,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-23,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-11-23,STB28491,Student Branch,Universidad Nacional de Cordoba,,32,2,Yes,No,Met,Not Met
+2026-11-23,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-23,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-23,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-11-23,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-23,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-23,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-23,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-23,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-23,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-23,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-23,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,24,2,Yes,No,Met,Not Met
+2026-11-23,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-23,STB00231,Student Branch,Universidad de Buenos Aires,,56,3,Yes,Yes,Met,Met
+2026-11-23,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-23,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-23,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,1,No,No,Met,Not Met
+2026-11-23,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-23,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-23,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,4,0,No,No,Not Met,Not Met
+2026-11-23,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-23,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-23,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-23,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-23,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-23,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-23,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-23,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-23,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-23,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-23,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-23,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-23,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-23,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-23,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-23,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,9,2,Yes,No,Met,Not Met
+2026-11-23,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-23,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-23,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-23,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-23,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-24,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-24,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-24,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-24,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-24,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-24,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-24,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-24,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-24,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-24,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-24,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,68,3,Yes,Yes,Met,Met
+2026-11-24,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-24,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-24,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-24,STB40000286,Student Branch,National University of the Northeast-Argentina,,40,2,Yes,No,Met,Not Met
+2026-11-24,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-24,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-24,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-24,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-24,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-24,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-24,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-24,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-11-24,STB28491,Student Branch,Universidad Nacional de Cordoba,,33,2,Yes,No,Met,Not Met
+2026-11-24,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-24,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-24,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-11-24,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-24,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-24,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-24,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-24,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-24,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-24,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-24,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,25,2,Yes,No,Met,Not Met
+2026-11-24,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-24,STB00231,Student Branch,Universidad de Buenos Aires,,56,3,Yes,Yes,Met,Met
+2026-11-24,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-24,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-24,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,1,No,No,Met,Not Met
+2026-11-24,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-24,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-24,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,4,0,No,No,Not Met,Not Met
+2026-11-24,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-24,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-24,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-24,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-24,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-24,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-24,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-24,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-24,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-24,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-24,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-24,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-24,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-24,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-24,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-24,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,9,2,Yes,No,Met,Not Met
+2026-11-24,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-24,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-24,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-24,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-24,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-25,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-25,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-25,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-25,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-25,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-25,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-25,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-25,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-25,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-25,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-25,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,68,3,Yes,Yes,Met,Met
+2026-11-25,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-25,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-25,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-25,STB40000286,Student Branch,National University of the Northeast-Argentina,,40,2,Yes,No,Met,Not Met
+2026-11-25,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-25,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-25,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-25,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-25,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-25,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-25,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-25,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-11-25,STB28491,Student Branch,Universidad Nacional de Cordoba,,33,2,Yes,No,Met,Not Met
+2026-11-25,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-25,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-25,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-11-25,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-25,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-25,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-25,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-25,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-25,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-25,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-25,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,25,2,Yes,No,Met,Not Met
+2026-11-25,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-25,STB00231,Student Branch,Universidad de Buenos Aires,,57,3,Yes,Yes,Met,Met
+2026-11-25,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-25,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-25,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,1,No,No,Met,Not Met
+2026-11-25,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-25,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-25,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,4,0,No,No,Not Met,Not Met
+2026-11-25,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-25,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-25,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-25,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-25,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-25,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-25,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-25,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-25,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-25,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-25,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-25,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-25,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-25,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-25,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-25,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,10,2,Yes,No,Met,Not Met
+2026-11-25,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-25,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-25,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-25,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-25,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-26,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-26,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-26,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-26,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-26,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-26,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-26,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-26,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-26,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-26,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-26,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,68,3,Yes,Yes,Met,Met
+2026-11-26,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-26,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-26,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-26,STB40000286,Student Branch,National University of the Northeast-Argentina,,40,2,Yes,No,Met,Not Met
+2026-11-26,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-26,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-26,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-26,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-26,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-26,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-26,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-26,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-11-26,STB28491,Student Branch,Universidad Nacional de Cordoba,,33,2,Yes,No,Met,Not Met
+2026-11-26,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-26,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-26,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-11-26,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-26,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-26,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-26,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-26,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-26,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-26,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-26,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,25,2,Yes,No,Met,Not Met
+2026-11-26,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-26,STB00231,Student Branch,Universidad de Buenos Aires,,57,3,Yes,Yes,Met,Met
+2026-11-26,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-26,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-26,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,1,No,No,Met,Not Met
+2026-11-26,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-26,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-26,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,4,0,No,No,Not Met,Not Met
+2026-11-26,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-26,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-26,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-26,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-26,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-26,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-26,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-26,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-26,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-26,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-26,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-26,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-26,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-26,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-26,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-26,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,10,2,Yes,No,Met,Not Met
+2026-11-26,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-26,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-26,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-26,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-26,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-27,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-27,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-27,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-27,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-27,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-27,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-27,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-27,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-27,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-27,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-27,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,68,3,Yes,Yes,Met,Met
+2026-11-27,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-27,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-27,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-27,STB40000286,Student Branch,National University of the Northeast-Argentina,,40,2,Yes,No,Met,Not Met
+2026-11-27,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-27,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-27,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-27,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-27,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-27,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-27,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-27,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-11-27,STB28491,Student Branch,Universidad Nacional de Cordoba,,33,2,Yes,No,Met,Not Met
+2026-11-27,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-27,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-27,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-11-27,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-27,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-27,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-27,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-27,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-27,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-27,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-27,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,25,2,Yes,No,Met,Not Met
+2026-11-27,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-27,STB00231,Student Branch,Universidad de Buenos Aires,,57,3,Yes,Yes,Met,Met
+2026-11-27,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-27,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-27,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,1,No,No,Met,Not Met
+2026-11-27,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-27,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-27,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,4,0,No,No,Not Met,Not Met
+2026-11-27,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-27,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-27,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-27,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-27,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-27,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-27,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-27,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-27,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-27,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-27,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-27,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-27,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-27,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-27,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-27,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,10,2,Yes,No,Met,Not Met
+2026-11-27,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-27,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-27,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-27,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-27,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-11-30,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-11-30,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-11-30,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,14,3,Yes,Yes,Met,Met
+2026-11-30,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,2,1,No,Yes,Not Met,Not Met
+2026-11-30,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-11-30,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-11-30,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,2,0,No,No,Not Met,Not Met
+2026-11-30,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,7,1,No,No,Met,Not Met
+2026-11-30,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-11-30,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-11-30,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,68,3,Yes,Yes,Met,Met
+2026-11-30,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-11-30,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-11-30,STB63731,Student Branch,National University of Rio Cuarto,,7,0,No,No,Not Met,Not Met
+2026-11-30,STB40000286,Student Branch,National University of the Northeast-Argentina,,40,2,Yes,No,Met,Not Met
+2026-11-30,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-11-30,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-11-30,STB07391,Student Branch,Univ Nac del Noroeste de Provincia de Buenos Aires,,0,0,No,No,Not Met,Not Met
+2026-11-30,STB60091,Student Branch,Univ Nacional de la Patagonia San Juan Bosco,,0,0,No,No,Not Met,Not Met
+2026-11-30,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-11-30,STB14004,Student Branch,Universidad Catolica de Santiago del Estero,,0,0,No,No,Not Met,Not Met
+2026-11-30,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-11-30,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-11-30,STB28491,Student Branch,Universidad Nacional de Cordoba,,33,2,Yes,No,Met,Not Met
+2026-11-30,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-11-30,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-11-30,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,27,3,Yes,Yes,Met,Met
+2026-11-30,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-11-30,STB13291,Student Branch,Universidad Nacional de San Juan,,20,3,Yes,Yes,Met,Met
+2026-11-30,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-11-30,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-11-30,STB04881,Student Branch,Universidad Nacional de Tucuman,,19,3,Yes,Yes,Met,Met
+2026-11-30,STB06361,Student Branch,Universidad Nacional del Sur,,22,2,Yes,No,Met,Not Met
+2026-11-30,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,24,2,Yes,No,Met,Not Met
+2026-11-30,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,25,2,Yes,No,Met,Not Met
+2026-11-30,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-11-30,STB00231,Student Branch,Universidad de Buenos Aires,,57,3,Yes,Yes,Met,Met
+2026-11-30,STB08261,Student Branch,University of Palermo,,7,0,No,No,Not Met,Not Met
+2026-11-30,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-30,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,1,No,No,Met,Not Met
+2026-11-30,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-11-30,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-11-30,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,4,0,No,No,Not Met,Not Met
+2026-11-30,SBC05911D,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,PE31,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC05911E,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,RA24,2,0,No,No,Not Met,Not Met
+2026-11-30,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-11-30,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,17,2,Yes,No,Met,Not Met
+2026-11-30,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,2,Yes,Yes,Not Met,Not Met
+2026-11-30,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-11-30,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-11-30,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-11-30,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-11-30,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-11-30,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,16,2,Yes,No,Met,Not Met
+2026-11-30,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-11-30,SBC06361B,Student Branch Chapter,Universidad Nacional del Sur,PE31,0,0,No,No,Partial,Not Met
+2026-11-30,SBC06361A,Student Branch Chapter,Universidad Nacional del Sur,SP01,0,0,No,No,Partial,Not Met
+2026-11-30,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-11-30,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,2,0,No,No,Not Met,Not Met
+2026-11-30,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,10,2,Yes,No,Met,Not Met
+2026-11-30,SBC00321B,Student Branch Chapter,Universidad de Buenos Aires,CAS04,2,0,No,No,Not Met,Not Met
+2026-11-30,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-11-30,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,8,3,Yes,Yes,Met,Met
+2026-11-30,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,8,2,Yes,No,Met,Not Met
+2026-11-30,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-12-03,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-12-03,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-12-03,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,13,3,Yes,Yes,Met,Met
+2026-12-03,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,1,1,No,Yes,Not Met,Not Met
+2026-12-03,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-12-03,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-12-03,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,1,0,No,No,Not Met,Not Met
+2026-12-03,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,2,1,No,No,Met,Not Met
+2026-12-03,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-12-03,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-12-03,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,66,3,Yes,Yes,Met,Met
+2026-12-03,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-12-03,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-12-03,STB63731,Student Branch,National University of Rio Cuarto,,6,0,No,No,Not Met,Not Met
+2026-12-03,STB40000286,Student Branch,National University of the Northeast-Argentina,,40,2,Yes,No,Met,Not Met
+2026-12-03,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-12-03,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-12-03,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-12-03,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-12-03,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-12-03,STB28491,Student Branch,Universidad Nacional de Cordoba,,28,2,Yes,No,Met,Not Met
+2026-12-03,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-12-03,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-12-03,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,25,3,Yes,Yes,Met,Met
+2026-12-03,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-12-03,STB13291,Student Branch,Universidad Nacional de San Juan,,19,3,Yes,Yes,Met,Met
+2026-12-03,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-12-03,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-12-03,STB04881,Student Branch,Universidad Nacional de Tucuman,,17,3,Yes,Yes,Met,Met
+2026-12-03,STB06361,Student Branch,Universidad Nacional del Sur,,16,2,Yes,No,Met,Not Met
+2026-12-03,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,22,2,Yes,No,Met,Not Met
+2026-12-03,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,23,1,Yes,No,Partial,Not Met
+2026-12-03,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-12-03,STB00231,Student Branch,Universidad de Buenos Aires,,52,3,Yes,Yes,Met,Met
+2026-12-03,STB08261,Student Branch,University of Palermo,,6,0,No,No,Not Met,Not Met
+2026-12-03,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-12-03,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,1,No,No,Met,Not Met
+2026-12-03,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-12-03,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-12-03,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,4,0,No,No,Not Met,Not Met
+2026-12-03,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-12-03,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,16,2,Yes,No,Met,Not Met
+2026-12-03,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-03,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-12-03,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-12-03,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-12-03,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-12-03,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,11,2,Yes,No,Met,Not Met
+2026-12-03,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-12-03,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-12-03,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,1,0,No,No,Not Met,Not Met
+2026-12-03,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,10,2,Yes,No,Met,Not Met
+2026-12-03,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-12-03,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,7,3,Yes,Yes,Met,Met
+2026-12-03,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,7,2,Yes,No,Met,Not Met
+2026-12-03,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-12-06,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,2,2,No,Yes,Met,Not Met
+2026-12-06,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-12-06,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,13,3,Yes,Yes,Met,Met
+2026-12-06,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,1,1,No,Yes,Not Met,Not Met
+2026-12-06,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-12-06,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-12-06,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,1,0,No,No,Not Met,Not Met
+2026-12-06,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,2,1,No,No,Met,Not Met
+2026-12-06,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-12-06,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-12-06,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,66,3,Yes,Yes,Met,Met
+2026-12-06,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-12-06,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-12-06,STB63731,Student Branch,National University of Rio Cuarto,,6,0,No,No,Not Met,Not Met
+2026-12-06,STB40000286,Student Branch,National University of the Northeast-Argentina,,40,2,Yes,No,Met,Not Met
+2026-12-06,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-12-06,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-12-06,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-12-06,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-12-06,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-12-06,STB28491,Student Branch,Universidad Nacional de Cordoba,,28,2,Yes,No,Met,Not Met
+2026-12-06,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-12-06,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-12-06,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,25,3,Yes,Yes,Met,Met
+2026-12-06,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-12-06,STB13291,Student Branch,Universidad Nacional de San Juan,,19,3,Yes,Yes,Met,Met
+2026-12-06,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,0,No,No,Partial,Not Met
+2026-12-06,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-12-06,STB04881,Student Branch,Universidad Nacional de Tucuman,,17,3,Yes,Yes,Met,Met
+2026-12-06,STB06361,Student Branch,Universidad Nacional del Sur,,16,2,Yes,No,Met,Not Met
+2026-12-06,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,22,2,Yes,No,Met,Not Met
+2026-12-06,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,23,1,Yes,No,Partial,Not Met
+2026-12-06,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-12-06,STB00231,Student Branch,Universidad de Buenos Aires,,52,3,Yes,Yes,Met,Met
+2026-12-06,STB08261,Student Branch,University of Palermo,,6,0,No,No,Not Met,Not Met
+2026-12-06,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-12-06,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,1,1,No,No,Met,Not Met
+2026-12-06,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-12-06,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-12-06,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,4,0,No,No,Not Met,Not Met
+2026-12-06,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-12-06,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,16,2,Yes,No,Met,Not Met
+2026-12-06,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-06,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,0,No,No,Partial,Not Met
+2026-12-06,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-12-06,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-12-06,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-12-06,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,11,2,Yes,No,Met,Not Met
+2026-12-06,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-12-06,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-12-06,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,1,0,No,No,Not Met,Not Met
+2026-12-06,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,11,2,Yes,No,Met,Not Met
+2026-12-06,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-12-06,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,7,3,Yes,Yes,Met,Met
+2026-12-06,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,7,2,Yes,No,Met,Not Met
+2026-12-06,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-12-16,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,3,2,No,Yes,Met,Not Met
+2026-12-16,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-12-16,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,13,3,Yes,Yes,Met,Met
+2026-12-16,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,1,1,No,Yes,Not Met,Not Met
+2026-12-16,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-12-16,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-12-16,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,1,0,No,No,Not Met,Not Met
+2026-12-16,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,2,1,No,No,Met,Not Met
+2026-12-16,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-12-16,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-12-16,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,71,3,Yes,Yes,Met,Met
+2026-12-16,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-12-16,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-12-16,STB63731,Student Branch,National University of Rio Cuarto,,6,0,No,No,Not Met,Not Met
+2026-12-16,STB40000286,Student Branch,National University of the Northeast-Argentina,,40,2,Yes,No,Met,Not Met
+2026-12-16,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-12-16,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-12-16,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-12-16,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-12-16,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-12-16,STB28491,Student Branch,Universidad Nacional de Cordoba,,28,2,Yes,No,Met,Not Met
+2026-12-16,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-12-16,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-12-16,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-12-16,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-12-16,STB13291,Student Branch,Universidad Nacional de San Juan,,19,3,Yes,Yes,Met,Met
+2026-12-16,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,1,No,No,Met,Not Met
+2026-12-16,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-12-16,STB04881,Student Branch,Universidad Nacional de Tucuman,,17,3,Yes,Yes,Met,Met
+2026-12-16,STB06361,Student Branch,Universidad Nacional del Sur,,16,2,Yes,No,Met,Not Met
+2026-12-16,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,22,2,Yes,No,Met,Not Met
+2026-12-16,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,23,1,Yes,No,Partial,Not Met
+2026-12-16,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-12-16,STB00231,Student Branch,Universidad de Buenos Aires,,52,3,Yes,Yes,Met,Met
+2026-12-16,STB08261,Student Branch,University of Palermo,,6,0,No,No,Not Met,Not Met
+2026-12-16,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-12-16,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,5,1,No,No,Met,Not Met
+2026-12-16,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-12-16,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-12-16,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,5,0,No,No,Not Met,Not Met
+2026-12-16,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-12-16,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,16,3,Yes,Yes,Met,Met
+2026-12-16,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-16,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,1,No,No,Met,Not Met
+2026-12-16,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-12-16,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-12-16,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-12-16,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,11,2,Yes,No,Met,Not Met
+2026-12-16,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-12-16,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-12-16,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,1,0,No,No,Not Met,Not Met
+2026-12-16,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,11,2,Yes,No,Met,Not Met
+2026-12-16,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-12-16,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,7,3,Yes,Yes,Met,Met
+2026-12-16,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,7,2,Yes,No,Met,Not Met
+2026-12-16,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-12-17,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,3,2,No,Yes,Met,Not Met
+2026-12-17,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-12-17,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,13,3,Yes,Yes,Met,Met
+2026-12-17,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,1,1,No,Yes,Not Met,Not Met
+2026-12-17,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-12-17,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,1,No,No,Met,Not Met
+2026-12-17,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,1,0,No,No,Not Met,Not Met
+2026-12-17,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,2,1,No,No,Met,Not Met
+2026-12-17,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-12-17,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-12-17,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,71,3,Yes,Yes,Met,Met
+2026-12-17,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-12-17,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-12-17,STB63731,Student Branch,National University of Rio Cuarto,,6,0,No,No,Not Met,Not Met
+2026-12-17,STB40000286,Student Branch,National University of the Northeast-Argentina,,40,2,Yes,No,Met,Not Met
+2026-12-17,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-12-17,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-12-17,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-12-17,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-12-17,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-12-17,STB28491,Student Branch,Universidad Nacional de Cordoba,,28,2,Yes,No,Met,Not Met
+2026-12-17,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-12-17,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-12-17,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-12-17,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-12-17,STB13291,Student Branch,Universidad Nacional de San Juan,,19,3,Yes,Yes,Met,Met
+2026-12-17,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,1,No,No,Met,Not Met
+2026-12-17,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-12-17,STB04881,Student Branch,Universidad Nacional de Tucuman,,17,3,Yes,Yes,Met,Met
+2026-12-17,STB06361,Student Branch,Universidad Nacional del Sur,,16,2,Yes,No,Met,Not Met
+2026-12-17,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,22,2,Yes,No,Met,Not Met
+2026-12-17,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,23,1,Yes,No,Partial,Not Met
+2026-12-17,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-12-17,STB00231,Student Branch,Universidad de Buenos Aires,,52,3,Yes,Yes,Met,Met
+2026-12-17,STB08261,Student Branch,University of Palermo,,6,0,No,No,Not Met,Not Met
+2026-12-17,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-12-17,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,5,1,No,No,Met,Not Met
+2026-12-17,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-12-17,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-12-17,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,5,0,No,No,Not Met,Not Met
+2026-12-17,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-12-17,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,16,3,Yes,Yes,Met,Met
+2026-12-17,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-17,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,1,No,No,Met,Not Met
+2026-12-17,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-12-17,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-12-17,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-12-17,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,11,2,Yes,No,Met,Not Met
+2026-12-17,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,1,No,No,Met,Not Met
+2026-12-17,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-12-17,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,1,0,No,No,Not Met,Not Met
+2026-12-17,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,11,2,Yes,No,Met,Not Met
+2026-12-17,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-12-17,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,7,3,Yes,Yes,Met,Met
+2026-12-17,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,7,2,Yes,No,Met,Not Met
+2026-12-17,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-12-21,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,3,2,No,Yes,Met,Not Met
+2026-12-21,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-12-21,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,13,3,Yes,Yes,Met,Met
+2026-12-21,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,1,1,No,Yes,Not Met,Not Met
+2026-12-21,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-12-21,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,2,No,Yes,Met,Not Met
+2026-12-21,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,1,0,No,No,Not Met,Not Met
+2026-12-21,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,2,1,No,No,Met,Not Met
+2026-12-21,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-12-21,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-12-21,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,71,3,Yes,Yes,Met,Met
+2026-12-21,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-12-21,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-12-21,STB63731,Student Branch,National University of Rio Cuarto,,6,0,No,No,Not Met,Not Met
+2026-12-21,STB40000286,Student Branch,National University of the Northeast-Argentina,,40,2,Yes,No,Met,Not Met
+2026-12-21,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-12-21,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-12-21,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-12-21,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-12-21,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-12-21,STB28491,Student Branch,Universidad Nacional de Cordoba,,28,2,Yes,No,Met,Not Met
+2026-12-21,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-12-21,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-12-21,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-12-21,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-12-21,STB13291,Student Branch,Universidad Nacional de San Juan,,19,3,Yes,Yes,Met,Met
+2026-12-21,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,1,No,No,Met,Not Met
+2026-12-21,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-12-21,STB04881,Student Branch,Universidad Nacional de Tucuman,,17,3,Yes,Yes,Met,Met
+2026-12-21,STB06361,Student Branch,Universidad Nacional del Sur,,16,3,Yes,Yes,Met,Met
+2026-12-21,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,22,2,Yes,No,Met,Not Met
+2026-12-21,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,23,1,Yes,No,Partial,Not Met
+2026-12-21,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-12-21,STB00231,Student Branch,Universidad de Buenos Aires,,52,3,Yes,Yes,Met,Met
+2026-12-21,STB08261,Student Branch,University of Palermo,,6,0,No,No,Not Met,Not Met
+2026-12-21,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,5,2,No,Yes,Met,Not Met
+2026-12-21,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,5,0,No,No,Not Met,Not Met
+2026-12-21,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,16,3,Yes,Yes,Met,Met
+2026-12-21,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-21,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,1,No,No,Met,Not Met
+2026-12-21,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-12-21,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-12-21,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,11,3,Yes,Yes,Met,Met
+2026-12-21,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,2,No,Yes,Met,Not Met
+2026-12-21,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,11,2,Yes,No,Met,Not Met
+2026-12-21,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-12-21,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,7,3,Yes,Yes,Met,Met
+2026-12-21,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,7,2,Yes,No,Met,Not Met
+2026-12-21,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met
+2026-12-31,SBA06421,Affinity Group,Instituto Tecnologico de Buenos Aires,WIE,3,2,No,Yes,Met,Not Met
+2026-12-31,SBA64623,Affinity Group,Universidad Nacional de General San Martin,WIE,0,0,No,No,Not Met,Not Met
+2026-12-31,SBA2528204,Affinity Group,Universidad Nacional de Mar del Plata,WIE,13,3,Yes,Yes,Met,Met
+2026-12-31,SBA13291,Affinity Group,Universidad Nacional de San Juan,WIE,1,1,No,Yes,Not Met,Not Met
+2026-12-31,SBA04881B,Affinity Group,Universidad Nacional de Tucuman,WIE,2,0,No,No,Partial,Not Met
+2026-12-31,SBA06361,Affinity Group,Universidad Nacional del Sur,WIE,2,2,No,Yes,Met,Not Met
+2026-12-31,SBA05911,Affinity Group,Universidad Tecnologica Nacional-Buenos Aires,WIE,1,0,No,No,Not Met,Not Met
+2026-12-31,STB60021,Student Branch,Cordoba Univ Tec Facultad Regional,,2,1,No,No,Met,Not Met
+2026-12-31,STB66011,Student Branch,Favaloro University,,1,0,No,No,Not Met,Not Met
+2026-12-31,STB10223,Student Branch,IES 9012 San Rafael en Informatica,,0,0,No,No,Not Met,Not Met
+2026-12-31,STB06421,Student Branch,Instituto Tecnologico de Buenos Aires,,72,2,Yes,Yes,Partial,Not Met
+2026-12-31,STB61851,Student Branch,National University of Central Buenos Aires,,1,0,No,No,Not Met,Not Met
+2026-12-31,STB13251,Student Branch,National University of Entre Rios,,1,0,No,No,Not Met,Not Met
+2026-12-31,STB63731,Student Branch,National University of Rio Cuarto,,6,0,No,No,Not Met,Not Met
+2026-12-31,STB40000286,Student Branch,National University of the Northeast-Argentina,,40,3,Yes,Yes,Met,Met
+2026-12-31,STB11528,Student Branch,UADER Faculty of Science and Technology,,0,0,No,No,Partial,Not Met
+2026-12-31,STB64294,Student Branch,Universidad Tecnologica Nacional-San Nicolas,,2,0,No,No,Not Met,Not Met
+2026-12-31,STB36321,Student Branch,Universidad Argentina de la Empresa,,4,0,No,No,Not Met,Not Met
+2026-12-31,STB15791,Student Branch,Universidad Nacional Arturo Jauretche,,0,0,No,No,Not Met,Not Met
+2026-12-31,STB65051,Student Branch,Universidad Nacional de Catamarca,,2,0,No,No,Not Met,Not Met
+2026-12-31,STB28491,Student Branch,Universidad Nacional de Cordoba,,28,3,Yes,Yes,Met,Met
+2026-12-31,STB64623,Student Branch,Universidad Nacional de General San Martin,,2,0,No,No,Not Met,Not Met
+2026-12-31,STB02551,Student Branch,Universidad Nacional de La Plata,,10,0,No,No,Not Met,Not Met
+2026-12-31,STB2528204,Student Branch,Universidad Nacional de Mar del Plata,,26,3,Yes,Yes,Met,Met
+2026-12-31,STB11691,Student Branch,Universidad Nacional de Rosario,,3,0,No,No,Not Met,Not Met
+2026-12-31,STB13291,Student Branch,Universidad Nacional de San Juan,,19,3,Yes,Yes,Met,Met
+2026-12-31,STB13311,Student Branch,Universidad Nacional de San Luis-FCFMyN,,6,2,No,Yes,Met,Not Met
+2026-12-31,STB16911,Student Branch,Universidad Nacional de San Luis-FICA,,2,1,No,No,Met,Not Met
+2026-12-31,STB04881,Student Branch,Universidad Nacional de Tucuman,,18,3,Yes,Yes,Met,Met
+2026-12-31,STB06361,Student Branch,Universidad Nacional del Sur,,16,3,Yes,Yes,Met,Met
+2026-12-31,STB60160804,Student Branch,Universidad Tecnologica Naciona-Resistencia,,22,2,Yes,No,Met,Not Met
+2026-12-31,STB05911,Student Branch,Universidad Tecnologica Nacional-Buenos Aires,,25,3,Yes,Yes,Met,Met
+2026-12-31,STB64626,Student Branch,Universidad Tecnologica Nacional-Tucuman,,1,0,No,No,Not Met,Not Met
+2026-12-31,STB00231,Student Branch,Universidad de Buenos Aires,,52,3,Yes,Yes,Met,Met
+2026-12-31,STB08261,Student Branch,University of Palermo,,6,0,No,No,Not Met,Not Met
+2026-12-31,SBC60021,Student Branch Chapter,Cordoba Univ Tec Facultad Regional,RA24,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC66011,Student Branch Chapter,Favaloro University,EMB18,1,0,No,No,Not Met,Not Met
+2026-12-31,SBC06421A,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,C16,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC06421,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,EMB18,5,2,No,Yes,Met,Not Met
+2026-12-31,SBC06421B,Student Branch Chapter,Instituto Tecnologico de Buenos Aires,RA24,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC13251,Student Branch Chapter,National University of Entre Rios,EMB18,1,0,No,No,Not Met,Not Met
+2026-12-31,SBC64294,Student Branch Chapter,Universidad Tecnologica Nacional-San Nicolas,EMB18,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC05911C,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,COM19,1,0,No,No,Not Met,Not Met
+2026-12-31,SBC05911B,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,EMB18,6,2,Yes,No,Met,Not Met
+2026-12-31,SBC36321,Student Branch Chapter,Universidad Argentina de la Empresa,CAS04,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC28491,Student Branch Chapter,Universidad Nacional de Cordoba,C16,1,0,No,No,Not Met,Not Met
+2026-12-31,SBC64623,Student Branch Chapter,Universidad Nacional de General San Martin,C16,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC64623A,Student Branch Chapter,Universidad Nacional de General San Martin,COM19,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC2528204,Student Branch Chapter,Universidad Nacional de Mar del Plata,CAS04,16,3,Yes,Yes,Met,Met
+2026-12-31,SBC2528204A,Student Branch Chapter,Universidad Nacional de Mar del Plata,RA24,8,2,Yes,No,Met,Not Met
+2026-12-31,SBC11691,Student Branch Chapter,Universidad Nacional de Rosario,C16,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC13291,Student Branch Chapter,Universidad Nacional de San Juan,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-31,SBC13291A,Student Branch Chapter,Universidad Nacional de San Juan,PE31,3,1,No,No,Met,Not Met
+2026-12-31,SBC13311,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,IA34,3,0,No,No,Not Met,Not Met
+2026-12-31,SBC13311A,Student Branch Chapter,Universidad Nacional de San Luis-FCFMyN,PE31,1,0,No,No,Not Met,Not Met
+2026-12-31,SBC04881A,Student Branch Chapter,Universidad Nacional de Tucuman,C16,4,0,No,No,Not Met,Not Met
+2026-12-31,SBC04881,Student Branch Chapter,Universidad Nacional de Tucuman,IA34,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC04881C,Student Branch Chapter,Universidad Nacional de Tucuman,PE31,1,0,No,No,Not Met,Not Met
+2026-12-31,SBC063611,Student Branch Chapter,Universidad Nacional del Sur,CAS04,11,3,Yes,Yes,Met,Met
+2026-12-31,SBC06361C,Student Branch Chapter,Universidad Nacional del Sur,IA34,1,2,No,Yes,Met,Not Met
+2026-12-31,SBC059111,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,C16,1,0,No,No,Not Met,Not Met
+2026-12-31,SBC05911A,Student Branch Chapter,Universidad Tecnologica Nacional-Buenos Aires,IA34,1,0,No,No,Not Met,Not Met
+2026-12-31,SBC64626,Student Branch Chapter,Universidad Tecnologica Nacional-Tucuman,RA24,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC00231A,Student Branch Chapter,Universidad de Buenos Aires,C16,11,3,Yes,Yes,Met,Met
+2026-12-31,SBC00321D,Student Branch Chapter,Universidad de Buenos Aires,COM19,12,3,Yes,Yes,Met,Met
+2026-12-31,SBC00231,Student Branch Chapter,Universidad de Buenos Aires,CS23,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC00321C,Student Branch Chapter,Universidad de Buenos Aires,PHO36,7,3,Yes,Yes,Met,Met
+2026-12-31,SBC00321E,Student Branch Chapter,Universidad de Buenos Aires,RA24,7,3,Yes,Yes,Met,Met
+2026-12-31,SBC08261A,Student Branch Chapter,University of Palermo,CIS11,0,0,No,No,Not Met,Not Met

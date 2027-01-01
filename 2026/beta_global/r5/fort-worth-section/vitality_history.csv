@@ -1,0 +1,78 @@
+Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members Met,Events Met,Officers Status,Overall Vitality
+2026-11-13,STB2523143,Student Branch,Abilene Christian Univ,,14,2,Yes,No,Met,Not Met
+2026-11-13,STB61711,Student Branch,Tarleton State Univ,,16,3,Yes,Yes,Met,Met
+2026-11-13,STB03341,Student Branch,Texas Christian Univ,,2,0,No,No,Not Met,Not Met
+2026-11-13,STB12641,Student Branch,University of North Texas,,195,3,Yes,Yes,Met,Met
+2026-11-13,STB03841,Student Branch,University of Texas-Arlington,,308,3,Yes,Yes,Met,Met
+2026-11-13,SBC03341,Student Branch Chapter,Texas Christian Univ,C16,1,0,No,No,Not Met,Not Met
+2026-11-13,SBC12641B,Student Branch Chapter,University of North Texas,C16,20,2,Yes,Yes,Partial,Not Met
+2026-11-13,SBC12641C,Student Branch Chapter,University of North Texas,EMB18,9,2,Yes,Yes,Not Met,Not Met
+2026-11-13,SBC12641,Student Branch Chapter,University of North Texas,RA24,10,2,Yes,Yes,Partial,Not Met
+2026-11-13,SBC12641A,Student Branch Chapter,University of North Texas,SP01,6,2,Yes,Yes,Not Met,Not Met
+2026-11-13,SBC03841,Student Branch Chapter,University of Texas-Arlington,C16,20,1,Yes,No,Partial,Not Met
+2026-11-13,SBC03841D,Student Branch Chapter,University of Texas-Arlington,EMB18,28,3,Yes,Yes,Met,Met
+2026-11-13,SBC03841B,Student Branch Chapter,University of Texas-Arlington,GRS29,51,1,Yes,No,Partial,Not Met
+2026-11-13,SBC03841A,Student Branch Chapter,University of Texas-Arlington,IA34,3,0,No,No,Partial,Not Met
+2026-11-13,SBC03841C,Student Branch Chapter,University of Texas-Arlington,PE31,62,3,Yes,Yes,Met,Met
+2026-11-27,STB2523143,Student Branch,Abilene Christian Univ,,14,2,Yes,No,Met,Not Met
+2026-11-27,STB61711,Student Branch,Tarleton State Univ,,16,3,Yes,Yes,Met,Met
+2026-11-27,STB03341,Student Branch,Texas Christian Univ,,2,0,No,No,Not Met,Not Met
+2026-11-27,STB12641,Student Branch,University of North Texas,,198,3,Yes,Yes,Met,Met
+2026-11-27,STB03841,Student Branch,University of Texas-Arlington,,308,3,Yes,Yes,Met,Met
+2026-11-27,SBC03341,Student Branch Chapter,Texas Christian Univ,C16,1,0,No,No,Not Met,Not Met
+2026-11-27,SBC12641B,Student Branch Chapter,University of North Texas,C16,21,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBC12641C,Student Branch Chapter,University of North Texas,EMB18,9,2,Yes,Yes,Not Met,Not Met
+2026-11-27,SBC12641,Student Branch Chapter,University of North Texas,RA24,10,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBC12641A,Student Branch Chapter,University of North Texas,SP01,6,2,Yes,Yes,Not Met,Not Met
+2026-11-27,SBC03841,Student Branch Chapter,University of Texas-Arlington,C16,20,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBC03841D,Student Branch Chapter,University of Texas-Arlington,EMB18,28,3,Yes,Yes,Met,Met
+2026-11-27,SBC03841B,Student Branch Chapter,University of Texas-Arlington,GRS29,51,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBC03841A,Student Branch Chapter,University of Texas-Arlington,IA34,3,0,No,No,Partial,Not Met
+2026-11-27,SBC03841C,Student Branch Chapter,University of Texas-Arlington,PE31,62,3,Yes,Yes,Met,Met
+2026-12-21,STB2523143,Student Branch,Abilene Christian Univ,,14,2,Yes,No,Met,Not Met
+2026-12-21,STB61711,Student Branch,Tarleton State Univ,,13,3,Yes,Yes,Met,Met
+2026-12-21,STB03341,Student Branch,Texas Christian Univ,,2,0,No,No,Not Met,Not Met
+2026-12-21,STB12641,Student Branch,University of North Texas,,180,2,Yes,Yes,Partial,Not Met
+2026-12-21,STB03841,Student Branch,University of Texas-Arlington,,288,3,Yes,Yes,Met,Met
+2026-12-21,SBC03341,Student Branch Chapter,Texas Christian Univ,C16,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC12641B,Student Branch Chapter,University of North Texas,C16,17,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBC12641C,Student Branch Chapter,University of North Texas,EMB18,8,2,Yes,Yes,Not Met,Not Met
+2026-12-21,SBC12641,Student Branch Chapter,University of North Texas,RA24,10,2,Yes,Yes,Not Met,Not Met
+2026-12-21,SBC12641A,Student Branch Chapter,University of North Texas,SP01,5,1,No,Yes,Not Met,Not Met
+2026-12-21,SBC03841,Student Branch Chapter,University of Texas-Arlington,C16,20,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBC03841D,Student Branch Chapter,University of Texas-Arlington,EMB18,24,3,Yes,Yes,Met,Met
+2026-12-21,SBC03841B,Student Branch Chapter,University of Texas-Arlington,GRS29,49,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBC03841A,Student Branch Chapter,University of Texas-Arlington,IA34,3,0,No,No,Partial,Not Met
+2026-12-21,SBC03841C,Student Branch Chapter,University of Texas-Arlington,PE31,58,3,Yes,Yes,Met,Met
+2026-12-30,STB2523143,Student Branch,Abilene Christian Univ,,14,2,Yes,No,Met,Not Met
+2026-12-30,STB61711,Student Branch,Tarleton State Univ,,13,3,Yes,Yes,Met,Met
+2026-12-30,STB03341,Student Branch,Texas Christian Univ,,2,0,No,No,Not Met,Not Met
+2026-12-30,STB12641,Student Branch,University of North Texas,,180,2,Yes,Yes,Partial,Not Met
+2026-12-30,STB03841,Student Branch,University of Texas-Arlington,,287,3,Yes,Yes,Met,Met
+2026-12-30,SBC03341,Student Branch Chapter,Texas Christian Univ,C16,1,0,No,No,Not Met,Not Met
+2026-12-30,SBC12641B,Student Branch Chapter,University of North Texas,C16,17,2,Yes,Yes,Partial,Not Met
+2026-12-30,SBC12641C,Student Branch Chapter,University of North Texas,EMB18,8,2,Yes,Yes,Not Met,Not Met
+2026-12-30,SBC12641,Student Branch Chapter,University of North Texas,RA24,10,2,Yes,Yes,Not Met,Not Met
+2026-12-30,SBC12641A,Student Branch Chapter,University of North Texas,SP01,5,1,No,Yes,Not Met,Not Met
+2026-12-30,SBC03841,Student Branch Chapter,University of Texas-Arlington,C16,20,2,Yes,Yes,Partial,Not Met
+2026-12-30,SBC03841D,Student Branch Chapter,University of Texas-Arlington,EMB18,24,3,Yes,Yes,Met,Met
+2026-12-30,SBC03841B,Student Branch Chapter,University of Texas-Arlington,GRS29,49,2,Yes,Yes,Partial,Not Met
+2026-12-30,SBC03841A,Student Branch Chapter,University of Texas-Arlington,IA34,3,0,No,No,Partial,Not Met
+2026-12-30,SBC03841C,Student Branch Chapter,University of Texas-Arlington,PE31,58,3,Yes,Yes,Met,Met
+2026-12-30,SBC03841E,Student Branch Chapter,University of Texas-Arlington,SMC28,5,1,No,No,Met,Not Met
+2026-12-31,STB2523143,Student Branch,Abilene Christian Univ,,14,2,Yes,No,Met,Not Met
+2026-12-31,STB61711,Student Branch,Tarleton State Univ,,13,3,Yes,Yes,Met,Met
+2026-12-31,STB03341,Student Branch,Texas Christian Univ,,2,0,No,No,Not Met,Not Met
+2026-12-31,STB12641,Student Branch,University of North Texas,,179,2,Yes,Yes,Partial,Not Met
+2026-12-31,STB03841,Student Branch,University of Texas-Arlington,,287,3,Yes,Yes,Met,Met
+2026-12-31,SBC03341,Student Branch Chapter,Texas Christian Univ,C16,1,0,No,No,Not Met,Not Met
+2026-12-31,SBC12641B,Student Branch Chapter,University of North Texas,C16,17,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC12641C,Student Branch Chapter,University of North Texas,EMB18,8,2,Yes,Yes,Not Met,Not Met
+2026-12-31,SBC12641,Student Branch Chapter,University of North Texas,RA24,10,2,Yes,Yes,Not Met,Not Met
+2026-12-31,SBC12641A,Student Branch Chapter,University of North Texas,SP01,5,1,No,Yes,Not Met,Not Met
+2026-12-31,SBC03841,Student Branch Chapter,University of Texas-Arlington,C16,20,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC03841D,Student Branch Chapter,University of Texas-Arlington,EMB18,24,3,Yes,Yes,Met,Met
+2026-12-31,SBC03841B,Student Branch Chapter,University of Texas-Arlington,GRS29,49,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC03841A,Student Branch Chapter,University of Texas-Arlington,IA34,3,0,No,No,Partial,Not Met
+2026-12-31,SBC03841C,Student Branch Chapter,University of Texas-Arlington,PE31,58,3,Yes,Yes,Met,Met
+2026-12-31,SBC03841E,Student Branch Chapter,University of Texas-Arlington,SMC28,5,1,No,No,Met,Not Met

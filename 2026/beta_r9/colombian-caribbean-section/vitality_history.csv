@@ -1,0 +1,1813 @@
+Date,SPO ID,Unit Type,University,Society,Member Count,Requirements Met,Members Met,Events Met,Officers Status,Overall Vitality
+2026-09-21,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-09-21,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-09-21,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,10,3,Yes,Yes,Met,Met
+2026-09-21,SBA63011,Affinity Group,Universidad del Norte,WIE,64,3,Yes,Yes,Met,Met
+2026-09-21,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,12,2,Yes,No,Met,Not Met
+2026-09-21,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,33,3,Yes,Yes,Met,Met
+2026-09-21,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,22,1,Yes,No,Partial,Not Met
+2026-09-21,SBA65981,Affinity Group,Universidad de la Costa,WIE,18,3,Yes,Yes,Met,Met
+2026-09-21,SBA08871,Affinity Group,Universidad del Magdalena,WIE,6,1,Yes,No,Partial,Not Met
+2026-09-21,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,1,Yes,No,Partial,Not Met
+2026-09-21,SBA60239952,Affinity Group,University of Atlántico,WIE,15,2,Yes,No,Met,Not Met
+2026-09-21,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-09-21,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,11,0,No,No,Not Met,Not Met
+2026-09-21,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,28,3,Yes,Yes,Met,Met
+2026-09-21,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-09-21,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,16,3,Yes,Yes,Met,Met
+2026-09-21,STB09871,Student Branch,Universidad Autonoma del Caribe,,48,3,Yes,Yes,Met,Met
+2026-09-21,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-09-21,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-09-21,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,18,2,Yes,No,Met,Not Met
+2026-09-21,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-09-21,STB60043388,Student Branch,Universidad Simon Bolivar,,66,2,Yes,No,Met,Not Met
+2026-09-21,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,142,3,Yes,Yes,Met,Met
+2026-09-21,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-09-21,STB60225041,Student Branch,Universidad de Sucre,,6,2,No,Yes,Met,Not Met
+2026-09-21,STB65981,Student Branch,Universidad de la Costa,,65,3,Yes,Yes,Met,Met
+2026-09-21,STB08871,Student Branch,Universidad del Magdalena,,19,3,Yes,Yes,Met,Met
+2026-09-21,STB63011,Student Branch,Universidad del Norte,,175,3,Yes,Yes,Met,Met
+2026-09-21,STB60239952,Student Branch,University of Atlántico,,29,3,Yes,Yes,Met,Met
+2026-09-21,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-09-21,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-09-21,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-09-21,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,7,1,Yes,No,Not Met,Not Met
+2026-09-21,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-09-21,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,12,2,Yes,No,Met,Not Met
+2026-09-21,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-09-21,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Partial,Not Met
+2026-09-21,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,2,Yes,No,Met,Not Met
+2026-09-21,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,5,1,No,No,Met,Not Met
+2026-09-21,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,49,3,Yes,Yes,Met,Met
+2026-09-21,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-09-21,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,23,3,Yes,Yes,Met,Met
+2026-09-21,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-09-21,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-09-21,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-09-21,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-09-21,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-09-21,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,20,2,Yes,Yes,Partial,Not Met
+2026-09-21,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,14,2,Yes,Yes,Partial,Not Met
+2026-09-21,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,9,3,Yes,Yes,Met,Met
+2026-09-21,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,9,1,Yes,No,Not Met,Not Met
+2026-09-21,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,0,No,No,Partial,Not Met
+2026-09-21,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-09-21,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,4,0,No,No,Partial,Not Met
+2026-09-21,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,22,2,Yes,No,Met,Not Met
+2026-09-21,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,32,3,Yes,Yes,Met,Met
+2026-09-21,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,30,3,Yes,Yes,Met,Met
+2026-09-21,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,1,0,No,No,Not Met,Not Met
+2026-09-21,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,36,3,Yes,Yes,Met,Met
+2026-09-21,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-09-21,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,21,2,Yes,Yes,Partial,Not Met
+2026-09-21,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,22,2,Yes,No,Met,Not Met
+2026-09-21,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,26,3,Yes,Yes,Met,Met
+2026-09-21,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,20,2,Yes,No,Met,Not Met
+2026-09-21,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-09-21,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,7,2,Yes,No,Met,Not Met
+2026-09-21,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,11,2,Yes,No,Met,Not Met
+2026-09-21,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-09-21,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,9,2,Yes,Yes,Partial,Not Met
+2026-09-21,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-09-21,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,3,0,No,No,Not Met,Not Met
+2026-09-21,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,1,0,No,No,Not Met,Not Met
+2026-09-21,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,7,1,Yes,No,Partial,Not Met
+2026-09-21,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,26,3,Yes,Yes,Met,Met
+2026-09-21,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,43,3,Yes,Yes,Met,Met
+2026-09-21,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,9,1,Yes,No,Partial,Not Met
+2026-09-21,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,21,2,Yes,Yes,Partial,Not Met
+2026-10-30,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-10-30,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,11,0,No,No,Not Met,Not Met
+2026-10-30,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,28,3,Yes,Yes,Met,Met
+2026-10-30,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-10-30,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,20,3,Yes,Yes,Met,Met
+2026-10-30,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-10-30,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-10-30,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-10-30,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,2,Yes,No,Met,Not Met
+2026-10-30,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-10-30,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-10-30,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,147,3,Yes,Yes,Met,Met
+2026-10-30,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-10-30,STB60225041,Student Branch,Universidad de Sucre,,9,1,No,Yes,Partial,Not Met
+2026-10-30,STB65981,Student Branch,Universidad de la Costa,,71,3,Yes,Yes,Met,Met
+2026-10-30,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-10-30,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-10-30,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-10-30,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-10-30,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-10-30,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-10-30,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,7,1,Yes,No,Not Met,Not Met
+2026-10-30,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-10-30,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,12,2,Yes,No,Met,Not Met
+2026-10-30,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-10-30,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Partial,Not Met
+2026-10-30,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-10-30,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,7,3,Yes,Yes,Met,Met
+2026-10-30,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-10-30,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-10-30,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-10-30,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-10-30,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-10-30,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-10-30,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-10-30,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-10-30,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-10-30,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-10-30,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-10-30,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-10-30,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-10-30,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-10-30,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-10-30,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,5,0,No,No,Partial,Not Met
+2026-10-30,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,2,Yes,No,Met,Not Met
+2026-10-30,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-10-30,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,30,3,Yes,Yes,Met,Met
+2026-10-30,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-10-30,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-10-30,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-10-30,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-10-30,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-10-30,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-10-30,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,23,3,Yes,Yes,Met,Met
+2026-10-30,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-10-30,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-10-30,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,14,2,Yes,No,Met,Not Met
+2026-10-30,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-10-30,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-10-30,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,2,0,No,No,Not Met,Not Met
+2026-10-30,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-10-30,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,1,Yes,No,Partial,Not Met
+2026-10-30,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-10-30,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-10-30,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-10-30,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,2,Yes,Yes,Partial,Not Met
+2026-10-30,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-04,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-04,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,11,0,No,No,Not Met,Not Met
+2026-11-04,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,28,3,Yes,Yes,Met,Met
+2026-11-04,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-04,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,20,3,Yes,Yes,Met,Met
+2026-11-04,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-04,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-04,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-04,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,2,Yes,No,Met,Not Met
+2026-11-04,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-04,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-04,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,147,3,Yes,Yes,Met,Met
+2026-11-04,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-04,STB60225041,Student Branch,Universidad de Sucre,,9,1,No,Yes,Partial,Not Met
+2026-11-04,STB65981,Student Branch,Universidad de la Costa,,71,3,Yes,Yes,Met,Met
+2026-11-04,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-04,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-04,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-04,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-04,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-04,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-04,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,7,1,Yes,No,Not Met,Not Met
+2026-11-04,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-04,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,12,2,Yes,No,Met,Not Met
+2026-11-04,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-04,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Partial,Not Met
+2026-11-04,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-04,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,7,3,Yes,Yes,Met,Met
+2026-11-04,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-04,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-04,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-04,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-04,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-04,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-04,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-04,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-04,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-04,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-04,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-04,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-04,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-04,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-04,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-04,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,5,0,No,No,Partial,Not Met
+2026-11-04,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,2,Yes,No,Met,Not Met
+2026-11-04,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-04,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,30,3,Yes,Yes,Met,Met
+2026-11-04,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-04,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-04,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-04,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-04,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-04,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-04,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,23,3,Yes,Yes,Met,Met
+2026-11-04,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-04,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-04,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,14,2,Yes,No,Met,Not Met
+2026-11-04,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-04,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-04,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,2,0,No,No,Not Met,Not Met
+2026-11-04,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-11-04,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-04,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-04,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-04,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-04,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,2,Yes,Yes,Partial,Not Met
+2026-11-04,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-05,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-05,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-05,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,12,3,Yes,Yes,Met,Met
+2026-11-05,SBA63011,Affinity Group,Universidad del Norte,WIE,65,3,Yes,Yes,Met,Met
+2026-11-05,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,1,Yes,No,Partial,Not Met
+2026-11-05,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,37,3,Yes,Yes,Met,Met
+2026-11-05,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-05,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-05,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-05,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,2,Yes,Yes,Partial,Not Met
+2026-11-05,SBA60239952,Affinity Group,University of Atlántico,WIE,17,2,Yes,No,Met,Not Met
+2026-11-05,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-05,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,11,0,No,No,Not Met,Not Met
+2026-11-05,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,28,3,Yes,Yes,Met,Met
+2026-11-05,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-05,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,20,3,Yes,Yes,Met,Met
+2026-11-05,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-05,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-05,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-05,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,2,Yes,No,Met,Not Met
+2026-11-05,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-05,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-05,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,147,3,Yes,Yes,Met,Met
+2026-11-05,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-05,STB60225041,Student Branch,Universidad de Sucre,,9,1,No,Yes,Partial,Not Met
+2026-11-05,STB65981,Student Branch,Universidad de la Costa,,71,3,Yes,Yes,Met,Met
+2026-11-05,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-05,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-05,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-05,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-05,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-05,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-05,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,7,1,Yes,No,Not Met,Not Met
+2026-11-05,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-05,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,12,2,Yes,No,Met,Not Met
+2026-11-05,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-05,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-05,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,7,3,Yes,Yes,Met,Met
+2026-11-05,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-05,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-05,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-05,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-05,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-05,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-05,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-05,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-05,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-05,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-05,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-05,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-05,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-05,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-05,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-05,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,5,0,No,No,Partial,Not Met
+2026-11-05,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,2,Yes,No,Met,Not Met
+2026-11-05,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-05,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,30,3,Yes,Yes,Met,Met
+2026-11-05,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-05,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-05,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-05,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-05,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-05,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-05,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,23,3,Yes,Yes,Met,Met
+2026-11-05,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-05,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-05,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,14,2,Yes,No,Met,Not Met
+2026-11-05,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-05,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-05,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,2,0,No,No,Not Met,Not Met
+2026-11-05,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-11-05,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-05,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-05,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-05,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-05,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,2,Yes,Yes,Partial,Not Met
+2026-11-05,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-06,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-06,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-06,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-06,SBA63011,Affinity Group,Universidad del Norte,WIE,64,3,Yes,Yes,Met,Met
+2026-11-06,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,1,Yes,No,Partial,Not Met
+2026-11-06,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-06,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-06,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-06,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-06,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,95,2,Yes,Yes,Partial,Not Met
+2026-11-06,SBA60239952,Affinity Group,University of Atlántico,WIE,17,2,Yes,No,Met,Not Met
+2026-11-06,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-06,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Not Met,Not Met
+2026-11-06,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-06,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-06,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-06,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-06,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-06,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-06,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,2,Yes,No,Met,Not Met
+2026-11-06,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-06,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-06,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,147,3,Yes,Yes,Met,Met
+2026-11-06,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-06,STB60225041,Student Branch,Universidad de Sucre,,9,1,No,Yes,Partial,Not Met
+2026-11-06,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-06,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-06,STB63011,Student Branch,Universidad del Norte,,177,3,Yes,Yes,Met,Met
+2026-11-06,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-06,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-06,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-06,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-06,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-06,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-06,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-06,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-06,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-06,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-06,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-06,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-06,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-06,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-06,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,45,3,Yes,Yes,Met,Met
+2026-11-06,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-06,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-06,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-06,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-06,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-06,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-06,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-06,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-06,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-06,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-06,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-06,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,2,Yes,No,Met,Not Met
+2026-11-06,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-06,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,30,3,Yes,Yes,Met,Met
+2026-11-06,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-06,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-06,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-06,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-06,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-06,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-06,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-06,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-06,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-06,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-06,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-06,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-06,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,2,0,No,No,Not Met,Not Met
+2026-11-06,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-11-06,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-06,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-06,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,43,3,Yes,Yes,Met,Met
+2026-11-06,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-06,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,2,Yes,Yes,Partial,Not Met
+2026-11-06,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-08,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-08,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-08,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-08,SBA63011,Affinity Group,Universidad del Norte,WIE,64,3,Yes,Yes,Met,Met
+2026-11-08,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,1,Yes,No,Partial,Not Met
+2026-11-08,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-08,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-08,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-08,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-08,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,95,2,Yes,Yes,Partial,Not Met
+2026-11-08,SBA60239952,Affinity Group,University of Atlántico,WIE,17,2,Yes,No,Met,Not Met
+2026-11-08,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-08,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Not Met,Not Met
+2026-11-08,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-08,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-08,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-08,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-08,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-08,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-08,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,2,Yes,No,Met,Not Met
+2026-11-08,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-08,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-08,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,147,3,Yes,Yes,Met,Met
+2026-11-08,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-08,STB60225041,Student Branch,Universidad de Sucre,,10,1,No,Yes,Partial,Not Met
+2026-11-08,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-08,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-08,STB63011,Student Branch,Universidad del Norte,,177,3,Yes,Yes,Met,Met
+2026-11-08,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-08,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-08,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-08,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-08,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-08,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-08,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-08,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-08,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-08,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-08,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-08,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-08,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-08,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-08,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,45,3,Yes,Yes,Met,Met
+2026-11-08,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-08,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-08,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-08,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-08,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-08,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-08,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-08,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-08,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-08,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-08,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-08,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,2,Yes,No,Met,Not Met
+2026-11-08,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-08,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,30,3,Yes,Yes,Met,Met
+2026-11-08,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-08,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-08,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-08,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-08,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-08,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-08,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-08,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-08,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-08,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-08,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-08,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-08,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,2,0,No,No,Not Met,Not Met
+2026-11-08,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-11-08,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-08,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-08,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,43,3,Yes,Yes,Met,Met
+2026-11-08,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-08,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,2,Yes,Yes,Partial,Not Met
+2026-11-08,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-11,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-11,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-11,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-11,SBA63011,Affinity Group,Universidad del Norte,WIE,65,3,Yes,Yes,Met,Met
+2026-11-11,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,1,Yes,No,Partial,Not Met
+2026-11-11,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-11,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-11,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-11,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-11,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,2,Yes,Yes,Partial,Not Met
+2026-11-11,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-11-11,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-11,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Not Met,Not Met
+2026-11-11,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-11,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-11,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-11,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-11,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-11,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-11,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,2,Yes,No,Met,Not Met
+2026-11-11,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-11,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-11,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,148,3,Yes,Yes,Met,Met
+2026-11-11,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-11,STB60225041,Student Branch,Universidad de Sucre,,10,1,No,Yes,Partial,Not Met
+2026-11-11,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-11,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-11,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-11,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-11,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-11,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-11,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-11,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-11,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-11,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-11,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-11,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-11,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-11,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-11,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-11,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-11,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-11,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-11,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-11,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-11,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-11,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-11,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-11,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-11,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-11,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-11,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-11,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-11,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-11,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,3,Yes,Yes,Met,Met
+2026-11-11,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-11,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-11-11,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-11,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-11,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-11,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-11,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-11,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-11,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-11,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-11,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-11,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-11,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-11,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-11,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-11,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,3,0,No,No,Not Met,Not Met
+2026-11-11,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,1,0,No,No,Not Met,Not Met
+2026-11-11,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-11,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-11,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-11,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-11,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,3,Yes,Yes,Met,Met
+2026-11-11,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-13,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-13,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-13,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-13,SBA63011,Affinity Group,Universidad del Norte,WIE,65,3,Yes,Yes,Met,Met
+2026-11-13,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,1,Yes,No,Partial,Not Met
+2026-11-13,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-13,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-13,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-13,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-13,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,2,Yes,Yes,Partial,Not Met
+2026-11-13,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-11-13,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-13,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Not Met,Not Met
+2026-11-13,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-13,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-13,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-13,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-13,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-13,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-13,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,2,Yes,No,Met,Not Met
+2026-11-13,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-13,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-13,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,148,3,Yes,Yes,Met,Met
+2026-11-13,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-13,STB60225041,Student Branch,Universidad de Sucre,,10,1,No,Yes,Partial,Not Met
+2026-11-13,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-13,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-13,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-13,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-13,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-13,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-13,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-13,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-13,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-13,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-13,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-13,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-13,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-13,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-13,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-13,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-13,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-13,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-13,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-13,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-13,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-13,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-13,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-13,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-13,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-13,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-13,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-13,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-13,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-13,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,3,Yes,Yes,Met,Met
+2026-11-13,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-13,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-11-13,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-13,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-13,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-13,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-13,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-13,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-13,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-13,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-13,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-13,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-13,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-13,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-13,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-13,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,3,0,No,No,Not Met,Not Met
+2026-11-13,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,1,0,No,No,Not Met,Not Met
+2026-11-13,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-13,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-13,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-13,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-13,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,3,Yes,Yes,Met,Met
+2026-11-13,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-17,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-17,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-17,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-17,SBA63011,Affinity Group,Universidad del Norte,WIE,65,3,Yes,Yes,Met,Met
+2026-11-17,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,1,Yes,No,Partial,Not Met
+2026-11-17,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-17,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-17,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-17,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-17,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,2,Yes,Yes,Partial,Not Met
+2026-11-17,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-11-17,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-17,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Not Met,Not Met
+2026-11-17,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-17,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-17,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-17,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-17,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-17,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-17,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,2,Yes,No,Met,Not Met
+2026-11-17,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-17,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-17,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,148,3,Yes,Yes,Met,Met
+2026-11-17,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-17,STB60225041,Student Branch,Universidad de Sucre,,10,1,No,Yes,Partial,Not Met
+2026-11-17,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-17,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-17,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-17,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-17,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-17,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-17,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-17,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-17,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-17,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-17,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-17,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-17,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-17,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-17,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-17,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-17,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-17,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-17,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-17,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-17,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-17,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-17,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-17,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-17,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-17,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-17,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-17,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-17,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-17,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,3,Yes,Yes,Met,Met
+2026-11-17,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-17,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-11-17,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-17,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-17,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-17,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-17,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-17,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-17,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-17,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-17,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-17,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-17,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-17,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-17,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-17,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,3,0,No,No,Not Met,Not Met
+2026-11-17,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,1,0,No,No,Not Met,Not Met
+2026-11-17,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-17,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-17,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-17,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-17,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,3,Yes,Yes,Met,Met
+2026-11-17,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-18,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-18,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-18,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-18,SBA63011,Affinity Group,Universidad del Norte,WIE,65,3,Yes,Yes,Met,Met
+2026-11-18,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,1,Yes,No,Partial,Not Met
+2026-11-18,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-18,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-18,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-18,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-18,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,2,Yes,Yes,Partial,Not Met
+2026-11-18,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-11-18,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-18,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Not Met,Not Met
+2026-11-18,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-18,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-18,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-18,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-18,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-18,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-18,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,2,Yes,No,Met,Not Met
+2026-11-18,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-18,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-18,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,148,3,Yes,Yes,Met,Met
+2026-11-18,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-18,STB60225041,Student Branch,Universidad de Sucre,,10,1,No,Yes,Partial,Not Met
+2026-11-18,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-18,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-18,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-18,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-18,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-18,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-18,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-18,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-18,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-18,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-18,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-18,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-18,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-18,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-18,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-18,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-18,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-18,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-18,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-18,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-18,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-18,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-18,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-18,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-18,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-18,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-18,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-18,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-18,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-18,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,3,Yes,Yes,Met,Met
+2026-11-18,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-18,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-11-18,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-18,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-18,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-18,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-18,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-18,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-18,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-18,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-18,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-18,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-18,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-18,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-18,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,2,0,No,No,Not Met,Not Met
+2026-11-18,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-11-18,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-18,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-18,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-18,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-18,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,3,Yes,Yes,Met,Met
+2026-11-18,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-22,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-22,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-22,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-22,SBA63011,Affinity Group,Universidad del Norte,WIE,65,3,Yes,Yes,Met,Met
+2026-11-22,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-11-22,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-22,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-22,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-22,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-22,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,2,Yes,Yes,Partial,Not Met
+2026-11-22,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-11-22,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-22,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Not Met,Not Met
+2026-11-22,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-22,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-22,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-22,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-22,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-22,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-22,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,3,Yes,Yes,Met,Met
+2026-11-22,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-22,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-22,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,148,3,Yes,Yes,Met,Met
+2026-11-22,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-22,STB60225041,Student Branch,Universidad de Sucre,,10,1,No,Yes,Partial,Not Met
+2026-11-22,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-22,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-22,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-22,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-22,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-22,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-22,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-22,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-22,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-22,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-22,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-22,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-22,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-22,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-22,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-22,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-22,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-22,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-22,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-22,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-22,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-22,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-22,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-22,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-22,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-22,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-22,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-22,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-22,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-22,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,3,Yes,Yes,Met,Met
+2026-11-22,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-22,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-11-22,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-22,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-22,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-22,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-22,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-22,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-22,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-22,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-22,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-22,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-22,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-22,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-22,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,2,0,No,No,Not Met,Not Met
+2026-11-22,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-11-22,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-22,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-22,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-22,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-22,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,3,Yes,Yes,Met,Met
+2026-11-22,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-23,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-23,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-23,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-23,SBA63011,Affinity Group,Universidad del Norte,WIE,65,3,Yes,Yes,Met,Met
+2026-11-23,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-11-23,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-23,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-23,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-23,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-23,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,2,Yes,Yes,Partial,Not Met
+2026-11-23,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-11-23,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-23,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Not Met,Not Met
+2026-11-23,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-23,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-23,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-23,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-23,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-23,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-23,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,3,Yes,Yes,Met,Met
+2026-11-23,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-23,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-23,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,148,3,Yes,Yes,Met,Met
+2026-11-23,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-23,STB60225041,Student Branch,Universidad de Sucre,,10,1,No,Yes,Partial,Not Met
+2026-11-23,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-23,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-23,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-23,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-23,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-23,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-23,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-23,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-23,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-23,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-23,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-23,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-23,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-23,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-23,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-23,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-23,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-23,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-23,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-23,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-23,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-23,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-23,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-23,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-23,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-23,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-23,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-23,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-23,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-23,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,3,Yes,Yes,Met,Met
+2026-11-23,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-23,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-11-23,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-23,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-23,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-23,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-23,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-23,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-23,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-23,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-23,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-23,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-23,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-23,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-23,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-23,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,3,0,No,No,Not Met,Not Met
+2026-11-23,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,1,0,No,No,Not Met,Not Met
+2026-11-23,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-23,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-23,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-23,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-23,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,3,Yes,Yes,Met,Met
+2026-11-23,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-24,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-24,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-24,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-24,SBA63011,Affinity Group,Universidad del Norte,WIE,65,3,Yes,Yes,Met,Met
+2026-11-24,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-11-24,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-24,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-24,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-24,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-24,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,2,Yes,Yes,Partial,Not Met
+2026-11-24,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-11-24,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-24,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Not Met,Not Met
+2026-11-24,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-24,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-24,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-24,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-24,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-24,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-24,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,3,Yes,Yes,Met,Met
+2026-11-24,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-24,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-24,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,148,3,Yes,Yes,Met,Met
+2026-11-24,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-24,STB60225041,Student Branch,Universidad de Sucre,,10,1,No,Yes,Partial,Not Met
+2026-11-24,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-24,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-24,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-24,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-24,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-24,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-24,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-24,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-24,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-24,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-24,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-24,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-24,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-24,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-24,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-24,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-24,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-24,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-24,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-24,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-24,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-24,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-24,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-24,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-24,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-24,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-24,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-24,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-24,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-24,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,3,Yes,Yes,Met,Met
+2026-11-24,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-24,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-11-24,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-24,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-24,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-24,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-24,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-24,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-24,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-24,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-24,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-24,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-24,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-24,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-24,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,2,0,No,No,Not Met,Not Met
+2026-11-24,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-11-24,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-24,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-24,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-24,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-24,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,3,Yes,Yes,Met,Met
+2026-11-24,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-25,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-25,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-25,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-25,SBA63011,Affinity Group,Universidad del Norte,WIE,65,3,Yes,Yes,Met,Met
+2026-11-25,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-11-25,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-25,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-25,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-25,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-25,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,2,Yes,Yes,Partial,Not Met
+2026-11-25,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-11-25,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-25,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Not Met,Not Met
+2026-11-25,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-25,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-25,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-25,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-25,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-25,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-25,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,3,Yes,Yes,Met,Met
+2026-11-25,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-25,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-25,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,148,3,Yes,Yes,Met,Met
+2026-11-25,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-25,STB60225041,Student Branch,Universidad de Sucre,,10,1,No,Yes,Partial,Not Met
+2026-11-25,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-25,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-25,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-25,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-25,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-25,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-25,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-25,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-25,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-25,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-25,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-25,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-25,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-25,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-25,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-25,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-25,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-25,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-25,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-25,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-25,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-25,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-25,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-25,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-25,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-25,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-25,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-25,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-25,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-25,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,3,Yes,Yes,Met,Met
+2026-11-25,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-25,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-11-25,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-25,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-25,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-25,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-25,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-25,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-25,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-25,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-25,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-25,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-25,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-25,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-25,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-25,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,3,0,No,No,Not Met,Not Met
+2026-11-25,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,1,0,No,No,Not Met,Not Met
+2026-11-25,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-25,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-25,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-25,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-25,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,3,Yes,Yes,Met,Met
+2026-11-25,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-26,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-26,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-26,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-26,SBA63011,Affinity Group,Universidad del Norte,WIE,65,3,Yes,Yes,Met,Met
+2026-11-26,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-11-26,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-26,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-26,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-26,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-26,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,2,Yes,Yes,Partial,Not Met
+2026-11-26,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-11-26,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-26,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Not Met,Not Met
+2026-11-26,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-26,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-26,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-26,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-26,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-26,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-26,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,3,Yes,Yes,Met,Met
+2026-11-26,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-26,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-26,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,148,3,Yes,Yes,Met,Met
+2026-11-26,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-26,STB60225041,Student Branch,Universidad de Sucre,,10,1,No,Yes,Partial,Not Met
+2026-11-26,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-26,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-26,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-26,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-26,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-26,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-26,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-26,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-26,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-26,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-26,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-26,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-26,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-26,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-26,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-26,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-26,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-26,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-26,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-26,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-26,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-26,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-26,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-26,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-26,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-26,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-26,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-26,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-26,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-26,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,3,Yes,Yes,Met,Met
+2026-11-26,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-26,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-11-26,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-26,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-26,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-26,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-26,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-26,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-26,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-26,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-26,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-26,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-26,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-26,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-26,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,2,0,No,No,Not Met,Not Met
+2026-11-26,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-11-26,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-26,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-26,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-26,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-26,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,3,Yes,Yes,Met,Met
+2026-11-26,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-27,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-27,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-27,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-27,SBA63011,Affinity Group,Universidad del Norte,WIE,65,3,Yes,Yes,Met,Met
+2026-11-27,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-27,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-27,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-11-27,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-27,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Not Met,Not Met
+2026-11-27,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-27,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-27,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-27,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-27,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-27,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-27,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,3,Yes,Yes,Met,Met
+2026-11-27,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-27,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-27,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,148,3,Yes,Yes,Met,Met
+2026-11-27,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-27,STB60225041,Student Branch,Universidad de Sucre,,14,2,Yes,Yes,Partial,Not Met
+2026-11-27,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-27,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-27,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-27,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-27,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-27,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-27,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-27,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-27,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-27,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-27,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-27,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-27,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-27,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-27,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-27,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-27,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-27,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-27,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-27,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-27,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-27,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-27,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-27,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-27,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-27,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-27,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,3,Yes,Yes,Met,Met
+2026-11-27,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-27,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-11-27,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-27,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-27,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-27,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-27,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-27,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-27,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-27,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-27,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-27,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-27,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,3,0,No,No,Not Met,Not Met
+2026-11-27,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,1,0,No,No,Not Met,Not Met
+2026-11-27,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-27,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-27,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-27,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-27,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,3,Yes,Yes,Met,Met
+2026-11-27,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-11-30,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,10,2,Yes,No,Met,Not Met
+2026-11-30,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,23,2,Yes,No,Met,Not Met
+2026-11-30,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-11-30,SBA63011,Affinity Group,Universidad del Norte,WIE,65,3,Yes,Yes,Met,Met
+2026-11-30,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-11-30,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,38,3,Yes,Yes,Met,Met
+2026-11-30,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-11-30,SBA65981,Affinity Group,Universidad de la Costa,WIE,19,3,Yes,Yes,Met,Met
+2026-11-30,SBA08871,Affinity Group,Universidad del Magdalena,WIE,8,2,Yes,Yes,Partial,Not Met
+2026-11-30,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,96,2,Yes,Yes,Partial,Not Met
+2026-11-30,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-11-30,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,5,2,No,Yes,Met,Not Met
+2026-11-30,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,10,0,No,No,Partial,Not Met
+2026-11-30,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,27,3,Yes,Yes,Met,Met
+2026-11-30,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-11-30,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-11-30,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-11-30,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-11-30,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,5,0,No,No,Partial,Not Met
+2026-11-30,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,21,3,Yes,Yes,Met,Met
+2026-11-30,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-11-30,STB60043388,Student Branch,Universidad Simon Bolivar,,72,3,Yes,Yes,Met,Met
+2026-11-30,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,148,3,Yes,Yes,Met,Met
+2026-11-30,STB20126,Student Branch,Universidad de Cordoba,,11,0,No,No,Partial,Not Met
+2026-11-30,STB60225041,Student Branch,Universidad de Sucre,,14,3,Yes,Yes,Met,Met
+2026-11-30,STB65981,Student Branch,Universidad de la Costa,,72,3,Yes,Yes,Met,Met
+2026-11-30,STB08871,Student Branch,Universidad del Magdalena,,23,3,Yes,Yes,Met,Met
+2026-11-30,STB63011,Student Branch,Universidad del Norte,,178,3,Yes,Yes,Met,Met
+2026-11-30,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-11-30,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-11-30,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,1,0,No,No,Not Met,Not Met
+2026-11-30,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,4,1,No,No,Met,Not Met
+2026-11-30,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,6,1,Yes,No,Not Met,Not Met
+2026-11-30,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-11-30,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,11,2,Yes,No,Met,Not Met
+2026-11-30,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,6,2,Yes,No,Met,Not Met
+2026-11-30,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-11-30,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-11-30,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,50,3,Yes,Yes,Met,Met
+2026-11-30,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-11-30,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-11-30,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,12,3,Yes,Yes,Met,Met
+2026-11-30,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,46,3,Yes,Yes,Met,Met
+2026-11-30,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,15,3,Yes,Yes,Met,Met
+2026-11-30,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,2,Yes,No,Met,Not Met
+2026-11-30,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-11-30,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-11-30,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,23,2,Yes,Yes,Partial,Not Met
+2026-11-30,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-11-30,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-11-30,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-11-30,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-11-30,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-11-30,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-11-30,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,23,3,Yes,Yes,Met,Met
+2026-11-30,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-11-30,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-11-30,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-11-30,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-11-30,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-11-30,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-11-30,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,23,2,Yes,No,Met,Not Met
+2026-11-30,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,29,3,Yes,Yes,Met,Met
+2026-11-30,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-11-30,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,12,2,Yes,No,Met,Not Met
+2026-11-30,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,8,2,Yes,No,Met,Not Met
+2026-11-30,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-11-30,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,11,2,Yes,Yes,Partial,Not Met
+2026-11-30,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,7,2,Yes,No,Met,Not Met
+2026-11-30,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,2,0,No,No,Not Met,Not Met
+2026-11-30,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-11-30,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-11-30,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-11-30,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,44,3,Yes,Yes,Met,Met
+2026-11-30,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-11-30,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,22,3,Yes,Yes,Met,Met
+2026-11-30,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-12-03,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,5,1,No,No,Met,Not Met
+2026-12-03,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,14,2,Yes,No,Met,Not Met
+2026-12-03,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-12-03,SBA63011,Affinity Group,Universidad del Norte,WIE,63,3,Yes,Yes,Met,Met
+2026-12-03,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-12-03,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,37,3,Yes,Yes,Met,Met
+2026-12-03,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-12-03,SBA65981,Affinity Group,Universidad de la Costa,WIE,16,3,Yes,Yes,Met,Met
+2026-12-03,SBA08871,Affinity Group,Universidad del Magdalena,WIE,6,2,Yes,Yes,Partial,Not Met
+2026-12-03,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,89,2,Yes,Yes,Partial,Not Met
+2026-12-03,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-12-03,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,3,2,No,Yes,Met,Not Met
+2026-12-03,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,9,0,No,No,Partial,Not Met
+2026-12-03,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,15,3,Yes,Yes,Met,Met
+2026-12-03,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-12-03,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-12-03,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-12-03,STB60231786,Student Branch,Universidad Libre–Barranquilla,,21,3,Yes,Yes,Met,Met
+2026-12-03,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,3,0,No,No,Partial,Not Met
+2026-12-03,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,20,3,Yes,Yes,Met,Met
+2026-12-03,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-12-03,STB60043388,Student Branch,Universidad Simon Bolivar,,70,3,Yes,Yes,Met,Met
+2026-12-03,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,144,3,Yes,Yes,Met,Met
+2026-12-03,STB20126,Student Branch,Universidad de Cordoba,,8,0,No,No,Partial,Not Met
+2026-12-03,STB60225041,Student Branch,Universidad de Sucre,,13,3,Yes,Yes,Met,Met
+2026-12-03,STB65981,Student Branch,Universidad de la Costa,,66,3,Yes,Yes,Met,Met
+2026-12-03,STB08871,Student Branch,Universidad del Magdalena,,19,3,Yes,Yes,Met,Met
+2026-12-03,STB63011,Student Branch,Universidad del Norte,,172,3,Yes,Yes,Met,Met
+2026-12-03,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-12-03,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,1,0,No,No,Partial,Not Met
+2026-12-03,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,2,1,No,No,Met,Not Met
+2026-12-03,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,5,0,No,No,Not Met,Not Met
+2026-12-03,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-12-03,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,7,2,Yes,No,Met,Not Met
+2026-12-03,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,2,1,No,No,Met,Not Met
+2026-12-03,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-12-03,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-12-03,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,47,3,Yes,Yes,Met,Met
+2026-12-03,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-12-03,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-12-03,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-03,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,43,3,Yes,Yes,Met,Met
+2026-12-03,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,14,3,Yes,Yes,Met,Met
+2026-12-03,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,3,Yes,Yes,Met,Met
+2026-12-03,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-12-03,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-12-03,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,22,2,Yes,Yes,Partial,Not Met
+2026-12-03,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-12-03,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-12-03,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-12-03,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Partial,Not Met
+2026-12-03,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-12-03,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-12-03,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,22,3,Yes,Yes,Met,Met
+2026-12-03,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-12-03,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-12-03,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-12-03,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-12-03,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-12-03,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-12-03,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,22,2,Yes,No,Met,Not Met
+2026-12-03,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,26,3,Yes,Yes,Met,Met
+2026-12-03,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-12-03,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,11,2,Yes,No,Met,Not Met
+2026-12-03,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,6,2,Yes,No,Met,Not Met
+2026-12-03,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,2,Yes,No,Met,Not Met
+2026-12-03,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,9,2,Yes,Yes,Partial,Not Met
+2026-12-03,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,6,2,Yes,No,Met,Not Met
+2026-12-03,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,1,0,No,No,Not Met,Not Met
+2026-12-03,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-12-03,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-12-03,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-12-03,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,43,3,Yes,Yes,Met,Met
+2026-12-03,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-12-03,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,19,3,Yes,Yes,Met,Met
+2026-12-03,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-12-06,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,5,2,No,Yes,Met,Not Met
+2026-12-06,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,14,2,Yes,No,Met,Not Met
+2026-12-06,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,11,3,Yes,Yes,Met,Met
+2026-12-06,SBA63011,Affinity Group,Universidad del Norte,WIE,63,3,Yes,Yes,Met,Met
+2026-12-06,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-12-06,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,37,3,Yes,Yes,Met,Met
+2026-12-06,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-12-06,SBA65981,Affinity Group,Universidad de la Costa,WIE,16,3,Yes,Yes,Met,Met
+2026-12-06,SBA08871,Affinity Group,Universidad del Magdalena,WIE,6,2,Yes,Yes,Partial,Not Met
+2026-12-06,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,89,2,Yes,Yes,Partial,Not Met
+2026-12-06,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-12-06,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,3,2,No,Yes,Met,Not Met
+2026-12-06,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,9,0,No,No,Partial,Not Met
+2026-12-06,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,15,3,Yes,Yes,Met,Met
+2026-12-06,STB99095,Student Branch,Politecnico de la Costa Atlantica,,0,0,No,No,Not Met,Not Met
+2026-12-06,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-12-06,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-12-06,STB60231786,Student Branch,Universidad Libre–Barranquilla,,30,3,Yes,Yes,Met,Met
+2026-12-06,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,3,0,No,No,Partial,Not Met
+2026-12-06,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,20,3,Yes,Yes,Met,Met
+2026-12-06,STB65351,Student Branch,Universidad Popular Del Cesar,,1,1,No,No,Met,Not Met
+2026-12-06,STB60043388,Student Branch,Universidad Simon Bolivar,,70,3,Yes,Yes,Met,Met
+2026-12-06,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,144,3,Yes,Yes,Met,Met
+2026-12-06,STB20126,Student Branch,Universidad de Cordoba,,8,0,No,No,Partial,Not Met
+2026-12-06,STB60225041,Student Branch,Universidad de Sucre,,13,3,Yes,Yes,Met,Met
+2026-12-06,STB65981,Student Branch,Universidad de la Costa,,66,3,Yes,Yes,Met,Met
+2026-12-06,STB08871,Student Branch,Universidad del Magdalena,,19,3,Yes,Yes,Met,Met
+2026-12-06,STB63011,Student Branch,Universidad del Norte,,172,3,Yes,Yes,Met,Met
+2026-12-06,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-12-06,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,1,0,No,No,Partial,Not Met
+2026-12-06,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,2,1,No,No,Met,Not Met
+2026-12-06,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,5,0,No,No,Not Met,Not Met
+2026-12-06,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-12-06,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,7,2,Yes,No,Met,Not Met
+2026-12-06,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,2,1,No,No,Met,Not Met
+2026-12-06,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-12-06,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-12-06,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,47,3,Yes,Yes,Met,Met
+2026-12-06,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-12-06,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-12-06,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-06,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,43,3,Yes,Yes,Met,Met
+2026-12-06,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,14,3,Yes,Yes,Met,Met
+2026-12-06,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,3,Yes,Yes,Met,Met
+2026-12-06,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-12-06,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-12-06,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,22,2,Yes,Yes,Partial,Not Met
+2026-12-06,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-12-06,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-12-06,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-12-06,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Not Met,Not Met
+2026-12-06,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-12-06,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-12-06,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,22,3,Yes,Yes,Met,Met
+2026-12-06,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-12-06,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-12-06,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-12-06,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-12-06,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-12-06,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-12-06,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,22,2,Yes,No,Met,Not Met
+2026-12-06,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,26,3,Yes,Yes,Met,Met
+2026-12-06,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,24,3,Yes,Yes,Met,Met
+2026-12-06,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,11,2,Yes,No,Met,Not Met
+2026-12-06,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,6,2,Yes,No,Met,Not Met
+2026-12-06,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,3,Yes,Yes,Met,Met
+2026-12-06,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,9,2,Yes,Yes,Partial,Not Met
+2026-12-06,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,6,2,Yes,No,Met,Not Met
+2026-12-06,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,1,0,No,No,Not Met,Not Met
+2026-12-06,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-12-06,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-12-06,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-12-06,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,43,3,Yes,Yes,Met,Met
+2026-12-06,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-12-06,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,19,3,Yes,Yes,Met,Met
+2026-12-06,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-12-16,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,5,2,No,Yes,Met,Not Met
+2026-12-16,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,14,2,Yes,No,Met,Not Met
+2026-12-16,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,12,3,Yes,Yes,Met,Met
+2026-12-16,SBA63011,Affinity Group,Universidad del Norte,WIE,63,3,Yes,Yes,Met,Met
+2026-12-16,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-12-16,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,37,3,Yes,Yes,Met,Met
+2026-12-16,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-12-16,SBA65981,Affinity Group,Universidad de la Costa,WIE,16,3,Yes,Yes,Met,Met
+2026-12-16,SBA08871,Affinity Group,Universidad del Magdalena,WIE,6,2,Yes,Yes,Partial,Not Met
+2026-12-16,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,89,2,Yes,Yes,Partial,Not Met
+2026-12-16,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-12-16,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,4,2,No,Yes,Met,Not Met
+2026-12-16,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,9,0,No,No,Partial,Not Met
+2026-12-16,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,15,3,Yes,Yes,Met,Met
+2026-12-16,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-12-16,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-12-16,STB60231786,Student Branch,Universidad Libre–Barranquilla,,31,3,Yes,Yes,Met,Met
+2026-12-16,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,3,0,No,No,Partial,Not Met
+2026-12-16,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,20,3,Yes,Yes,Met,Met
+2026-12-16,STB65351,Student Branch,Universidad Popular Del Cesar,,2,1,No,No,Met,Not Met
+2026-12-16,STB60043388,Student Branch,Universidad Simon Bolivar,,70,3,Yes,Yes,Met,Met
+2026-12-16,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,144,3,Yes,Yes,Met,Met
+2026-12-16,STB20126,Student Branch,Universidad de Cordoba,,8,0,No,No,Partial,Not Met
+2026-12-16,STB60225041,Student Branch,Universidad de Sucre,,13,3,Yes,Yes,Met,Met
+2026-12-16,STB65981,Student Branch,Universidad de la Costa,,68,3,Yes,Yes,Met,Met
+2026-12-16,STB08871,Student Branch,Universidad del Magdalena,,19,3,Yes,Yes,Met,Met
+2026-12-16,STB63011,Student Branch,Universidad del Norte,,172,3,Yes,Yes,Met,Met
+2026-12-16,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-12-16,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-12-16,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,3,1,No,No,Met,Not Met
+2026-12-16,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,5,0,No,No,Not Met,Not Met
+2026-12-16,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-12-16,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,7,2,Yes,No,Met,Not Met
+2026-12-16,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,2,1,No,No,Met,Not Met
+2026-12-16,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-12-16,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-12-16,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,47,3,Yes,Yes,Met,Met
+2026-12-16,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-12-16,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-12-16,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-16,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,43,3,Yes,Yes,Met,Met
+2026-12-16,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,14,3,Yes,Yes,Met,Met
+2026-12-16,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,3,Yes,Yes,Met,Met
+2026-12-16,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-12-16,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-12-16,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,22,2,Yes,Yes,Partial,Not Met
+2026-12-16,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-12-16,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-12-16,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-12-16,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Not Met,Not Met
+2026-12-16,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-12-16,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-12-16,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,22,3,Yes,Yes,Met,Met
+2026-12-16,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-12-16,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-12-16,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-12-16,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-12-16,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-12-16,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-12-16,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,22,2,Yes,No,Met,Not Met
+2026-12-16,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,26,3,Yes,Yes,Met,Met
+2026-12-16,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,25,3,Yes,Yes,Met,Met
+2026-12-16,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,11,2,Yes,No,Met,Not Met
+2026-12-16,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,6,2,Yes,No,Met,Not Met
+2026-12-16,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,3,Yes,Yes,Met,Met
+2026-12-16,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,9,2,Yes,Yes,Partial,Not Met
+2026-12-16,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,6,2,Yes,No,Met,Not Met
+2026-12-16,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,1,0,No,No,Not Met,Not Met
+2026-12-16,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-12-16,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-12-16,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-12-16,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,43,3,Yes,Yes,Met,Met
+2026-12-16,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-12-16,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,19,3,Yes,Yes,Met,Met
+2026-12-16,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-12-17,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,5,2,No,Yes,Met,Not Met
+2026-12-17,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,14,2,Yes,No,Met,Not Met
+2026-12-17,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,12,3,Yes,Yes,Met,Met
+2026-12-17,SBA63011,Affinity Group,Universidad del Norte,WIE,63,3,Yes,Yes,Met,Met
+2026-12-17,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-12-17,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,37,3,Yes,Yes,Met,Met
+2026-12-17,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-12-17,SBA65981,Affinity Group,Universidad de la Costa,WIE,17,3,Yes,Yes,Met,Met
+2026-12-17,SBA08871,Affinity Group,Universidad del Magdalena,WIE,6,2,Yes,Yes,Partial,Not Met
+2026-12-17,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,89,2,Yes,Yes,Partial,Not Met
+2026-12-17,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-12-17,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,4,2,No,Yes,Met,Not Met
+2026-12-17,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,9,0,No,No,Partial,Not Met
+2026-12-17,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,15,3,Yes,Yes,Met,Met
+2026-12-17,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-12-17,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-12-17,STB60231786,Student Branch,Universidad Libre–Barranquilla,,31,3,Yes,Yes,Met,Met
+2026-12-17,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,3,0,No,No,Partial,Not Met
+2026-12-17,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,20,3,Yes,Yes,Met,Met
+2026-12-17,STB65351,Student Branch,Universidad Popular Del Cesar,,2,1,No,No,Met,Not Met
+2026-12-17,STB60043388,Student Branch,Universidad Simon Bolivar,,70,3,Yes,Yes,Met,Met
+2026-12-17,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,144,3,Yes,Yes,Met,Met
+2026-12-17,STB20126,Student Branch,Universidad de Cordoba,,8,0,No,No,Partial,Not Met
+2026-12-17,STB60225041,Student Branch,Universidad de Sucre,,13,3,Yes,Yes,Met,Met
+2026-12-17,STB65981,Student Branch,Universidad de la Costa,,68,3,Yes,Yes,Met,Met
+2026-12-17,STB08871,Student Branch,Universidad del Magdalena,,19,3,Yes,Yes,Met,Met
+2026-12-17,STB63011,Student Branch,Universidad del Norte,,172,3,Yes,Yes,Met,Met
+2026-12-17,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-12-17,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-12-17,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,3,1,No,No,Met,Not Met
+2026-12-17,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,5,0,No,No,Not Met,Not Met
+2026-12-17,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-12-17,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,7,2,Yes,No,Met,Not Met
+2026-12-17,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,2,1,No,No,Met,Not Met
+2026-12-17,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-12-17,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-12-17,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,47,3,Yes,Yes,Met,Met
+2026-12-17,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-12-17,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-12-17,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-17,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,43,3,Yes,Yes,Met,Met
+2026-12-17,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,14,3,Yes,Yes,Met,Met
+2026-12-17,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,3,Yes,Yes,Met,Met
+2026-12-17,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-12-17,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-12-17,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,22,2,Yes,Yes,Partial,Not Met
+2026-12-17,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-12-17,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-12-17,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-12-17,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Not Met,Not Met
+2026-12-17,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-12-17,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-12-17,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,22,3,Yes,Yes,Met,Met
+2026-12-17,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-12-17,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-12-17,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-12-17,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-12-17,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-12-17,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-12-17,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,22,2,Yes,No,Met,Not Met
+2026-12-17,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,26,3,Yes,Yes,Met,Met
+2026-12-17,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,25,3,Yes,Yes,Met,Met
+2026-12-17,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,11,2,Yes,No,Met,Not Met
+2026-12-17,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,6,2,Yes,No,Met,Not Met
+2026-12-17,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,3,Yes,Yes,Met,Met
+2026-12-17,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,9,2,Yes,Yes,Partial,Not Met
+2026-12-17,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,6,2,Yes,No,Met,Not Met
+2026-12-17,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,1,0,No,No,Not Met,Not Met
+2026-12-17,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-12-17,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-12-17,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-12-17,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,43,3,Yes,Yes,Met,Met
+2026-12-17,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-12-17,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,19,3,Yes,Yes,Met,Met
+2026-12-17,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-12-21,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,6,3,Yes,Yes,Met,Met
+2026-12-21,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,15,2,Yes,No,Met,Not Met
+2026-12-21,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,12,3,Yes,Yes,Met,Met
+2026-12-21,SBA63011,Affinity Group,Universidad del Norte,WIE,63,3,Yes,Yes,Met,Met
+2026-12-21,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,37,3,Yes,Yes,Met,Met
+2026-12-21,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBA65981,Affinity Group,Universidad de la Costa,WIE,17,3,Yes,Yes,Met,Met
+2026-12-21,SBA08871,Affinity Group,Universidad del Magdalena,WIE,6,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,89,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-12-21,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,4,2,No,Yes,Met,Not Met
+2026-12-21,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,9,0,No,No,Partial,Not Met
+2026-12-21,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,16,3,Yes,Yes,Met,Met
+2026-12-21,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-12-21,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-12-21,STB60231786,Student Branch,Universidad Libre–Barranquilla,,31,3,Yes,Yes,Met,Met
+2026-12-21,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,3,0,No,No,Partial,Not Met
+2026-12-21,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,20,3,Yes,Yes,Met,Met
+2026-12-21,STB65351,Student Branch,Universidad Popular Del Cesar,,2,1,No,No,Met,Not Met
+2026-12-21,STB60043388,Student Branch,Universidad Simon Bolivar,,70,3,Yes,Yes,Met,Met
+2026-12-21,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,146,3,Yes,Yes,Met,Met
+2026-12-21,STB20126,Student Branch,Universidad de Cordoba,,8,0,No,No,Partial,Not Met
+2026-12-21,STB60225041,Student Branch,Universidad de Sucre,,13,3,Yes,Yes,Met,Met
+2026-12-21,STB65981,Student Branch,Universidad de la Costa,,68,3,Yes,Yes,Met,Met
+2026-12-21,STB08871,Student Branch,Universidad del Magdalena,,19,3,Yes,Yes,Met,Met
+2026-12-21,STB63011,Student Branch,Universidad del Norte,,172,3,Yes,Yes,Met,Met
+2026-12-21,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-12-21,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-12-21,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,3,1,No,No,Met,Not Met
+2026-12-21,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,5,0,No,No,Not Met,Not Met
+2026-12-21,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-12-21,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,8,2,Yes,No,Met,Not Met
+2026-12-21,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,3,1,No,No,Met,Not Met
+2026-12-21,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-12-21,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-12-21,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,47,3,Yes,Yes,Met,Met
+2026-12-21,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,26,3,Yes,Yes,Met,Met
+2026-12-21,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-21,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,43,3,Yes,Yes,Met,Met
+2026-12-21,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,14,3,Yes,Yes,Met,Met
+2026-12-21,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,3,Yes,Yes,Met,Met
+2026-12-21,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-12-21,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,22,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-12-21,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-12-21,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Not Met,Not Met
+2026-12-21,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-12-21,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-12-21,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,22,3,Yes,Yes,Met,Met
+2026-12-21,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-12-21,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-12-21,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-12-21,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-12-21,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,22,2,Yes,No,Met,Not Met
+2026-12-21,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,26,3,Yes,Yes,Met,Met
+2026-12-21,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,25,3,Yes,Yes,Met,Met
+2026-12-21,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,11,2,Yes,No,Met,Not Met
+2026-12-21,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,6,2,Yes,No,Met,Not Met
+2026-12-21,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,3,Yes,Yes,Met,Met
+2026-12-21,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,9,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,6,2,Yes,No,Met,Not Met
+2026-12-21,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,1,0,No,No,Not Met,Not Met
+2026-12-21,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-12-21,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-12-21,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,28,3,Yes,Yes,Met,Met
+2026-12-21,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,43,3,Yes,Yes,Met,Met
+2026-12-21,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-12-21,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,19,3,Yes,Yes,Met,Met
+2026-12-21,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
+2026-12-31,SBA66461,Affinity Group,Institucion Universitaria de Barranquilla,WIE,6,3,Yes,Yes,Met,Met
+2026-12-31,SBA66461S,Affinity Group,Institucion Universitaria de Barranquilla,SB SIGHT,15,2,Yes,No,Met,Not Met
+2026-12-31,SBA64131,Affinity Group,Univ Cooperativa de Colombia Sede Santa Martac,WIE,12,3,Yes,Yes,Met,Met
+2026-12-31,SBA63011,Affinity Group,Universidad del Norte,WIE,62,3,Yes,Yes,Met,Met
+2026-12-31,SBA60211405,Affinity Group,Universidad Pontificia Bolivariana-Monteria,WIE,15,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBA60043388,Affinity Group,Universidad Simon Bolivar,WIE,37,3,Yes,Yes,Met,Met
+2026-12-31,SBA13761,Affinity Group,Universidad Tecnologica De Bolivar,WIE,23,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBA65981,Affinity Group,Universidad de la Costa,WIE,17,3,Yes,Yes,Met,Met
+2026-12-31,SBA08871,Affinity Group,Universidad del Magdalena,WIE,7,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBA63011S,Affinity Group,Universidad del Norte,SIGHT,88,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBA60239952,Affinity Group,University of Atlántico,WIE,17,3,Yes,Yes,Met,Met
+2026-12-31,STB60218366,Student Branch,Antonio de Arevalo University Foundation,,4,2,No,Yes,Met,Not Met
+2026-12-31,STB64289,Student Branch,Fundacion Universitaria Tecnologico Comfenalco,,9,0,No,No,Partial,Not Met
+2026-12-31,STB66461,Student Branch,Institucion Universitaria de Barranquilla,,16,3,Yes,Yes,Met,Met
+2026-12-31,STB64131,Student Branch,Univ Cooperativa de Colombia Sede Santa Martac,,19,3,Yes,Yes,Met,Met
+2026-12-31,STB09871,Student Branch,Universidad Autonoma del Caribe,,57,3,Yes,Yes,Met,Met
+2026-12-31,STB60231786,Student Branch,Universidad Libre–Barranquilla,,31,3,Yes,Yes,Met,Met
+2026-12-31,STB60227842,Student Branch,Universidad Nacional de Colombia Sede de La Paz,,3,0,No,No,Partial,Not Met
+2026-12-31,STB60211405,Student Branch,Universidad Pontificia Bolivariana-Monteria,,20,3,Yes,Yes,Met,Met
+2026-12-31,STB65351,Student Branch,Universidad Popular Del Cesar,,2,1,No,No,Met,Not Met
+2026-12-31,STB60043388,Student Branch,Universidad Simon Bolivar,,71,3,Yes,Yes,Met,Met
+2026-12-31,STB13761,Student Branch,Universidad Tecnologica De Bolivar,,146,3,Yes,Yes,Met,Met
+2026-12-31,STB20126,Student Branch,Universidad de Cordoba,,8,0,No,No,Partial,Not Met
+2026-12-31,STB60225041,Student Branch,Universidad de Sucre,,13,3,Yes,Yes,Met,Met
+2026-12-31,STB65981,Student Branch,Universidad de la Costa,,68,3,Yes,Yes,Met,Met
+2026-12-31,STB08871,Student Branch,Universidad del Magdalena,,19,3,Yes,Yes,Met,Met
+2026-12-31,STB63011,Student Branch,Universidad del Norte,,171,3,Yes,Yes,Met,Met
+2026-12-31,STB60239952,Student Branch,University of Atlántico,,31,3,Yes,Yes,Met,Met
+2026-12-31,SBC60218366,Student Branch Chapter,Antonio de Arevalo University Foundation,C16,2,0,No,No,Partial,Not Met
+2026-12-31,SBC60218366A,Student Branch Chapter,Antonio de Arevalo University Foundation,RA24,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC60218366B,Student Branch Chapter,Antonio de Arevalo University Foundation,TEM14,3,2,No,Yes,Met,Not Met
+2026-12-31,SBC64289B,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,RA24,5,0,No,No,Not Met,Not Met
+2026-12-31,SBC64289A,Student Branch Chapter,Fundacion Universitaria Tecnologico Comfenalco,TEM14,4,0,No,No,Not Met,Not Met
+2026-12-31,SBC66461,Student Branch Chapter,Institucion Universitaria de Barranquilla,CAS04,8,2,Yes,No,Met,Not Met
+2026-12-31,SBC66461A,Student Branch Chapter,Institucion Universitaria de Barranquilla,RA24,3,1,No,No,Met,Not Met
+2026-12-31,SBC64131A,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,RA24,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC64131B,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,NPS05,6,3,Yes,Yes,Met,Met
+2026-12-31,SBC64131,Student Branch Chapter,Univ Cooperativa de Colombia Sede Santa Martac,C16,6,3,Yes,Yes,Met,Met
+2026-12-31,SBC63011,Student Branch Chapter,Universidad del Norte,C16 & COM19,47,3,Yes,Yes,Met,Met
+2026-12-31,SBC63011D,Student Branch Chapter,Universidad del Norte,CAS04,16,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC63011A,Student Branch Chapter,Universidad del Norte,CIS011,25,3,Yes,Yes,Met,Met
+2026-12-31,SBC63011B,Student Branch Chapter,Universidad del Norte,CS23,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC63011E,Student Branch Chapter,Universidad del Norte,EMB18,11,3,Yes,Yes,Met,Met
+2026-12-31,SBC63011C,Student Branch Chapter,Universidad del Norte,PE31,42,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC63011F,Student Branch Chapter,Universidad del Norte,RA24,14,3,Yes,Yes,Met,Met
+2026-12-31,SBC09871,Student Branch Chapter,Universidad Autonoma del Caribe,C16,13,3,Yes,Yes,Met,Met
+2026-12-31,SBC65981,Student Branch Chapter,Universidad de la Costa,COM19,1,0,No,No,Not Met,Not Met
+2026-12-31,SBC60231786,Student Branch Chapter,Universidad Libre–Barranquilla,CIS11/C16,18,2,Yes,No,Met,Not Met
+2026-12-31,SBC60043388,Student Branch Chapter,Universidad Simon Bolivar,C16,22,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC60043388B,Student Branch Chapter,Universidad Simon Bolivar,CIS11,16,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC60043388F,Student Branch Chapter,Universidad Simon Bolivar,ED15,10,3,Yes,Yes,Met,Met
+2026-12-31,SBC60043388E,Student Branch Chapter,Universidad Simon Bolivar,EMB18,10,1,Yes,No,Not Met,Not Met
+2026-12-31,SBC60043388D,Student Branch Chapter,Universidad Simon Bolivar,NPS05,3,1,No,Yes,Not Met,Not Met
+2026-12-31,SBC60043388A,Student Branch Chapter,Universidad Simon Bolivar,RA24,5,1,No,Yes,Not Met,Not Met
+2026-12-31,SBC60043388C,Student Branch Chapter,Universidad Simon Bolivar,SIT30,6,1,Yes,No,Partial,Not Met
+2026-12-31,SBC13761G,Student Branch Chapter,Universidad Tecnologica De Bolivar,AES10,22,3,Yes,Yes,Met,Met
+2026-12-31,SBC13761D,Student Branch Chapter,Universidad Tecnologica De Bolivar,C16/CIS11,35,3,Yes,Yes,Met,Met
+2026-12-31,SBC13761H,Student Branch Chapter,Universidad Tecnologica De Bolivar,CAS04,31,3,Yes,Yes,Met,Met
+2026-12-31,SBC13761A,Student Branch Chapter,Universidad Tecnologica De Bolivar,ED15,2,0,No,No,Not Met,Not Met
+2026-12-31,SBC13761F,Student Branch Chapter,Universidad Tecnologica De Bolivar,EMB18,35,3,Yes,Yes,Met,Met
+2026-12-31,SBC13761C,Student Branch Chapter,Universidad Tecnologica De Bolivar,PE31,12,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC13761B,Student Branch Chapter,Universidad Tecnologica De Bolivar,RA24,22,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC13761E,Student Branch Chapter,Universidad Tecnologica De Bolivar,TEM14,22,3,Yes,Yes,Met,Met
+2026-12-31,SBC65981A,Student Branch Chapter,Universidad de la Costa,C16,26,3,Yes,Yes,Met,Met
+2026-12-31,SBC65981C,Student Branch Chapter,Universidad de la Costa,CIS11,25,3,Yes,Yes,Met,Met
+2026-12-31,SBC65981D,Student Branch Chapter,Universidad de la Costa,NPS05,11,2,Yes,No,Met,Not Met
+2026-12-31,SBC65981B,Student Branch Chapter,Universidad de la Costa,PE31,6,2,Yes,No,Met,Not Met
+2026-12-31,SBC65981E,Student Branch Chapter,Universidad de la Costa,RA24,15,3,Yes,Yes,Met,Met
+2026-12-31,SBC08871A,Student Branch Chapter,Universidad del Magdalena,GRS29,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC08871D,Student Branch Chapter,Universidad del Magdalena,C16,9,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC08871E,Student Branch Chapter,Universidad del Magdalena,OE22,6,2,Yes,No,Met,Not Met
+2026-12-31,SBC08871B,Student Branch Chapter,Universidad del Magdalena,PE31/SYS45,1,0,No,No,Not Met,Not Met
+2026-12-31,SBC08871C,Student Branch Chapter,Universidad del Magdalena,RA24/SEN39/SYS45,0,0,No,No,Not Met,Not Met
+2026-12-31,SBC63011I,Student Branch Chapter,Universidad del Norte,AES010,6,2,Yes,Yes,Partial,Not Met
+2026-12-31,SBC63011K,Student Branch Chapter,Universidad del Norte,E25,27,3,Yes,Yes,Met,Met
+2026-12-31,SBC63011H,Student Branch Chapter,Universidad del Norte,IA34,42,3,Yes,Yes,Met,Met
+2026-12-31,SBC63011J,Student Branch Chapter,Universidad del Norte,TEM14,11,1,Yes,No,Partial,Not Met
+2026-12-31,SBC63011G,Student Branch Chapter,Universidad del Norte,VT06,19,3,Yes,Yes,Met,Met
+2026-12-31,SBC60239952,Student Branch Chapter,University of Atlántico,NPS05,18,2,Yes,No,Met,Not Met
